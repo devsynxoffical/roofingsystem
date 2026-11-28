@@ -621,3 +621,14 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Index status:** 9 pages rechecked, all indexed. /roofing-website-design not indexed ("unknown").
 - **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
 - **Page work:** none (7-day window). **Waiting to deploy:** nothing.
+
+## 28 Nov 2026, 20:19 UTC (scheduled run)
+- **Search Console:** 7d: 0 clicks, 1,300 impressions (was 1,244), position 53.8 (unchanged). 28d: 0 clicks, 1,303 impressions (was 1,247), position 53.8. 28 Nov so far 145 impressions.
+- **Striking distance (new):** "how roofing directors can grow their business" at 19 (grow article); 1,068-leads agency case study first impression at position 8.
+- **Movers:** "digital marketing for roofing" 47.7 to 42.5; "digital marketing options for a roofing business" 43.5 to 40.3; "tiktok ads for roofers" 65.2 to 60.8; "facebook ads for roofing companies" 70 to 67 (12 impressions).
+- **Growing:** "digital marketing for roofers" 112 impressions at 35.1; "roofing adverts" 20 at 43.1; "roofing advertising ideas" 18 at 21.4.
+- **Target keywords:** "roofing leads nashville" 5; "roofing company seo" 21; "roofing leads for sale" 42; "roofing lead generation" 72; "how much do roofing leads cost" 91; "roofing marketing agency" and "roofing leads" no impressions yet.
+- **Pages with impressions:** 58 (was 57).
+- **Index status:** 9 pages rechecked, all indexed. /roofing-website-design "Discovered".
+- **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
+- **Page work:** none (7-day window). **Waiting to deploy:** nothing.
