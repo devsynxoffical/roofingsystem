@@ -589,3 +589,14 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Index status:** 9 pages rechecked, all indexed. /roofing-website-design "Discovered".
 - **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
 - **Page work:** none (7-day window). **Waiting to deploy:** nothing.
+
+## 28 Nov 2026, 14:19 UTC (scheduled run)
+- **Search Console:** 7d: 0 clicks, 1,186 impressions (was 1,133), position 54.0 (unchanged). 28d: 0 clicks, 1,189 impressions (was 1,136), position 54.0. 27 Nov now 588 impressions; 28 Nov 31 so far.
+- **Movers:** "creative roofing ads" 51.8 to 45.1 (8 impressions, /roofing-ad-creatives); "roofing landing page" 60.5 to 55 (4 impressions); "roofing sales training" 68 to 63.7.
+- **New queries:** "texas roofing leads" (28, shown for /roof-replacement-leads), "roofing meta ads agency" (56, /facebook-ads-for-roofers), "facebook roofing ads" (60.5), "roofing lead generation pricing" (63, cost article; 79, pay per lead page).
+- **Growing:** "roofing marketing" 28 impressions at 68.5 (marketing ideas article).
+- **Target keywords:** unchanged: "roofing leads nashville" 5; "roofing advertising ideas" 21; "roofing company seo" 21; "roofing leads for sale" 42; "facebook ads for roofing companies" 70; "roofing lead generation" 72; "how much do roofing leads cost" 91; "roofing marketing agency" and "roofing leads" no impressions yet.
+- **Pages with impressions:** 57 (was 56).
+- **Index status:** 9 pages rechecked, all indexed. /roofing-website-design not indexed ("unknown").
+- **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
+- **Page work:** none (7-day window). **Waiting to deploy:** nothing.
