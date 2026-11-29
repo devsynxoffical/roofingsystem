@@ -90,7 +90,7 @@ The owner asked to drop the 7-day rule and start page work now. From this date, 
 
 ### Still open from the scheduled tables
 - /google-ads-for-roofers cost table (needs the Semrush click prices rechecked before publishing).
-- /roofing-marketing "how to choose among roofing marketing companies" criteria list.
+- Done 29 Nov: /roofing-marketing "How to choose among roofing marketing companies" criteria list (5 numbered questions).
 - /roofing-landing-pages and /roofing-website-design price tables (need the owner's prices).
 - /roofing-crm-automation comparison with popular roofing CRMs (missed call text back belongs to a sister site's lane).
 - /privatemastermind outcomes section and FAQ.

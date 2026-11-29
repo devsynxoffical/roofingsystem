@@ -391,7 +391,7 @@ export const sharedVsExclusive: ContentDoc = {
   intro:
     "Every roofing company that grows past referrals ends up asking the same question: should we buy leads, or build our own way of getting them? Here is a plain comparison of shared leads, exclusive leads and an owned lead generation system: what each one actually gives you, and where each one breaks.",
   published: "2026-11-16",
-  updated: "2026-11-16",
+  updated: "2026-11-29",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Shared vs Exclusive Roofing Leads", path: "/blog/shared-vs-exclusive-roofing-leads" },
@@ -479,6 +479,10 @@ export const sharedVsExclusive: ContentDoc = {
       title: "How we approach it",
       text: "We install the owned option for $1M+ roofing companies: offer, [Facebook and Instagram ads](/facebook-ads-for-roofers), landing pages, CRM, AI follow-up and qualification, as one system. More on the [roofing lead generation system](/roofing-lead-generation).",
     },
+    {
+      type: "p",
+      text: "For prices by source, with links to every number, see [how much do roofing leads cost](/blog/how-much-do-roofing-leads-cost) and the [roofing lead cost report](/roofing-lead-cost-report-2026).",
+    },
   ],
   faqs: [
     {
@@ -498,6 +502,7 @@ export const sharedVsExclusive: ContentDoc = {
     { href: "/roofing-lead-generation", label: "Roofing lead generation system" },
     { href: "/blog/roofing-lead-follow-up", label: "How to follow up on roofing leads" },
     { href: "/facebook-ads-for-roofers", label: "Facebook ads for roofers" },
+    { href: "/blog/how-much-do-roofing-leads-cost", label: "How much do roofing leads cost?" },
     { href: "/blog", label: "All articles" },
   ],
 };

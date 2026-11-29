@@ -745,3 +745,13 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - IndexNow sent for 69 new or changed URLs (200); Search Console sitemap resubmitted (204). Sitemap now 77 URLs.
 - Scheduled task updated: no 7-day rule, one blog post per day from seo/blog-plan.md, page work every run, automatic deploy and submission.
 - New tool: seo/tools/audit_built.py (page audit after each build).
+
+## 29 Nov 2026, 18:19 UTC (scheduled run, first under the new rules)
+- **Search Console:** 7d: 0 clicks, 1,783 impressions (was 1,767), position 54.6 (unchanged). 28d: 0 clicks, 1,792 impressions (was 1,776), position 54.5. 29 Nov so far 50 impressions.
+- **Movers:** "how roofing industry leaders can grow their business" 44.9 to 36.9 (11 impressions); "digital marketing options for roofers" 37 to 32.3; "roofing business marketing" 61.7 to 57.
+- **Wrong-page queries:** "how much do roofing leads cost" shows the shared vs exclusive article (36); "roof replacement leads" shows /roof-repair-leads (57.4) ahead of /roof-replacement-leads (69.7); "how to grow a roofing business" split between the grow (45.2) and start (54.4) articles; "social media marketing for roofers" still on the Instagram page (71.8, 67 impressions) until the new post is indexed.
+- **Target keywords:** "roofing leads nashville" 5; "roofing advertising ideas" 20.6 (21 impressions); "roofing company seo" 21; "facebook ads for roofing companies" 67.2; "roofing contractor marketing" 68; "roofing lead generation" 70.8; "roofing marketing agency" and "roofing leads" no impressions yet.
+- **Index status:** new post /blog/social-media-marketing-for-roofers is "Discovered" two hours after publishing; Texas (07:11) and Florida (12:12) pages were recrawled today before the new answer blocks went live; other pages checked are indexed.
+- **Live health:** 77 URLs pass; 125 internal links, none broken; /llms.txt 200.
+- **Blog:** today's post is already live (published 29 Nov).
+- **Page work (changes.md 77, deployed):** cost article link added to the shared vs exclusive article; /roofing-marketing criteria list.

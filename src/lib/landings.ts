@@ -1137,9 +1137,16 @@ export const roofingMarketing: LandingDoc = {
     },
     {
       id: "choose",
-      title: "How to choose a roofing marketing agency",
+      title: "How to choose among roofing marketing companies",
       body: [
-        "Ask five questions before you sign. Do I own the ad account? Are the leads exclusive? Can you show real roofing results with numbers? How fast are leads contacted? What do you report each week? A good roofing marketing agency answers all five without hesitation. We answer them for [roofing leads](/) on our homepage.",
+        "Ask these five questions before you sign with any roofing marketing company. A good one answers all five without hesitation. Our own answers are on the [roofing marketing agency](/) homepage and in the [case studies](/case-studies).",
+      ],
+      steps: [
+        "**Who owns the ad account and the data?** If the agency owns them, you start from zero when you leave.",
+        "**Are the leads exclusive?** Ask in writing whether any lead is shared or resold.",
+        "**Can you show real roofing results with numbers?** Look for spend, leads, cost per lead and signed jobs, not screenshots without context.",
+        "**How fast are leads contacted?** Minutes matter more than the price of the lead.",
+        "**What do you report each week?** Booked inspections and signed roofs, not clicks and impressions.",
       ],
     },
   ],
