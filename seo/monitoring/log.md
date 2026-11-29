@@ -687,3 +687,14 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Index status:** 10 pages rechecked, all indexed; /instagram-ads-for-roofers recrawled 29 Nov 04:41.
 - **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
 - **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
+
+## 29 Nov 2026, 08:19 UTC (scheduled run)
+- **Search Console:** 7d: 0 clicks, 1,575 impressions (was 1,565), position 54.3 (unchanged). 28d: 0 clicks, 1,584 impressions (was 1,574), position 54.2. 28 Nov now 426 impressions; no 29 Nov data yet.
+- **Page 1 (new):** Florida $111K case study first impression at position 4 (query not shown by Google).
+- **Movers:** "how to get roofing leads on facebook" 52.7 to 47.2 (also now shown for /facebook-ads-for-roofers at 61); "roofing slogans" 56 to 51.3.
+- **New query:** "grow my roofing business" (39, grow article).
+- **Target keywords:** unchanged: "roofing leads nashville" 5; "roofing advertising ideas" 21.4; "roofing company seo" 21; "how much do roofing leads cost" 36; "roofing leads for sale" 42; "roofing contractor marketing" 68; "facebook ads for roofing companies" 68.5; "roofing lead generation" 70.8; "roofing marketing agency" and "roofing leads" no impressions yet.
+- **Pages with impressions:** 62 (was 61).
+- **Index status:** 10 pages rechecked, all indexed.
+- **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
+- **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
