@@ -644,3 +644,13 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Index status:** 9 pages rechecked, all indexed. /roofing-website-design "Discovered".
 - **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
 - **Page work:** none (7-day window). **Waiting to deploy:** nothing.
+
+## 29 Nov 2026, 00:20 UTC (scheduled run)
+- **Search Console:** 7d: 0 clicks, 1,395 impressions (was 1,351), position 53.8 (was 53.7). 28d: 0 clicks, 1,404 impressions (was 1,354), position 53.7. 28 Nov so far 246 impressions.
+- **Index status (milestone):** /roofing-website-design is now "Submitted and indexed" (crawled 28 Nov 23:41). It was the last page waiting; every one of the 17 pages published 25 Nov is now indexed, and every sitemap page inspected is indexed.
+- **New queries:** "roofing leads florida" (52, /roofing-leads hub; 55, Florida 295 case study), "$20.10" (8, the 448 OTP case study), "internet marketing for roofers" (91).
+- **Growing:** "digital marketing for roofers" 122 impressions at 35.3; "digital marketing for roofing companies" 101 at 47.4 (second query over 100); "social media marketing for roofers" 46 at 71; "roofing marketing strategies" 25 at 78.3; "how to market a roofing company" 21 at 77.9.
+- **Target keywords:** "roofing leads nashville" 5; "roofing advertising ideas" 21.4; "roofing company seo" 21; "roofing leads for sale" 42; "facebook ads for roofing companies" 67; "roofing contractor marketing" 68; "roofing lead generation" 72; "how much do roofing leads cost" 91; "roofing marketing agency" and "roofing leads" no impressions yet.
+- **Pages with impressions:** 61 (was 59).
+- **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
+- **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
