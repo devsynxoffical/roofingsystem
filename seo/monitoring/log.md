@@ -720,3 +720,12 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Index status:** 10 pages rechecked, all indexed.
 - **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
 - **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
+
+## 29 Nov 2026, 14:19 UTC (scheduled run)
+- **Search Console:** 7d: 0 clicks, 1,739 impressions (was 1,733), position 54.8 (unchanged). 28d: 0 clicks, 1,748 impressions (was 1,728), position 54.7. 28 Nov settled at 584 impressions; 29 Nov 6 so far.
+- **New query:** "best roofing leads" (58, best companies page). No movers of 3+ positions.
+- **Target keywords:** unchanged: "roofing leads nashville" 5; "roofing advertising ideas" 21.4; "roofing company seo" 21; "how much do roofing leads cost" 36; "roofing leads for sale" 42; "facebook ads for roofing companies" 67.5; "roofing contractor marketing" 68; "roofing lead generation" 70.8; "roofing marketing agency" and "roofing leads" no impressions yet.
+- **Pages with impressions:** 63 (unchanged).
+- **Index status:** 10 pages rechecked, all indexed.
+- **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
+- **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
