@@ -709,3 +709,14 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Index status:** 10 pages rechecked, all indexed.
 - **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
 - **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
+
+## 29 Nov 2026, 12:19 UTC (scheduled run)
+- **Search Console:** 7d: 0 clicks, 1,733 impressions (was 1,626), position 54.8 (was 54.6). 28d: 0 clicks, 1,728 impressions (was 1,635), position 54.8. (The two totals were read seconds apart while Google was updating 28 Nov, which is why 7d is a few above 28d: 28 Nov read as 582 and 568.) 28 Nov is now level with 27 Nov (588).
+- **Movers:** "roofing leads dallas" on the Dallas page 37 to 28.5 (4 impressions; Google now shows the city page for it); "roofing marketing agency nashville tn" 67 to 44.5 (Nashville page); "marketing ideas for roofing companies" 62 to 57.9 (9 impressions); "roofing marketing ideas" on the marketing ideas article 41.3 to 45.5 (8 impressions).
+- **New queries:** "roofing advertising" on the marketing ideas article (30), "google ads roofers" (56), "how to get roofing leads" (67, its own article, first time for that exact phrase), "roofers leads" (70), "how to get commercial roofing leads" (74).
+- **Growing:** "roofing company advertising" 31 impressions at 44.5; "facebook ads for roofing companies" 15 at 67.5; "roof replacement leads" on /roof-repair-leads 7 at 57.4.
+- **Target keywords:** "roofing leads nashville" 5; "roofing advertising ideas" 21.4; "roofing company seo" 21; "how much do roofing leads cost" 36; "roofing leads for sale" 42; "roofing contractor marketing" 68; "roofing lead generation" 70.8; "roofing marketing agency" and "roofing leads" no impressions yet.
+- **Pages with impressions:** 63 (unchanged).
+- **Index status:** 10 pages rechecked, all indexed.
+- **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
+- **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
