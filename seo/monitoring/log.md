@@ -755,3 +755,15 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Live health:** 77 URLs pass; 125 internal links, none broken; /llms.txt 200.
 - **Blog:** today's post is already live (published 29 Nov).
 - **Page work (changes.md 77, deployed):** cost article link added to the shared vs exclusive article; /roofing-marketing criteria list.
+
+## 29 Nov 2026, 20:19 UTC (scheduled run)
+- **Search Console:** 7d: 0 clicks, 1,868 impressions (was 1,783), position 54.4 (was 54.6). 28d: 0 clicks, 1,877 impressions (was 1,792), position 54.4. 29 Nov so far 135 impressions.
+- **Index status:** today's post /blog/social-media-marketing-for-roofers is "Submitted and indexed" (crawled 19:05 UTC, about two and a half hours after publishing). All other pages checked are indexed.
+- **New and striking:** "roofing campaign" at 4 (advertising ideas article, 1 impression); "roofing advertising ideas" 20.7 (22 impressions).
+- **Growing:** "digital marketing for roofers" 155 impressions at 35.4; "digital marketing for roofing companies" 122 at 46.8; "google ads for roofers" 111 at 56.2; "social media marketing for roofers" 74 at 72 (still on the Instagram page; new post indexed today); "roofing marketing strategies" 40 at 74.1.
+- **Wrong-page queries (unchanged, data lags):** "how much do roofing leads cost" on the shared vs exclusive article (36); "roof replacement leads" on /roof-repair-leads (57.4); "how to grow a roofing business" split (49.2 and 58.3).
+- **Target keywords:** "roofing leads nashville" 5; "roofing company seo" 21; "roofing marketing agency" and "roofing leads" no impressions yet. /privatemastermind averages position 4 across 9 impressions.
+- **Live health:** 77 URLs pass; 125 internal links, none broken; /llms.txt 200.
+- **Blog:** today's post already live.
+- **Page work (changes.md 78, deployed):** advertising ideas article expanded from 675 to about 1,240 words with two tables, a 5-step list and 2 new FAQs.
+- **Looked at, not changed:** /privatemastermind shows the homepage FAQs; a mastermind FAQ needs the owner's facts (format, length, cost), so it is an owner item.

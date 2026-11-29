@@ -869,7 +869,7 @@ export const roofingAdvertisingIdeas: ContentDoc = {
   intro:
     "Most roofing ads look the same: a stock photo and \"free inspection\". These ideas are built to stand out, and several come straight from campaigns we've run, with the numbers linked.",
   published: "2026-11-20",
-  updated: "2026-11-20",
+  updated: "2026-11-29",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Roofing Advertising Ideas", path: "/blog/roofing-advertising-ideas" },
@@ -878,6 +878,26 @@ export const roofingAdvertisingIdeas: ContentDoc = {
   shortAnswer:
     "The roofing advertising ideas that work best lead with a specific offer (such as financing), use real job footage instead of stock photos, build on your reviews, and send every click to a matching landing page with fast follow-up.",
   blocks: [
+    { type: "h2", id: "at-a-glance", text: "12 roofing advertising ideas at a glance" },
+    {
+      type: "table",
+      caption: "Each idea is explained below, with the published result behind it where there is one.",
+      head: ["Idea", "Type", "Best for"],
+      rows: [
+        ["1. Financing offers", "Offer", "Roof replacements that homeowners put off because of cost"],
+        ["2. Answer the fear, not the feature", "Offer", "Homeowners worried about price, mess or being upsold"],
+        ["3. A specific inspection promise", "Offer", "Standing out from every other free inspection ad"],
+        ["4. Owner-to-camera video", "Creative", "Building trust with people who have never heard of you"],
+        ["5. Before and after", "Creative", "Showing the result in seconds"],
+        ["6. Crew at work", "Creative", "Proving the work is real and local"],
+        ["7. Review-led ads", "Creative", "Companies with strong Google reviews"],
+        ["8. Test several angles", "Creative", "Finding the ad that keeps cost per lead low"],
+        ["9. Instagram Reels and Stories", "Channel", "Reaching homeowners with vertical video"],
+        ["10. Storm-response campaigns", "Timing", "The days after hail or wind in your area"],
+        ["11. Retargeting", "Channel", "People who watched or visited but did not book"],
+        ["12. Neighborhood targeting around jobs", "Timing", "Streets where your crew is working now"],
+      ],
+    },
     { type: "h2", id: "offers", text: "Offer ideas" },
     {
       type: "ol",
@@ -908,6 +928,37 @@ export const roofingAdvertisingIdeas: ContentDoc = {
         "**Neighborhood targeting around jobs.** Advertise to the streets around a current job while the crew is there.",
       ],
     },
+    { type: "h2", id: "cost", text: "How much does roofing advertising cost?" },
+    {
+      type: "p",
+      text: "You set the budget. What each lead costs depends on the offer, the creative and how strictly leads are verified. Across 18 published roofing campaigns on Facebook and Instagram, our cost per lead ranged from $3.75 to $24, with a median of $13.40. The full data is in the [roofing lead cost report](/roofing-lead-cost-report-2026).",
+    },
+    {
+      type: "table",
+      caption: "Published campaigns. Results vary by market, offer and follow-up.",
+      head: ["Idea used", "Result", "Cost per lead", "Source"],
+      rows: [
+        ["Financing offer ($0 down)", "686 homeowner leads in 8 days", "$5.31", "[Case study](/case-studies/texas-roofer-686-leads-8-days-0-down-offer)"],
+        ["High click-through creative (3.79%)", "850 website leads in 8 days", "$7.60", "[Case study](/case-studies/texas-850-roofing-leads-8-days-7-60)"],
+        ["Review-led ads (Dallas)", "$127,500 closed, 34 installs", "Not published", "[Case study](/case-studies/dallas-roofer-127500-closed-34-installs)"],
+        ["Off-season campaign", "1,865 leads, October to January", "$5.24", "[Case study](/case-studies/1865-roofing-leads-5-24-cpl-oct-jan)"],
+      ],
+    },
+    { type: "h2", id: "first", text: "Which roofing advertising idea should you run first?" },
+    {
+      type: "ol",
+      items: [
+        "**Start with one offer.** Financing or a specific inspection promise, not three offers at once.",
+        "**Film three short videos.** The owner to camera, a crew at work and a before and after.",
+        "**Send clicks to one matching page** with a short form and a tappable phone number.",
+        "**Call every lead within minutes** and track booked inspections, not just leads.",
+        "**After two weeks, keep the best ad** and replace the weakest with a new angle.",
+      ],
+    },
+    {
+      type: "p",
+      text: "For free posts between campaigns, see [social media marketing for roofers](/blog/social-media-marketing-for-roofers), which has 10 post ideas and a weekly plan.",
+    },
     {
       type: "callout",
       title: "Every idea needs a landing page and follow-up",
@@ -918,6 +969,8 @@ export const roofingAdvertisingIdeas: ContentDoc = {
     { q: "What is the best way to advertise a roofing company?", a: "Lead with a specific offer, use real job footage and reviews, run ads on Meta or Google under your own brand, and send clicks to a matching landing page with fast follow-up." },
     { q: "Do financing offers work in roofing ads?", a: "They can. In our Texas campaign a $0-down, 0%-for-12-months offer produced 686 homeowner leads in 8 days. Financing offers require the lender's terms and disclosures." },
     { q: "Should roofing ads use video?", a: "Yes, short vertical video works well on Instagram Reels, Facebook and TikTok. Real crews, before-and-after footage and owner-to-camera clips perform better than stock imagery." },
+    { q: "How much does roofing advertising cost?", a: "You set the budget. Across 18 published roofing campaigns on Facebook and Instagram, our cost per lead ranged from $3.75 to $24, with a median of $13.40, depending on the market, the offer and whether phone numbers are verified." },
+    { q: "What should a roofing ad say?", a: "One clear offer, who it is for and what happens next. Speak to what homeowners worry about, such as cost, mess or being upsold, and show a real crew, roof or review instead of stock images." },
     { q: "How do I know if a roofing ad is working?", a: "Track click-through rate, cost per lead and, most importantly, cost per booked inspection and signed job." },
   ],
   related: [
@@ -925,6 +978,7 @@ export const roofingAdvertisingIdeas: ContentDoc = {
     { href: "/blog/how-to-get-roofing-leads", label: "How to get roofing leads" },
     { href: "/instagram-ads-for-roofers", label: "Instagram ads for roofers" },
     { href: "/storm-damage-leads", label: "Storm damage leads" },
+    { href: "/blog/social-media-marketing-for-roofers", label: "Social media marketing for roofers" },
   ],
 };
 
