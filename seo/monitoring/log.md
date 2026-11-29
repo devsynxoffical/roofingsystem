@@ -666,3 +666,14 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Index status:** 10 pages rechecked, all indexed, including /roofing-website-design; /roofing-marketing recrawled 29 Nov 02:11.
 - **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
 - **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
+
+## 29 Nov 2026, 04:19 UTC (scheduled run)
+- **Search Console:** 7d: 0 clicks, 1,532 impressions (was 1,471), position 54.3 (was 53.9). 28d: 0 clicks, 1,541 impressions (was 1,480), position 54.2. 28 Nov now 383 impressions.
+- **Movers:** "how to get roofing leads on facebook" 60.5 to 52.7; "roofing business marketing" 68.5 to 61.7; "social media marketing for roofers" on the digital marketing article 60 to 49.8; "roof replacement leads" on /roof-replacement-leads 74.5 to 69.7 (still also shown for /roof-repair-leads at 60.8).
+- **New queries:** "roofing leads miami" also on /roofing-leads-florida (55); "roofer lead generation" (72, /roofing-lead-generation).
+- **Growing:** "digital marketing for roofers" 139 impressions at 35.4; "google ads for roofers" 104 at 56.2 (third query over 100); "social media marketing for roofers" 61 at 71.6; "roofing marketing" 41 at 70.2.
+- **Target keywords:** "roofing leads nashville" 5; "roofing advertising ideas" 21.4; "roofing company seo" 21; "how much do roofing leads cost" 35 (shared vs exclusive article) and 91; "roofing leads for sale" 42; "roofing contractor marketing" 68; "facebook ads for roofing companies" 68.5 (14 impressions); "roofing lead generation" 70.8; "roofing marketing agency" and "roofing leads" no impressions yet.
+- **Pages with impressions:** 61 (unchanged).
+- **Index status:** 10 pages rechecked, all indexed.
+- **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
+- **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
