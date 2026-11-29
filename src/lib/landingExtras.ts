@@ -218,11 +218,51 @@ export const extraGuide: Record<string, Guide> = {
       ],
     },
   ],
+  "/roof-replacement-leads": [
+    {
+      id: "replacement-results",
+      title: "Roof replacement leads: published results at a glance",
+      body: [
+        "These are the published campaigns behind this page. The first three rows are measured in signed work, which is the number that matters for roof replacement leads. Each row links to the full case study.",
+      ],
+      table: {
+        caption: "Published Facebook and Instagram campaigns. Results vary by market, offer and follow-up.",
+        head: ["Market", "Result", "Period", "Source"],
+        rows: [
+          ["Dallas, Texas", "$127,500 closed and 34 installs", "About 60 days", cs("dallas-roofer-127500-closed-34-installs")],
+          ["Florida", "$111,200 won revenue, 26 jobs won", "31 days", cs("florida-roofer-111k-31-days")],
+          ["Texas", "$77,100 won revenue", "30 days", cs("texas-roofer-77k-closed-30-days")],
+          ["Texas, $0-down offer", "686 homeowner leads at $5.31 each", "8 days", cs("texas-roofer-686-leads-8-days-0-down-offer")],
+          ["US", "1,480 leads at $4.77 each", "Five months", cs("1480-roofing-leads-4-77-cpl")],
+        ],
+      },
+    },
+    {
+      id: "replacement-vs-repair",
+      title: "Roof replacement leads vs roof repair leads",
+      body: [
+        "The two lead types need different offers and different follow-up. A campaign built for one will pull in the other, so decide which you want before the ads go live. If you want both, run them as separate campaigns: see [roof repair leads](/roof-repair-leads).",
+      ],
+      table: {
+        head: ["", "Roof replacement leads", "Roof repair leads"],
+        rows: [
+          ["Who they are", "Homeowners planning a full new roof", "Homeowners with a leak or damage right now"],
+          ["Offer that attracts them", "Financing, $0 down, warranty, a replacement package", "Fast inspection and repair"],
+          ["Decision time", "Weeks, while they compare quotes", "Hours or days"],
+          ["Follow-up", "Text and email for several weeks", "A call within five minutes"],
+          ["Qualifying questions", "Homeownership, roof age, timeline", "The problem, urgency, roof age"],
+          ["Measured by", "Installs and revenue", "Booked repairs, and replacements found on inspection"],
+        ],
+      },
+    },
+  ],
   "/roof-repair-leads": [
     {
       id: "repair-to-job",
       title: "How to turn a roof repair lead into a booked job",
-      body: ["Repair leads go to whoever responds first. These six steps are the routine we set up in the CRM for repair campaigns."],
+      body: [
+        "Repair leads go to whoever responds first. These six steps are the routine we set up in the CRM for repair campaigns. If you want homeowners planning a full new roof instead, that is a different campaign: see [roof replacement leads](/roof-replacement-leads).",
+      ],
       steps: [
         "**Call within five minutes.** A homeowner with a leak is calling other roofers too.",
         "**Confirm the problem.** Ask what happened, when, and for photos if they have them.",

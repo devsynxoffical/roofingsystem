@@ -849,7 +849,7 @@ export const replacementLeads: LandingDoc = {
     { href: "/roofing-crm-automation", label: "Roofing CRM automation", text: "Follow-up for long decisions" },
     { href: "/case-studies", label: "All case studies", text: "Every campaign, with the numbers" },
   ],
-  updated: "2026-11-24",
+  updated: "2026-11-29",
   formTitle: "Get more replacement jobs",
 };
 
@@ -1859,7 +1859,7 @@ export const repairLeads: LandingDoc = {
     { href: "/blog/roofing-lead-follow-up", label: "Lead follow-up guide", text: "Reply first, win the job" },
     { href: "/case-studies", label: "Case studies", text: "Real campaign numbers" },
   ],
-  updated: "2026-11-25",
+  updated: "2026-11-29",
   formTitle: "Get roof repair leads in your area",
 };
 

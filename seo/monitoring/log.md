@@ -767,3 +767,12 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Blog:** today's post already live.
 - **Page work (changes.md 78, deployed):** advertising ideas article expanded from 675 to about 1,240 words with two tables, a 5-step list and 2 new FAQs.
 - **Looked at, not changed:** /privatemastermind shows the homepage FAQs; a mastermind FAQ needs the owner's facts (format, length, cost), so it is an owner item.
+
+## 29 Nov 2026, 22:19 UTC (scheduled run)
+- **Search Console:** no new data since 20:19. 7d: 0 clicks, 1,868 impressions, position 54.4. 28d: 0 clicks, 1,877 impressions, position 54.4. No new queries, no movers of 3+ positions.
+- **Index status:** 5 pages checked (the inspection service was slow, so 5 instead of 10), all "Submitted and indexed", including today's post.
+- **Wrong-page queries (unchanged):** "roof replacement leads" on /roof-repair-leads (57.4, 7 impressions) ahead of /roof-replacement-leads (69.7, 3); "how much do roofing leads cost" on the shared vs exclusive article (36); "how to grow a roofing business" split.
+- **Target keywords:** unchanged ("roofing leads nashville" 5; "roofing company seo" 21; "roofing marketing agency" and "roofing leads" no impressions yet).
+- **Live health:** 77 URLs pass; 125 internal links, none broken; /llms.txt 200.
+- **Blog:** today's post already live.
+- **Page work (changes.md 79, deployed):** /roof-replacement-leads gained a published-results table and a replacement vs repair comparison table; /roof-repair-leads now links to it with the exact phrase.
