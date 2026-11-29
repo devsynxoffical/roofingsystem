@@ -654,3 +654,15 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Pages with impressions:** 61 (was 59).
 - **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
 - **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
+
+## 29 Nov 2026, 02:19 UTC (scheduled run)
+- **Search Console:** 7d: 0 clicks, 1,471 impressions (was 1,395), position 53.9 (was 53.8). 28d: 0 clicks, 1,480 impressions (was 1,404), position 53.9. 28 Nov now 322 impressions.
+- **AEO keyword:** "how much do roofing leads cost" now also shows at 35 (was only 91), but for /blog/shared-vs-exclusive-roofing-leads, not the cost article built for it. The cost article (indexed 26 Nov) shows for "roofing lead costs", "roofing leads prices" and "roofing lead generation pricing" (56 to 66). Watch; the scheduled answer-block work from 30 Nov should make the cost article the clearer match.
+- **Movers:** "roofing leads near me" 43 to 25.5 (/roofing-leads hub); "roofing leads florida" 64.5 to 57.8 (/roofing-leads-florida).
+- **New queries:** "roofing leads pay per lead" (31), "qualified storm leads" (55), "how to start a roofing business" (65), "storm lead provider" (67), "marketing for roofing contractors" (78, /roofing-marketing).
+- **Growing:** "digital marketing for roofers" 133 impressions at 35.4; "digital marketing for roofing companies" 110 at 47.3; "google ads for roofers" 99 at 56.4; "social media marketing for roofers" 55 at 71.2; "roofing marketing" 34 at 69.7; "roofing marketing strategies" 31, 78.3 to 75.8.
+- **Target keywords:** "roofing leads nashville" 5; "roofing advertising ideas" 21.4; "roofing company seo" 21; "roofing leads for sale" 42; "facebook ads for roofing companies" 67; "roofing contractor marketing" 68; "roofing lead generation" 70.8 (4 impressions); "roofing marketing agency" and "roofing leads" no impressions yet.
+- **Pages with impressions:** 61 (unchanged).
+- **Index status:** 10 pages rechecked, all indexed, including /roofing-website-design; /roofing-marketing recrawled 29 Nov 02:11.
+- **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
+- **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
