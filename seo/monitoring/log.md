@@ -677,3 +677,13 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Index status:** 10 pages rechecked, all indexed.
 - **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
 - **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
+
+## 29 Nov 2026, 06:19 UTC (scheduled run)
+- **Search Console:** 7d: 0 clicks, 1,565 impressions (was 1,532), position 54.3 (unchanged). 28d: 0 clicks, 1,574 impressions (was 1,541), position 54.3. 28 Nov now 416 impressions.
+- **Movers:** "roofing sales training courses" 86 to 75.5. "how to grow a roofing business" is still split between the grow article (45.2, 4 impressions) and the start article (54.4, 5 impressions).
+- **New queries:** "how to grow a roofing company" (53) and "how to grow your roofing business" (54) on the grow article; "how to generate roofing leads" (66); "roofers marketing" (66); "pre-qualified roofing leads" (67, /verified-roofing-leads); "marketing tips for roofers" (80).
+- **Target keywords:** "roofing leads nashville" 5; "roofing advertising ideas" 21.4; "roofing company seo" 21; "how much do roofing leads cost" 36 (shared vs exclusive article, 2 impressions); "roofing leads for sale" 42; "roofing contractor marketing" 68; "facebook ads for roofing companies" 68.5; "roofing lead generation" 70.8; "roofing marketing agency" and "roofing leads" no impressions yet.
+- **Pages with impressions:** 61 (unchanged).
+- **Index status:** 10 pages rechecked, all indexed; /instagram-ads-for-roofers recrawled 29 Nov 04:41.
+- **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
+- **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
