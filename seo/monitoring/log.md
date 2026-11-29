@@ -698,3 +698,14 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Index status:** 10 pages rechecked, all indexed.
 - **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
 - **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
+
+## 29 Nov 2026, 10:19 UTC (scheduled run)
+- **Search Console:** 7d: 0 clicks, 1,626 impressions (was 1,575), position 54.6 (was 54.3). 28d: 0 clicks, 1,635 impressions (was 1,584), position 54.5. 28 Nov now 477 impressions; 29 Nov no data yet.
+- **New page with impressions:** /roofing-website-design (indexed 28 Nov) first impression at position 16.
+- **Movers:** "roofing lead generation pricing" 63 to 60 (cost article); "roofing leads near me" 25.5 to 31 as impressions grew to 3; "roofing manufacturer marketing programs" 30 to 36.4 (7 impressions).
+- **New queries:** "digital marketing roofing companies" (71), "roofing pay per lead" (74.5, /pay-per-lead-roofing), "roofing contractors digital marketing" (76, /roofing-marketing).
+- **Target keywords:** unchanged: "roofing leads nashville" 5; "roofing advertising ideas" 21.4; "roofing company seo" 21; "how much do roofing leads cost" 36; "roofing leads for sale" 42; "roofing contractor marketing" 68; "facebook ads for roofing companies" 68.5; "roofing lead generation" 70.8; "roofing marketing agency" and "roofing leads" no impressions yet.
+- **Pages with impressions:** 63 (was 62).
+- **Index status:** 10 pages rechecked, all indexed.
+- **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
+- **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
