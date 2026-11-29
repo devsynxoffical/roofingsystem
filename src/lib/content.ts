@@ -4,6 +4,8 @@
   where a number appears, it is the company's own published commitment.
 */
 
+import { dailyPosts } from "./posts";
+
 export type Block =
   | { type: "h2"; text: string; id: string }
   | { type: "h3"; text: string }
@@ -1864,5 +1866,5 @@ export const costReport: ContentDoc = {
   ],
 };
 
-export const articles = [costPerLeadStudy, roofingLeadsCost, chooseLeadGenCompany, howToGetRoofingLeads, digitalMarketingRoofing, offSeasonRoofing, startRoofingCompany, growRoofingBusiness, salesTraining, marketingIdeas, freeRoofingLeads, insuranceLeads, roofingAdvertisingIdeas, sharedVsExclusive, leadFollowUp];
+export const articles: ContentDoc[] = [...dailyPosts, costPerLeadStudy, roofingLeadsCost, chooseLeadGenCompany, howToGetRoofingLeads, digitalMarketingRoofing, offSeasonRoofing, startRoofingCompany, growRoofingBusiness, salesTraining, marketingIdeas, freeRoofingLeads, insuranceLeads, roofingAdvertisingIdeas, sharedVsExclusive, leadFollowUp];
 export const getArticle = (slug: string) => articles.find((a) => a.slug === slug);

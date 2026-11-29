@@ -15,6 +15,7 @@ import { Process } from "../components/sections/Process";
 import { Guarantee } from "../components/sections/Guarantee";
 import { Footer } from "../components/Footer";
 import { RoofingLeadsSection } from "../components/sections/RoofingLeadsSection";
+import { MarketResults } from "../components/sections/MarketResults";
 
 export const metadata: Metadata = pageMeta({
   title: "Roofing Marketing Agency for Roofers: SEO and Facebook Ads",
@@ -36,6 +37,7 @@ export default function Home() {
         <MastermindVideo />
         <BenefitsSection />
         <RoofingLeadsSection />
+        <MarketResults />
         <InteractiveImageAccordion />
         <Process />
         <PipelineMotion />

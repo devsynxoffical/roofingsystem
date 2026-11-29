@@ -74,3 +74,24 @@ Source: seo/aeo-geo-plan-2026-11-24.md (DEVSYNX, 24 Nov 2026). Only section 7 (r
 4. Disavow upload (303 domains), Bing Webmaster Tools with sitemap, GA4 key events (form, /book, phone).
 5. Yes or no on 301s from scalewithads.us /facebook-ads-for-roofing-companies and milliondollarmedia.us /facebook-ads-for-roofers (other repositories).
 6. Off-site: list outreach, Reddit answers, YouTube case study videos, directories, podcasts.
+
+## 29 Nov 2026: 7-day rule removed (owner instruction)
+
+The owner asked to drop the 7-day rule and start page work now. From this date, pages can be improved as soon as the data or the plan calls for it.
+
+### Done 29 Nov
+- Quick answer block (H2 question plus a 40 to 60 word answer, also in FAQ schema and /llms-full.txt) on all 23 landing pages: 18 service pages, the /roofing-leads hub and the 4 city pages.
+- Result tables: /roofing-leads-texas and /roofing-leads-florida (state hubs, with links to their city pages), /roofing-leads (markets and proof), /verified-roofing-leads (verified lead costs), /pay-per-lead-roofing (shared vs exclusive vs owned).
+- Numbered step sections: /commercial-roofing-leads, /roof-repair-leads, /roofing-landing-pages, /roofing-website-design.
+- Homepage: "Results by market" table (6 published campaigns with spend, leads, cost per lead and source) and a "Markets we serve" strip linking the hub, state and city pages.
+- Case studies link to their city page (Dallas, Houston, Miami) and to the cost report.
+- Daily blog started: seo/blog-plan.md (21 queued topics from Search Console queries); first post /blog/social-media-marketing-for-roofers.
+- /instagram-ads-for-roofers retitled "Instagram Ads for Roofers: Reels, Stories and Feed Leads" so the new post owns "social media marketing for roofers".
+
+### Still open from the scheduled tables
+- /google-ads-for-roofers cost table (needs the Semrush click prices rechecked before publishing).
+- /roofing-marketing "how to choose among roofing marketing companies" criteria list.
+- /roofing-landing-pages and /roofing-website-design price tables (need the owner's prices).
+- /roofing-crm-automation comparison with popular roofing CRMs (missed call text back belongs to a sister site's lane).
+- /privatemastermind outcomes section and FAQ.
+- /blog/how-much-do-roofing-leads-cost: "Are roofing leads worth it?" answer box (also queued as a post for 10 Dec).

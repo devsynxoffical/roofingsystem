@@ -30,6 +30,7 @@ import { ProofGallery, type ProofItem } from "@/components/landing/ProofGallery"
 import { caseMedia, getCaseStudy, type CaseStudy } from "@/lib/caseStudies";
 import type { IconName, LandingDoc } from "@/lib/landings";
 import { JsonLd, breadcrumbSchema } from "@/lib/seo";
+import { withExtras } from "@/lib/landingExtras";
 import { site } from "@/lib/site";
 
 export const ICONS: Record<IconName, LucideIcon> = {
@@ -53,7 +54,8 @@ export const ICONS: Record<IconName, LucideIcon> = {
 
 const cases = (slugs: string[]) => slugs.map(getCaseStudy).filter((c): c is CaseStudy => Boolean(c));
 
-export function LandingPage({ doc }: { doc: LandingDoc }) {
+export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
+  const doc = withExtras(raw);
   const url = `${site.url}${doc.path}`;
   const crumbs = doc.breadcrumbs ?? [{ name: doc.breadcrumb, path: doc.path }];
   const proof: ProofItem[] = cases(doc.proofSlugs).map((c) => {
@@ -89,7 +91,11 @@ export function LandingPage({ doc }: { doc: LandingDoc }) {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: doc.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    mainEntity: [
+      // The quick answer is visible on the page, so it is part of the FAQ schema too (unless a FAQ already asks it).
+      ...(doc.answer && !doc.faqs.some((f) => f.q === doc.answer!.q) ? [doc.answer] : []),
+      ...doc.faqs,
+    ].map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
   };
 
   return (
@@ -160,6 +166,20 @@ export function LandingPage({ doc }: { doc: LandingDoc }) {
             ))}
           </ul>
         </section>
+
+        {/* QUICK ANSWER: the question as an H2 plus a 40 to 60 word answer, for searchers and AI assistants */}
+        {doc.answer && (
+          <section aria-labelledby="quick-answer" className="bg-white pt-16 text-zinc-900 md:pt-20">
+            <div className="container-x">
+              <div className="relative mx-auto max-w-4xl overflow-hidden rounded-3xl border border-[#ed1c24]/25 bg-gradient-to-br from-[#fff1f2] via-white to-white p-7 shadow-[0_25px_60px_-40px_rgba(237,28,36,0.55)] sm:p-10">
+                <span className="absolute inset-y-0 left-0 w-1.5 bg-[#ed1c24]" aria-hidden />
+                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b3111a]">Quick answer</p>
+                <h2 id="quick-answer" className="mt-3 text-balance text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl">{doc.answer.q}</h2>
+                <p className="mt-4 text-[1.0625rem] leading-[1.8] text-zinc-700 sm:text-lg">{doc.answer.a}</p>
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* PROBLEMS (light) */}
         <section className="bg-white py-20 text-zinc-900 md:py-24">
@@ -313,6 +333,39 @@ export function LandingPage({ doc }: { doc: LandingDoc }) {
                       <Inline text={p} />
                     </p>
                   ))}
+                  {g.steps && (
+                    <ol className="mt-5 space-y-3">
+                      {g.steps.map((st, j) => (
+                        <li key={j} className="flex gap-3 text-[1.0625rem] leading-[1.7] text-zinc-700 [&_strong]:!text-zinc-900">
+                          <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-full bg-[#ed1c24] text-xs font-extrabold text-white">{j + 1}</span>
+                          <span><Inline text={st} /></span>
+                        </li>
+                      ))}
+                    </ol>
+                  )}
+                  {g.table && (
+                    <div className="mt-6 overflow-x-auto rounded-2xl border border-zinc-200">
+                      <table className="w-full min-w-[520px] border-collapse text-left text-[0.95rem]">
+                        {g.table.caption && <caption className="caption-bottom px-4 py-3 text-left text-xs text-zinc-500"><Inline text={g.table.caption} /></caption>}
+                        <thead>
+                          <tr className="bg-zinc-50">
+                            {g.table.head.map((h) => (
+                              <th key={h} scope="col" className="border-b border-zinc-200 px-4 py-3 text-xs font-bold uppercase tracking-wider text-zinc-600">{h}</th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {g.table.rows.map((r, j) => (
+                            <tr key={j} className="border-b border-zinc-100 last:border-0">
+                              {r.map((c, k) => (
+                                <td key={k} className={`px-4 py-3 align-top text-zinc-700 ${k === 0 ? "font-semibold text-zinc-900" : ""}`}><Inline text={c} /></td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
                 </div>
               ))}
             </article>

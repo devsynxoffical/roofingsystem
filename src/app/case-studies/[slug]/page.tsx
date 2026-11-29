@@ -35,7 +35,7 @@ function guidesFor(c: CaseStudy) {
   const text = [c.title, c.summary, ...c.story, ...c.highlights].join(" ").toLowerCase();
   const out: { href: string; label: string; why: string }[] = [];
   if (/cost per lead|cpl|\$\d/.test(text))
-    out.push({ href: "/blog/roofing-facebook-ads-cost-per-lead", label: "Roofing Facebook ads cost per lead", why: "How this compares with 15 campaigns" });
+    out.push({ href: "/roofing-lead-cost-report-2026", label: "Roofing lead cost report 2026", why: "How this compares with 18 campaigns" });
   if (/follow-up|follow up|crm|nurture|otp|verif/.test(text))
     out.push({ href: "/blog/roofing-lead-follow-up", label: "How to follow up on roofing leads", why: "The follow-up process behind verified leads" });
   if (/shared|\$80|\$100|\$150|garbage|junk|lead seller|pay-per-lead|ppl/.test(text))
@@ -48,8 +48,12 @@ function guidesFor(c: CaseStudy) {
   if (/installs|closed/.test(text)) out.unshift({ href: "/roof-replacement-leads", label: "Roof replacement leads", why: "Campaigns built for high-value jobs" });
   if (/texas|dallas/.test(text)) out.unshift({ href: "/roofing-leads-texas", label: "Roofing leads in Texas", why: "All our Texas campaigns in one place" });
   if (/florida/.test(text)) out.unshift({ href: "/roofing-leads-florida", label: "Roofing leads in Florida", why: "All our Florida campaigns in one place" });
+  // City pages: link a case study to the city it ran in.
+  if (/dallas/.test(text)) out.unshift({ href: "/roofing-leads/dallas-tx", label: "Roofing leads in Dallas", why: "The Dallas market and this result" });
+  if (/houston/.test(text)) out.unshift({ href: "/roofing-leads/houston-tx", label: "Roofing leads in Houston", why: "The Houston roofing market" });
+  if (/miami/.test(text)) out.unshift({ href: "/roofing-leads/miami-fl", label: "Roofing leads in Miami", why: "The Miami market and this result" });
   if (c.category === "Masterminds") out.unshift({ href: "/privatemastermind", label: "Free mastermind training", why: "Watch a full recorded session" });
-  return out.filter((g, i, a) => a.findIndex((x) => x.href === g.href) === i).slice(0, 6);
+  return out.filter((g, i, a) => a.findIndex((x) => x.href === g.href) === i).slice(0, 7);
 }
 
 const UPDATED = "2026-11-18";

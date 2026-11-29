@@ -72,6 +72,7 @@ export const serviceLinks = [
     { label: "How much do roofing leads cost?", href: "/blog/how-much-do-roofing-leads-cost" },
     { label: "How to get roofing leads", href: "/blog/how-to-get-roofing-leads" },
     { label: "Roofing advertising ideas", href: "/blog/roofing-advertising-ideas" },
+    { label: "Social media marketing for roofers", href: "/blog/social-media-marketing-for-roofers" },
     { label: "All services", href: "/services" },
   ] },
 ] as const;
@@ -94,6 +95,7 @@ export const blogLinks = [
     { label: "How to grow a roofing business", href: "/blog/how-to-grow-a-roofing-business" },
     { label: "Roofing sales training", href: "/blog/roofing-sales-training" },
     { label: "Roofing advertising ideas", href: "/blog/roofing-advertising-ideas" },
+    { label: "Social media marketing for roofers", href: "/blog/social-media-marketing-for-roofers" },
     { label: "Facebook ads cost per lead study", href: "/blog/roofing-facebook-ads-cost-per-lead" },
     { label: "How to follow up on roofing leads", href: "/blog/roofing-lead-follow-up" },
     { label: "Roofing lead cost report 2026", href: "/roofing-lead-cost-report-2026" },

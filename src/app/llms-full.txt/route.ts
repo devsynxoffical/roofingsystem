@@ -1,5 +1,6 @@
 export const dynamic = "force-static";
 
+import { withExtras } from "@/lib/landingExtras";
 import { site } from "@/lib/site";
 import { landings, type LandingDoc } from "@/lib/landings";
 import { services, articles, costReport, type ContentDoc, type Block } from "@/lib/content";
@@ -14,11 +15,18 @@ const u = (path: string) => `${site.url}${path}`;
 const md = (s: string) =>
   s.replace(/\[([^\]]+)\]\((\/[^)]*)\)/g, (_, t, h) => `${t} (${u(h)})`).replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1 ($2)").replace(/\*\*/g, "");
 
-function landing(d: LandingDoc): string[] {
+function landing(raw: LandingDoc): string[] {
+  const d = withExtras(raw);
   const out = [`## ${d.h1}`, `URL: ${u(d.path)}`, "", md(d.intro), ""];
+  if (d.answer) out.push(`### ${d.answer.q}`, d.answer.a, "");
   out.push(`### ${d.problems.title}`, ...d.problems.cards.map((c) => `- ${c.title}: ${md(c.text)}`), "");
   out.push(`### ${d.features.title}`, ...d.features.cards.map((c) => `- ${c.title}: ${md(c.text)}`), "");
-  for (const g of d.guide) out.push(`### ${g.title}`, ...g.body.map(md), "");
+  for (const g of d.guide) {
+    out.push(`### ${g.title}`, ...g.body.map(md));
+    if (g.steps) out.push(...g.steps.map((st, i) => `${i + 1}. ${md(st)}`));
+    if (g.table) out.push(`| ${g.table.head.join(" | ")} |`, `|${g.table.head.map(() => "---").join("|")}|`, ...g.table.rows.map((r) => `| ${r.map(md).join(" | ")} |`));
+    out.push("");
+  }
   out.push("### FAQ", ...d.faqs.flatMap((f) => [`Q: ${f.q}`, `A: ${f.a}`]), "");
   return out;
 }

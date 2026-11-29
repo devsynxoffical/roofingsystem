@@ -28,7 +28,9 @@ export type LandingDoc = {
   proofSlugs: string[];
   process: { title: string; text: string }[];
   compare: { title: string; intro: string; bad: { title: string; points: string[] }; good: { title: string; points: string[] } };
-  guide: { id: string; title: string; body: string[] }[];
+  /** Quick answer shown under the stats: an H2 that repeats the question plus a 40 to 60 word answer (plain text, also in FAQ schema). */
+  answer?: { q: string; a: string };
+  guide: { id: string; title: string; body: string[]; steps?: string[]; table?: { caption?: string; head: string[]; rows: string[][] } }[];
   faqs: { q: string; a: string }[];
   related: { href: string; label: string; text: string }[];
   /** Optional text under the "Keep reading" heading. */
@@ -56,7 +58,7 @@ const PROCESS_BASE = [
 export const instagramAds: LandingDoc = {
   slug: "instagram-ads-for-roofers",
   path: "/instagram-ads-for-roofers",
-  title: "Instagram and Social Media Marketing for Roofers",
+  title: "Instagram Ads for Roofers: Reels, Stories and Feed Leads",
   description:
     "How roofing companies use Instagram ads (Reels, Stories, Feed) inside Meta Ads to get exclusive homeowner leads, with real campaign numbers and costs.",
   eyebrow: "Instagram ads for roofing companies",
