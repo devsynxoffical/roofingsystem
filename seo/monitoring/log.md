@@ -739,3 +739,9 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Index status:** 10 pages rechecked, all indexed.
 - **Live health:** 76 URLs pass; 124 internal links, none broken; /llms.txt 200.
 - **Page work:** none (7-day window; scheduled items start 30 Nov). **Waiting to deploy:** nothing.
+
+## 29 Nov 2026, deploy (owner request: start AEO and GEO work, daily blog)
+- 7-day rule removed by the owner. Deployed changes.md entry 76: quick answers on 23 landing pages, result tables and steps, homepage results-by-market table, case study city links, daily blog plan and first post (/blog/social-media-marketing-for-roofers). Live in under 2 minutes; checked pages return 200.
+- IndexNow sent for 69 new or changed URLs (200); Search Console sitemap resubmitted (204). Sitemap now 77 URLs.
+- Scheduled task updated: no 7-day rule, one blog post per day from seo/blog-plan.md, page work every run, automatic deploy and submission.
+- New tool: seo/tools/audit_built.py (page audit after each build).
