@@ -776,3 +776,11 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Live health:** 77 URLs pass; 125 internal links, none broken; /llms.txt 200.
 - **Blog:** today's post already live.
 - **Page work (changes.md 79, deployed):** /roof-replacement-leads gained a published-results table and a replacement vs repair comparison table; /roof-repair-leads now links to it with the exact phrase.
+
+## 30 Nov 2026, 00:19 UTC (scheduled run, Monday)
+- **Search Console:** no new data since 20:19 on 29 Nov. 7d: 0 clicks, 1,868 impressions, position 54.4. 28d: 0 clicks, 1,877 impressions, position 54.4. No new queries, no movers.
+- **Index status:** new post /blog/roofing-marketing-plan is "Discovered, currently not indexed" minutes after publishing (expected). The other 5 pages checked are indexed.
+- **Target keywords:** unchanged ("roofing leads nashville" 5; "roofing advertising ideas" 20.7; "roofing company seo" 21; "roofing marketing agency" and "roofing leads" no impressions yet).
+- **Blog:** day 2 post published, /blog/roofing-marketing-plan. Queue refilled with 7 Monday topics (20 to 26 Dec).
+- **Page work (changes.md 80, deployed):** exact-phrase links to the social media post from the Instagram page and the digital marketing article (the two pages Google shows for "social media marketing for roofers").
+- **Submission:** IndexNow 200, sitemap resubmitted; sitemap now 78 URLs.
