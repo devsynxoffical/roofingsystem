@@ -829,3 +829,10 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Live health:** 84 URLs pass; 132 internal links, none broken; /llms.txt 200.
 - **Blog:** today's post already live.
 - **Page work:** none; edits to existing pages on hold pending the owner's answer on the 7-day rule.
+
+## 30 Nov 2026, 16:19 UTC (scheduled run)
+- **Search Console:** no new data (latest day is still 29 Nov). 7d: 0 clicks, 1,868 impressions, position 54.4. 28d: 0 clicks, 1,877 impressions, position 54.4. No new queries, no movers.
+- **Index status:** 7 pages checked, all indexed. Recrawled today: /verified-roofing-leads (14:58 UTC) and /commercial-roofing-leads (10:42 UTC).
+- **Live health:** 84 URLs pass; 132 internal links, none broken; /llms.txt 200.
+- **Blog:** today's post already live.
+- **Page work:** none; edits to existing pages on hold pending the owner's answer on the 7-day rule.
