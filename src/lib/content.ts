@@ -50,7 +50,7 @@ export const facebookAdsForRoofers: ContentDoc = {
   intro:
     "Most roofers who say Facebook ads \"don't work\" ran ads without the rest of the system behind them. We build and run Meta (Facebook and Instagram) ads for $1M+ roofing companies as one part of a complete client acquisition system, so every click has an offer, a page, a follow-up sequence and a qualification step waiting for it.",
   published: "2026-11-16",
-  updated: "2026-11-24",
+  updated: "2026-11-30",
   breadcrumbs: [{ name: "Facebook Ads for Roofers", path: "/facebook-ads-for-roofers" }],
   ctaTitle: "See what a Meta ads system would look like for your roofing company",
   shortAnswer:
@@ -120,7 +120,7 @@ export const facebookAdsForRoofers: ContentDoc = {
     { type: "h3", text: "3. Optimize toward booked appointments" },
     {
       type: "p",
-      text: "We judge campaigns on qualified appointments and closed roofing projects, not on clicks or cost per lead alone. (For reference, here is [what cost per lead looked like across 15 of our roofing campaigns](/blog/roofing-facebook-ads-cost-per-lead).) Creatives, audiences and follow-up are adjusted as the data shows what is working in your market.",
+      text: "We judge campaigns on qualified appointments and closed roofing projects, not on clicks or cost per lead alone. (For reference, here is [what cost per lead looked like across our 18 published roofing campaigns](/roofing-lead-cost-report-2026).) Creatives, audiences and follow-up are adjusted as the data shows what is working in your market.",
     },
     { type: "h3", text: "4. You run the appointments and close" },
     {
@@ -147,7 +147,7 @@ export const facebookAdsForRoofers: ContentDoc = {
     { type: "h2", id: "cost", text: "How much do Facebook ads cost for roofers?" },
     {
       type: "p",
-      text: "You set the budget, and the offer, creative and follow-up decide what each lead costs. Across 15 of our roofing campaigns on Meta, cost per lead ranged from $3.75 to $24, with a median of $11.41. Budgets in our case studies ran from $93 for a single day to $24,902 for a pay-per-lead agency.",
+      text: "You set the budget, and the offer, creative and follow-up decide what each lead costs. Across our 18 published roofing campaigns on Meta, cost per lead ranged from $3.75 to $24, with a median of $13.40. Budgets in our case studies ran from $93 for a single day to $24,902 for a pay-per-lead agency.",
     },
     {
       type: "p",
@@ -190,7 +190,7 @@ export const facebookAdsForRoofers: ContentDoc = {
     },
     {
       q: "How much do Facebook ads cost for roofers?",
-      a: "Across 15 of our roofing campaigns on Meta, cost per lead ranged from $3.75 to $24, with a median of $11.41. The budget is yours to set; the offer, creative and follow-up decide the cost per lead.",
+      a: "Across our 18 published roofing campaigns on Meta, cost per lead ranged from $3.75 to $24, with a median of $13.40. The budget is yours to set; the offer, creative and follow-up decide the cost per lead.",
     },
     {
       q: "How fast do Facebook ads produce roofing leads?",
@@ -772,20 +772,20 @@ export const howToGetRoofingLeads: ContentDoc = {
   kind: "article",
   title: "How to Get Roofing Leads: 9 Free and Paid Ways Compared",
   description:
-    "How to get roofing leads in 2026: 9 free and paid methods compared by cost, speed and control, with real cost-per-lead data from 15 roofing campaigns.",
+    "How to get roofing leads in 2026: 9 free and paid methods compared by cost, speed and control, with real cost-per-lead data from 18 roofing campaigns.",
   eyebrow: "Roofing lead generation guide",
   h1: "How to Get Roofing Leads: 9 Free and Paid Ways, Compared",
   intro:
     "There is no single best way to get roofing leads. Free methods build trust but grow slowly; paid methods are fast but cost money every month. Here are the nine methods roofing companies use, what each one costs, and how to combine them.",
   published: "2026-11-20",
-  updated: "2026-11-20",
+  updated: "2026-11-30",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "How to Get Roofing Leads", path: "/blog/how-to-get-roofing-leads" },
   ],
   ctaTitle: "Want a roofing lead system you own?",
   shortAnswer:
-    "The best way to get roofing leads is to combine free sources (Google Business Profile, reviews, referrals and job-site marketing) with one paid channel you control, such as Meta ads under your own brand. Across 15 of our roofing Meta campaigns, the median cost per lead was $11.41.",
+    "The best way to get roofing leads is to combine free sources (Google Business Profile, reviews, referrals and job-site marketing) with one paid channel you control, such as Meta ads under your own brand. Across our 18 published roofing campaigns, the median cost per lead was $13.40.",
   blocks: [
     { type: "h2", id: "free", text: "Free ways to get roofing leads" },
     { type: "p", text: "Free roofing leads cost time instead of money. They are slower, but they build the reviews and reputation that make every paid channel cheaper." },
@@ -820,7 +820,7 @@ export const howToGetRoofingLeads: ContentDoc = {
         "**Verify and follow up instantly.** Phone verification and an automatic text and email within minutes turn leads into inspections.",
       ],
     },
-    { type: "p", text: "Across 15 of our roofing Meta campaigns, the median cost per lead was $11.41 ([full study](/blog/roofing-facebook-ads-cost-per-lead)). See how the system works in [roofing Facebook ads](/facebook-ads-for-roofers) and [Instagram ads for roofers](/instagram-ads-for-roofers)." },
+    { type: "p", text: "Across our 18 published roofing campaigns, the median cost per lead was $13.40 ([roofing lead cost report](/roofing-lead-cost-report-2026)). See how the system works in [roofing Facebook ads](/facebook-ads-for-roofers) and [Instagram ads for roofers](/instagram-ads-for-roofers)." },
     { type: "h2", id: "compare", text: "Which method is the best way to get roofing leads?" },
     {
       type: "table",
@@ -830,7 +830,7 @@ export const howToGetRoofingLeads: ContentDoc = {
         ["Google Business Profile and reviews", "Free (time)", "Slow", "Yes"],
         ["Referrals and job-site marketing", "Low", "Slow", "Yes"],
         ["Community groups", "Free (time)", "Slow", "Yes"],
-        ["Meta ads under your brand", "Ad spend; our median $11.41 per lead", "Fast", "Yes"],
+        ["Meta ads under your brand", "Ad spend; our median $13.40 per lead", "Fast", "Yes"],
         ["Google Ads / Local Services Ads", "High cost per click", "Fast", "Yes"],
         ["Bought leads", "Per lead, ongoing", "Fast", "Often shared"],
       ],
@@ -844,8 +844,8 @@ export const howToGetRoofingLeads: ContentDoc = {
   ],
   faqs: [
     { q: "How do I get free roofing leads?", a: "Through your Google Business Profile, reviews, referrals, yard signs and door hangers around jobs, and helpful posts in local community groups. They take time but cost little." },
-    { q: "What is the best way to get roofing leads?", a: "Combine free sources that build trust with one paid channel you control. For many roofers that is Meta ads under their own brand; our 15 roofing campaigns had a median cost per lead of $11.41." },
-    { q: "How do I get roofing leads on Facebook?", a: "Run a Meta lead campaign (not a boosted post) with a specific offer, real job photos or video, phone verification and instant follow-up. Across 15 of our roofing campaigns the median cost per lead was $11.41." },
+    { q: "What is the best way to get roofing leads?", a: "Combine free sources that build trust with one paid channel you control. For many roofers that is Meta ads under their own brand; our 18 published roofing campaigns had a median cost per lead of $13.40." },
+    { q: "How do I get roofing leads on Facebook?", a: "Run a Meta lead campaign (not a boosted post) with a specific offer, real job photos or video, phone verification and instant follow-up. Across our 18 published roofing campaigns the median cost per lead was $13.40." },
     { q: "Should I buy roofing leads?", a: "Bought leads are fast but often shared with other roofers and stop when you stop paying. An owned system costs more effort up front but keeps working." },
     { q: "How fast can I get roofing leads?", a: "Paid ads can produce leads within days; one of our campaigns produced 25 leads on its first day. Free methods take weeks to months." },
   ],
@@ -1073,7 +1073,7 @@ export const chooseLeadGenCompany: ContentDoc = {
   intro:
     "Roofing lead generation companies range from lead sellers to full-service agencies. Some are excellent; some resell the same homeowner to five roofers. These 10 questions separate them quickly.",
   published: "2026-11-23",
-  updated: "2026-11-23",
+  updated: "2026-11-30",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Choosing a Roofing Lead Generation Company", path: "/blog/how-to-choose-a-roofing-lead-generation-company" },
@@ -1128,7 +1128,7 @@ export const chooseLeadGenCompany: ContentDoc = {
     { q: "What is the best roofing lead generation company?", a: "The best one for you gives exclusive, verified leads, lets you own the assets, shows real campaign numbers and measures cost per signed job. Use the 10 questions above to compare." },
     { q: "Which roofing lead generation companies should I compare?", a: "Compare four types: shared marketplaces such as Angi, HomeAdvisor and Thumbtack; exclusive lead vendors such as 99 Calls; Google Local Services Ads; and owned systems such as Roofing Systems Co. Judge each by exclusivity, verification, total cost, published results and who owns the data." },
     { q: "Should I buy leads or build my own system?", a: "Buying leads is faster to start; an owned system costs more effort up front but keeps working and the leads are exclusive. Many roofers start with one and move to the other." },
-    { q: "How much do roofing lead generation companies charge?", a: "Pay-per-lead vendors price per lead (around $55 in published Texas prices); agencies usually charge a management fee plus ad spend. Our own Meta campaigns had a median ad cost of $11.41 per lead." },
+    { q: "How much do roofing lead generation companies charge?", a: "Pay-per-lead vendors price per lead (around $55 in published Texas prices); agencies usually charge a management fee plus ad spend. Our own Meta campaigns had a median ad cost of $13.40 per lead across 18 published campaigns." },
   ],
   related: [
     { href: "/", label: "Exclusive roofing leads" },
@@ -1151,7 +1151,7 @@ export const digitalMarketingRoofing: ContentDoc = {
   intro:
     "Roofers hear a lot of advice about digital marketing. This guide compares the channels that actually bring roofing leads, what each one costs, and how to tell whether it is working, using numbers from roofing campaigns we have run.",
   published: "2026-11-24",
-  updated: "2026-11-24",
+  updated: "2026-11-30",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Digital Marketing for Roofing Companies", path: "/blog/digital-marketing-for-roofing-companies" },
@@ -1176,10 +1176,10 @@ export const digitalMarketingRoofing: ContentDoc = {
     { type: "h2", id: "channels", text: "Roofing marketing channels compared" },
     {
       type: "table",
-      caption: "Typical costs by channel. Meta figures are from our 15 roofing campaigns; Google and vendor figures are cited in our cost guide.",
+      caption: "Typical costs by channel. Meta figures are from our 18 published roofing campaigns; Google and vendor figures are cited in our cost guide.",
       head: ["Channel", "Best for", "Speed", "Typical cost"],
       rows: [
-        ["Facebook and Instagram ads", "Steady homeowner leads, replacement and financing offers", "Days", "$3.75 to $24 per lead (median $11.41)"],
+        ["Facebook and Instagram ads", "Steady homeowner leads, replacement and financing offers", "Days", "$3.75 to $24 per lead (median $13.40)"],
         ["Google Ads", "Urgent repair and replacement searches", "Days", "$18 to $42 per click"],
         ["Exclusive pay-per-lead vendors", "Quick volume without running ads", "Days", "Around $55 per lead"],
         ["Google Business Profile and reviews", "Local trust and map listings", "Months", "Free (time)"],
@@ -1188,7 +1188,7 @@ export const digitalMarketingRoofing: ContentDoc = {
     },
     {
       type: "p",
-      text: "Sources and detail for every figure are in [how much roofing leads cost](/blog/how-much-do-roofing-leads-cost) and our [cost per lead study across 15 roofing campaigns](/blog/roofing-facebook-ads-cost-per-lead).",
+      text: "Sources and detail for every figure are in [how much roofing leads cost](/blog/how-much-do-roofing-leads-cost) and the [roofing lead cost report](/roofing-lead-cost-report-2026), which covers 18 published campaigns.",
     },
 
     { type: "h2", id: "paid-social", text: "Paid social: where most of our roofing leads come from" },
@@ -1236,7 +1236,7 @@ export const digitalMarketingRoofing: ContentDoc = {
   faqs: [
     { q: "What is digital marketing for roofing companies?", a: "Using online channels to win roofing jobs: Google Business Profile and reviews, a website and landing pages, Facebook, Instagram and Google ads, and follow-up through a CRM, text and email. It works best when these parts are connected as one system." },
     { q: "What is the best digital marketing for roofers?", a: "The one that produces signed jobs at a profit in your market. For most $1M+ roofing companies that means paid social for steady homeowner leads, search for urgent repairs, a matching landing page and fast follow-up." },
-    { q: "How much does digital marketing cost for a roofing company?", a: "It depends on your market and budget. In our 15 roofing campaigns on Facebook and Instagram, cost per lead ranged from $3.75 to $24, with a median of $11.41. Google Ads clicks for roofing searches cost around $18 to $42." },
+    { q: "How much does digital marketing cost for a roofing company?", a: "It depends on your market and budget. In our 18 published roofing campaigns on Facebook and Instagram, cost per lead ranged from $3.75 to $24, with a median of $13.40. Google Ads clicks for roofing searches cost around $18 to $42." },
     { q: "Is Facebook or Google better for roofing companies?", a: "Google catches people already searching, while Facebook reaches homeowners earlier and often at a lower cost per lead. Many roofing companies use both: Facebook for volume and Google for urgent repairs." },
     { q: "How do I know if my roofing marketing is working?", a: "Track cost per booked inspection and cost per signed job, not just cost per lead, and tag every lead with its source in your CRM so you can see which channel produced the revenue." },
   ],
