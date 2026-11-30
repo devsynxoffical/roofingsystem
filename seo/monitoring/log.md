@@ -815,3 +815,10 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Search Console:** no new data. 7d: 0 clicks, 1,868 impressions, position 54.4. 28d: 0 clicks, 1,877 impressions, position 54.4.
 - **Index status:** 6 pages checked, all indexed.
 - **Owner brief (30 Nov):** six new pages built and deployed (changes.md 85). The brief brings back a 7-day rule; every existing page was edited in the last 7 days, so no existing page was upgraded this run. Owner asked which rule applies on this site.
+
+## 30 Nov 2026, 12:19 UTC (scheduled run)
+- **Search Console:** no new data. 7d: 0 clicks, 1,868 impressions, position 54.4. 28d: 0 clicks, 1,877 impressions, position 54.4. No new queries, no movers.
+- **Index status (new pages, about two hours after publishing):** /facebook-ads-vs-google-ads-for-roofers "Submitted and indexed" (crawled 10:44 UTC); /exclusive-roofing-leads and /roofing-marketing-statistics "Discovered, currently not indexed"; /about, /roofing-lead-cost-calculator and /how-long-does-roofing-marketing-take "URL is unknown to Google" (sitemap not reread yet). Today's blog post is indexed.
+- **Live health:** 84 URLs pass; 132 internal links, none broken; /llms.txt 200.
+- **Blog:** today's post already live.
+- **Page work:** none. Edits to existing pages are on hold until the owner says whether the 7-day rule from the 30 Nov brief applies to this site.
