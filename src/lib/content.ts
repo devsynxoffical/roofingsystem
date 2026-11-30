@@ -989,20 +989,20 @@ export const roofingLeadsCost: ContentDoc = {
   kind: "article",
   title: "How Much Do Roofing Leads Cost? 2026 Prices by Source",
   description:
-    "What roofing leads cost in 2026: Facebook ads (median $11.41 across 15 campaigns), Google clicks ($18–$22+), pay-per-lead vendors (~$55) and shared leads.",
+    "What roofing leads cost in 2026: Facebook ads (median $13.40 across 18 campaigns), Google clicks ($18 to $42), pay-per-lead vendors (about $55).",
   eyebrow: "Roofing lead pricing",
   h1: "How Much Do Roofing Leads Cost? 2026 Prices by Source",
   intro:
     "Roofing lead prices vary more by source than by market. Here is what each source costs, using our own campaign data, Semrush click prices and published vendor prices, with links so you can check every number.",
   published: "2026-11-23",
-  updated: "2026-11-23",
+  updated: "2026-11-30",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "How Much Do Roofing Leads Cost?", path: "/blog/how-much-do-roofing-leads-cost" },
   ],
   ctaTitle: "Want to know what leads would cost in your market?",
   shortAnswer:
-    "Roofing leads typically cost $4 to $25 each from your own Facebook and Instagram ads (median $11.41 across our 15 roofing campaigns), around $55 each from exclusive pay-per-lead vendors, and $18 to $42 per click on Google before a single form is filled. The number that matters most is cost per signed job.",
+    "Roofing leads typically cost $4 to $25 each from your own Facebook and Instagram ads (median $13.40 across our 18 published campaigns), around $55 each from exclusive pay-per-lead vendors, and $18 to $42 per click on Google before a single form is filled. The number that matters most is cost per signed job.",
   blocks: [
     { type: "h2", id: "by-source", text: "Roofing lead cost by source" },
     {
@@ -1010,7 +1010,7 @@ export const roofingLeadsCost: ContentDoc = {
       caption: "Typical roofing lead costs by source. Sources linked in the text below.",
       head: ["Source", "Typical cost", "Exclusive?", "Notes"],
       rows: [
-        ["Your own Meta ads (Facebook and Instagram)", "$3.75–$24 per lead (median $11.41)", "Yes", "Our 15 roofing campaigns"],
+        ["Your own Meta ads (Facebook and Instagram)", "$3.75–$24 per lead (median $13.40)", "Yes", "Our 18 published campaigns, 11,190 leads"],
         ["Google Ads", "$18–$42 per click", "Yes", "Semrush CPC, Nov 2026; cost per lead is higher than per click"],
         ["Exclusive pay-per-lead vendors", "Around $55 per lead", "Yes", "Published Texas vendor price"],
         ["Shared lead sellers", "Varies", "No", "Same homeowner sold to several roofers"],
@@ -1020,7 +1020,7 @@ export const roofingLeadsCost: ContentDoc = {
     { type: "h2", id: "facebook", text: "Facebook and Instagram ads" },
     {
       type: "p",
-      text: "Across 15 of our roofing campaigns on Meta, cost per lead ranged from $3.75 to $24 with a median of **$11.41**. The lowest costs came with a specific offer, creative holding a click-through rate above 2%, and fast follow-up. Every campaign is linked in the [roofing Facebook ads cost per lead study](/blog/roofing-facebook-ads-cost-per-lead).",
+      text: "Across our 18 published roofing campaigns and 11,190 leads on Meta, cost per lead ranged from $3.75 to $24 with a median of **$13.40**. Phone-verified campaigns had a median of $14.80 per lead and standard campaigns $5.31. The lowest costs came with a specific offer, creative holding a click-through rate above 2%, and fast follow-up. Every campaign is linked in the [roofing lead cost report](/roofing-lead-cost-report-2026); an earlier look at 15 of them is in the [roofing Facebook ads cost per lead study](/blog/roofing-facebook-ads-cost-per-lead).",
     },
     { type: "h2", id: "google", text: "Google Ads" },
     {
@@ -1040,20 +1040,21 @@ export const roofingLeadsCost: ContentDoc = {
     {
       type: "callout",
       title: "Lowering your cost per lead",
-      text: "Use a specific offer, real job creative, verified forms and instant follow-up. We build all four as one system: [exclusive roofing leads](/).",
+      text: "Use a specific offer, real job creative, verified forms and instant follow-up. We build all four as one system: [roofing lead generation](/roofing-lead-generation).",
     },
   ],
   faqs: [
-    { q: "How much does a roofing lead cost?", a: "From your own Facebook and Instagram ads, typically $4 to $25 (median $11.41 across our 15 roofing campaigns). Exclusive pay-per-lead vendors publish prices around $55. Google clicks alone cost $18 to $42." },
+    { q: "How much does a roofing lead cost?", a: "From your own Facebook and Instagram ads, typically $4 to $25 (median $13.40 across our 18 published campaigns). Exclusive pay-per-lead vendors publish prices around $55. Google clicks alone cost $18 to $42." },
     { q: "Are cheaper roofing leads worse?", a: "Not necessarily. Cheap leads can be unqualified, but verification, qualifying questions and fast follow-up decide whether they turn into inspections." },
     { q: "Why are roofing leads more expensive in Texas?", a: "Competition. Semrush shows a $42.46 cost per click for \"roofing leads texas\", about double the national figure for \"roofing leads\". Our own Texas Meta campaigns still came in at $5.31 and $7.60 per lead." },
     { q: "Are roofing leads worth it?", a: "They are worth it when your cost per signed job stays well below the profit on a roof. Work it out as cost per lead divided by your close rate. For scale, a Dallas roofer in our case studies closed $127,500 from 34 installs, about $3,750 per job, so the cost to win each job has to stay well under that." },
-    { q: "How much do shared vs exclusive roofing leads cost?", a: "Exclusive pay-per-lead vendors publish prices around $55 per lead. Shared leads cost less per lead but go to several roofers at once. Leads from your own Facebook and Instagram ads cost $3.75 to $24 in our 15 roofing campaigns, with a median of $11.41, and are exclusive to you." },
+    { q: "How much do shared vs exclusive roofing leads cost?", a: "Exclusive pay-per-lead vendors publish prices around $55 per lead. Shared leads cost less per lead but go to several roofers at once. Leads from your own Facebook and Instagram ads cost $3.75 to $24 in our 18 published campaigns, with a median of $13.40, and are exclusive to you." },
     { q: "What is the average cost of a roofing lead in 2026?", a: "Across 18 published roofing campaigns and 11,190 leads from Roofing Systems Co., the median cost per lead was $13.40, with a range of $3.75 to $24. Phone-verified campaigns had a median of $14.80 and standard campaigns $5.31. The full data is in the Roofing Lead Cost Report 2026." },
-    { q: "What is a good cost per lead for roofing?", a: "One that produces booked inspections and signed jobs at a profit. As a benchmark, our 15 roofing Meta campaigns had a median of $11.41 per lead." },
+    { q: "What is a good cost per lead for roofing?", a: "One that produces booked inspections and signed jobs at a profit. As a benchmark, our 18 published roofing campaigns had a median of $13.40 per lead." },
   ],
   related: [
-    { href: "/", label: "Exclusive roofing leads" },
+    { href: "/roofing-lead-cost-report-2026", label: "Roofing lead cost report 2026" },
+    { href: "/blog/shared-vs-exclusive-roofing-leads", label: "Shared vs exclusive roofing leads" },
     { href: "/blog/roofing-facebook-ads-cost-per-lead", label: "Roofing Facebook ads cost per lead study" },
     { href: "/roofing-leads-texas", label: "Roofing leads in Texas" },
     { href: "/google-ads-for-roofers", label: "Google Ads for roofers" },

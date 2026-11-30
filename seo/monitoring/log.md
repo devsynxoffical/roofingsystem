@@ -784,3 +784,10 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Blog:** day 2 post published, /blog/roofing-marketing-plan. Queue refilled with 7 Monday topics (20 to 26 Dec).
 - **Page work (changes.md 80, deployed):** exact-phrase links to the social media post from the Instagram page and the digital marketing article (the two pages Google shows for "social media marketing for roofers").
 - **Submission:** IndexNow 200, sitemap resubmitted; sitemap now 78 URLs.
+
+## 30 Nov 2026, 02:19 UTC (scheduled run)
+- **Search Console:** no new data. 7d: 0 clicks, 1,868 impressions, position 54.4. 28d: 0 clicks, 1,877 impressions, position 54.4. No new queries, no movers.
+- **Index status:** /blog/roofing-marketing-plan still "Discovered, currently not indexed" two hours after publishing. /storm-damage-leads was recrawled 30 Nov 00:41. The other pages checked are indexed.
+- **Target keywords:** unchanged.
+- **Blog:** today's post already live.
+- **Page work (changes.md 81, deployed):** cost article aligned to the 18-campaign report (median $13.40); it had two different medians. Other pages still on the earlier figure are listed in aeo-geo-status.md.
