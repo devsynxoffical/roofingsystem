@@ -797,3 +797,9 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Index status:** /blog/roofing-marketing-plan still "Discovered, currently not indexed" four hours after publishing. The other 5 pages checked are indexed (Dallas recrawled 29 Nov 22:44).
 - **Blog:** today's post already live.
 - **Page work (changes.md 82, deployed):** four more pages moved to the 18-campaign median ($13.40).
+
+## 30 Nov 2026, 06:19 UTC (scheduled run)
+- **Search Console:** no new data. 7d: 0 clicks, 1,868 impressions, position 54.4. 28d: 0 clicks, 1,877 impressions, position 54.4. No new queries, no movers.
+- **Index status:** /blog/roofing-marketing-plan is now "Submitted and indexed" (crawled 30 Nov 05:41 UTC, about five and a half hours after publishing). /roofing-lead-cost-report-2026 recrawled 03:11. Other pages checked are indexed.
+- **Blog:** today's post already live.
+- **Page work (changes.md 83, deployed):** last pages and the case study text moved to the 18-campaign median ($13.40).

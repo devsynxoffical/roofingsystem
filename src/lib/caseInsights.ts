@@ -62,7 +62,7 @@ const ranked = caseStudies
   .filter((x): x is { slug: string; cpl: number } => typeof x.cpl === "number")
   .sort((a, b) => a.cpl - b.cpl);
 
-const STUDY_MEDIAN = 11.41;
+const STUDY_MEDIAN = 13.4; // median of the 18 campaigns in /roofing-lead-cost-report-2026
 const money = (n: number) => `$${n.toLocaleString("en-US", { minimumFractionDigits: n < 100 ? 2 : 0, maximumFractionDigits: n < 100 ? 2 : 0 })}`;
 
 /** "The numbers in context" bullet points (markdown links allowed). */
@@ -74,7 +74,7 @@ export function contextPoints(c: CaseStudy): string[] {
     const rel =
       Math.abs(f.cpl - STUDY_MEDIAN) < 0.5 ? "in line with" : f.cpl < STUDY_MEDIAN ? `${money(STUDY_MEDIAN - f.cpl)} below` : `${money(f.cpl - STUDY_MEDIAN)} above`;
     out.push(
-      `**Cost per lead:** ${f.cplText} is ${rel} the $11.41 median across the roofing campaigns in our [cost per lead study](/blog/roofing-facebook-ads-cost-per-lead)${
+      `**Cost per lead:** ${f.cplText} is ${rel} the $13.40 median across the 18 campaigns in our [roofing lead cost report](/roofing-lead-cost-report-2026)${
         rank ? `. Ranked from cheapest to most expensive, it is #${rank} of the ${ranked.length} roofing campaigns on this site that reported a cost per lead` : ""
       }.`,
     );
@@ -214,7 +214,7 @@ export function faqsFor(c: CaseStudy): { q: string; a: string }[] {
     if (f.cplText)
       out.push({
         q: "What was the cost per lead?",
-        a: `${f.cplText} per lead. The median across the roofing campaigns in our cost per lead study is $11.41, and commonly cited industry benchmarks for roofing Facebook leads are around $40 to $80.`,
+        a: `${f.cplText} per lead. The median across the 18 campaigns in our roofing lead cost report is $13.40, and commonly cited industry benchmarks for roofing Facebook leads are around $40 to $80.`,
       });
     if (!f.leads && !f.cplText)
       out.push({ q: "What were the results?", a: `${c.summary} Reported figures: ${c.metrics.map((m) => `${m.value} (${m.label.toLowerCase()})`).join(", ")}.` });

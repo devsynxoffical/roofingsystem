@@ -121,7 +121,7 @@ export const instagramAds: LandingDoc = {
       id: "cost",
       title: "How much do Instagram ads cost for roofers?",
       body: [
-        "Instagram and Facebook share one ad auction, so costs are reported per campaign, not per app. Across 15 of our roofing campaigns on Meta, cost per lead ranged from $3.75 to $24, with a median of $11.41. The full breakdown is in our [roofing Facebook and Instagram ads cost per lead study](/blog/roofing-facebook-ads-cost-per-lead).",
+        "Instagram and Facebook share one ad auction, so costs are reported per campaign, not per app. Across our 18 published roofing campaigns on Meta, cost per lead ranged from $3.75 to $24, with a median of $13.40. The full breakdown is in the [roofing lead cost report](/roofing-lead-cost-report-2026).",
         "Budgets in our case studies ranged from **$93 for a single day** ([25 leads at $3.75](/case-studies/roofing-25-leads-one-day-3-75)) to **$24,902** for a [pay-per-lead agency](/case-studies/ppl-agency-1024-otp-verified-roofing-leads). Your budget depends on your market and how many inspections your team can handle.",
       ],
     },
@@ -170,7 +170,7 @@ export const instagramAds: LandingDoc = {
   related: [
     { href: "/facebook-ads-for-roofers", label: "Facebook ads for roofers", text: "The full Meta ads system we install" },
     { href: "/blog/social-media-marketing-for-roofers", label: "Social media marketing for roofers", text: "Post ideas, a weekly plan and paid costs" },
-    { href: "/blog/roofing-facebook-ads-cost-per-lead", label: "Cost per lead study", text: "Data from 15 roofing campaigns" },
+    { href: "/roofing-lead-cost-report-2026", label: "Roofing lead cost report", text: "Data from 18 roofing campaigns" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation", text: "Offer, funnel, CRM and qualification" },
     { href: "/blog/roofing-lead-follow-up", label: "Lead follow-up guide", text: "Turn leads into booked inspections" },
   ],
@@ -371,7 +371,7 @@ export const floridaLeads: LandingDoc = {
       title: "Why phone verification matters for Florida roofing leads",
       body: [
         "An OTP-verified lead has typed in a one-time code sent to their phone, so the number is real and reachable. In our [16-day Florida campaign across 4 locations](/case-studies/florida-365-otp-verified-leads-4-locations), all 365 leads were verified, synced to the CRM and nurtured by SMS and email before routing to sales.",
-        "Verified leads can cost a little more per lead ($19.50 in that campaign) but waste far less of your team's time. Compare that with campaign costs across 15 campaigns in our [cost per lead study](/blog/roofing-facebook-ads-cost-per-lead).",
+        "Verified leads can cost a little more per lead ($19.50 in that campaign) but waste far less of your team's time. Compare that with costs across 18 campaigns in the [roofing lead cost report](/roofing-lead-cost-report-2026).",
       ],
     },
     {
@@ -1187,7 +1187,7 @@ export const googleAds: LandingDoc = {
     { value: "$22.36", label: "Google CPC for \"roofing leads\" (Semrush, Nov 2026)", href: "#cost", source: "Read more" },
     { value: "$4.77", label: "Cost per lead, 1,480 Meta leads", slug: "1480-roofing-leads-4-77-cpl" },
     { value: "$5.31", label: "Cost per lead, 686 Meta leads", slug: "texas-roofer-686-leads-8-days-0-down-offer" },
-    { value: "$11.41", label: "Median cost per lead, 15 Meta campaigns", href: "/blog/roofing-facebook-ads-cost-per-lead", source: "See the study" },
+    { value: "$13.40", label: "Median cost per lead, 18 Meta campaigns", href: "/roofing-lead-cost-report-2026", source: "See the report" },
   ],
   problems: {
     title: "Why Google Ads get expensive for roofers",
@@ -1225,7 +1225,7 @@ export const googleAds: LandingDoc = {
     title: "Google Ads vs Meta ads for roofers",
     intro: "Google wins for urgent repairs, because the homeowner is already searching. Meta wins for replacement and storm campaigns, because you reach homeowners before they search. Many roofers run both, with Google for high-intent searches and Meta for steady volume. See how we run [Facebook ads for roofers](/facebook-ads-for-roofers).",
     bad: { title: "Google Ads", points: ["Reaches people already searching", "High intent, high cost per click", "Limited by search volume", "Bids rise in storm season"] },
-    good: { title: "Meta ads (our system)", points: ["Reaches homeowners before they search", "Our roofing campaigns: $3.75–$24 per lead, median $11.41", "Scales beyond search demand", "Creative and offer drive the cost"] },
+    good: { title: "Meta ads (our system)", points: ["Reaches homeowners before they search", "Our roofing campaigns: $3.75–$24 per lead, median $13.40", "Scales beyond search demand", "Creative and offer drive the cost"] },
   },
   guide: [
     {
@@ -1266,7 +1266,7 @@ export const googleAds: LandingDoc = {
   ],
   related: [
     { href: "/facebook-ads-for-roofers", label: "Roofing Facebook ads", text: "The system we run" },
-    { href: "/blog/roofing-facebook-ads-cost-per-lead", label: "Cost per lead study", text: "Data from 15 roofing campaigns" },
+    { href: "/roofing-lead-cost-report-2026", label: "Roofing lead cost report", text: "Data from 18 roofing campaigns" },
     { href: "/roofing-landing-pages", label: "Roofing landing pages", text: "Where any ad should land" },
     { href: "/roofing-marketing", label: "Roofing marketing", text: "The full system" },
   ],
@@ -1473,7 +1473,7 @@ export const roofingSeo: LandingDoc = {
   breadcrumb: "Roofing SEO",
   stats: [
     { value: "Months", label: "Typical time for SEO to show results, so ads carry the first weeks", href: "#timeline", source: "Read more" },
-    { value: "$11.41", label: "Median cost per lead on our paid campaigns while SEO builds", href: "/blog/roofing-facebook-ads-cost-per-lead", source: "See the study" },
+    { value: "$13.40", label: "Median cost per lead on our paid campaigns while SEO builds", href: "/roofing-lead-cost-report-2026", source: "See the report" },
     { value: "$127.5K", label: "Closed by a Dallas roofer with our lead system", slug: "dallas-roofer-127500-closed-34-installs" },
     { value: "32", label: "Published case studies with real numbers", href: "/case-studies", source: "See all" },
   ],
