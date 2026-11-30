@@ -803,3 +803,10 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Index status:** /blog/roofing-marketing-plan is now "Submitted and indexed" (crawled 30 Nov 05:41 UTC, about five and a half hours after publishing). /roofing-lead-cost-report-2026 recrawled 03:11. Other pages checked are indexed.
 - **Blog:** today's post already live.
 - **Page work (changes.md 83, deployed):** last pages and the case study text moved to the 18-campaign median ($13.40).
+
+## 30 Nov 2026, 08:19 UTC (scheduled run)
+- **Search Console:** no new data (latest day is still 29 Nov with 135 impressions). 7d: 0 clicks, 1,868 impressions, position 54.4. 28d: 0 clicks, 1,877 impressions, position 54.4. No new queries, no movers.
+- **Index status:** 6 pages checked, all indexed, including today's post.
+- **Blog:** today's post already live.
+- **Page work (changes.md 84, deployed):** case study ranking count fixed (18, matching the cost report).
+- **Process note:** submit only after the deploy has fully finished. The 06:19 submission ran mid-deploy and had to be repeated; from now on wait for the changed marker and then confirm a sample of pages return 200 before submitting.

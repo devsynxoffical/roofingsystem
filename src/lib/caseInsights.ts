@@ -58,8 +58,9 @@ export function caseFacts(c: CaseStudy): CaseFacts {
 /** Roofing ad campaigns that reported a single cost per lead (used for the ranking). */
 const ranked = caseStudies
   .filter((c) => c.category !== "Masterminds")
-  .map((c) => ({ slug: c.slug, cpl: caseFacts(c).cpl }))
-  .filter((x): x is { slug: string; cpl: number } => typeof x.cpl === "number")
+  .map((c) => ({ slug: c.slug, cpl: caseFacts(c).cpl, text: caseFacts(c).cplText ?? "" }))
+  // a range such as "$4 to $6" is not a single cost per lead, so it is left out (matches the 18 in the cost report)
+  .filter((x): x is { slug: string; cpl: number; text: string } => typeof x.cpl === "number" && !/\d\s*(to|[–-])\s*\$?\d/.test(x.text))
   .sort((a, b) => a.cpl - b.cpl);
 
 const STUDY_MEDIAN = 13.4; // median of the 18 campaigns in /roofing-lead-cost-report-2026
@@ -71,8 +72,9 @@ export function contextPoints(c: CaseStudy): string[] {
   const out: string[] = [];
   if (f.cpl !== undefined) {
     const rank = ranked.findIndex((x) => x.slug === c.slug) + 1;
+    const isRange = /\d\s*(to|[–-])\s*\$?\d/.test(f.cplText ?? "");
     const rel =
-      Math.abs(f.cpl - STUDY_MEDIAN) < 0.5 ? "in line with" : f.cpl < STUDY_MEDIAN ? `${money(STUDY_MEDIAN - f.cpl)} below` : `${money(f.cpl - STUDY_MEDIAN)} above`;
+      isRange ? (f.cpl < STUDY_MEDIAN ? "below" : "above") : Math.abs(f.cpl - STUDY_MEDIAN) < 0.5 ? "in line with" : f.cpl < STUDY_MEDIAN ? `${money(STUDY_MEDIAN - f.cpl)} below` : `${money(f.cpl - STUDY_MEDIAN)} above`;
     out.push(
       `**Cost per lead:** ${f.cplText} is ${rel} the $13.40 median across the 18 campaigns in our [roofing lead cost report](/roofing-lead-cost-report-2026)${
         rank ? `. Ranked from cheapest to most expensive, it is #${rank} of the ${ranked.length} roofing campaigns on this site that reported a cost per lead` : ""
