@@ -9,6 +9,177 @@
 */
 import type { ContentDoc } from "./content";
 
+const roofingMarketingPlan: ContentDoc = {
+  slug: "roofing-marketing-plan",
+  path: "/blog/roofing-marketing-plan",
+  kind: "article",
+  title: "Roofing Marketing Plan: A Simple 12-Month Template",
+  description:
+    "A roofing marketing plan you can copy: goals, budget maths, channels and a 12-month calendar by season, with real numbers from published roofing campaigns.",
+  eyebrow: "Roofing marketing plan",
+  h1: "Roofing Marketing Plan: A Simple 12-Month Template for a Roofing Company",
+  intro:
+    "Most roofing companies market in bursts: a push after a storm, then nothing until the phone goes quiet. A written marketing plan fixes that. This template fits on one page, works backwards from the jobs you want, and uses real numbers from published roofing campaigns where a number is needed.",
+  published: "2026-11-30",
+  updated: "2026-11-30",
+  breadcrumbs: [
+    { name: "Blog", path: "/blog" },
+    { name: "Roofing Marketing Plan", path: "/blog/roofing-marketing-plan" },
+  ],
+  ctaTitle: "Want this plan built and run for your roofing company?",
+  shortAnswer:
+    "A roofing marketing plan is a one-page document that sets a yearly job and revenue goal, works backwards to the leads and budget needed, picks two or three channels, and schedules campaigns by season. Review it every month against four numbers: leads, cost per lead, booked inspections and signed jobs.",
+  blocks: [
+    { type: "h2", id: "what-goes-in", text: "What goes in a marketing plan for a roofing company?" },
+    {
+      type: "p",
+      text: "A plan does not need to be long. It needs to answer six questions, in this order. Each one is a section below.",
+    },
+    {
+      type: "ol",
+      items: [
+        "**Goal.** How many jobs and how much revenue do you want this year?",
+        "**Customer and area.** Which homeowners, which job types, which cities or ZIP codes?",
+        "**Budget.** How many leads does the goal need, and what will they cost?",
+        "**Channels.** Which two or three will you run properly?",
+        "**Calendar.** What runs in each season?",
+        "**Tracking.** Which numbers do you check every month?",
+      ],
+    },
+
+    { type: "h2", id: "goal", text: "Step 1: Set the goal in jobs, not leads" },
+    {
+      type: "p",
+      text: "Start with signed roofs, because that is what pays the crews. Write down the number of jobs you want in the year and your average job value. Everything else in the plan is worked out from those two numbers. For how a growing company sets these targets, see [how to grow a roofing business](/blog/how-to-grow-a-roofing-business).",
+    },
+
+    { type: "h2", id: "customer", text: "Step 2: Choose the customer, the job type and the area" },
+    {
+      type: "p",
+      text: "A plan aimed at everyone ends up as a generic free inspection ad. Pick the work you want more of. [Roof replacement leads](/roof-replacement-leads) need financing or warranty offers and weeks of follow-up. [Roof repair leads](/roof-repair-leads) need a fast response. [Storm damage leads](/storm-damage-leads) need a campaign that is ready before the storm. Then list the cities, counties or ZIP codes your crews can reach, and keep the ads inside them.",
+    },
+
+    { type: "h2", id: "budget", text: "Step 3: Work out the budget backwards" },
+    {
+      type: "p",
+      text: "Use your own close rates if you track them. If you do not, your first three months of the plan are how you find them. The maths is four lines:",
+    },
+    {
+      type: "table",
+      caption: "Fill the right-hand column with your own figures. The cost per lead range is from our published campaigns.",
+      head: ["Line", "How to work it out", "Your number"],
+      rows: [
+        ["Jobs wanted per month", "Yearly goal divided by 12, adjusted for season", ""],
+        ["Inspections needed", "Jobs divided by your inspection-to-job close rate", ""],
+        ["Leads needed", "Inspections divided by your lead-to-inspection rate", ""],
+        ["Ad budget", "Leads multiplied by your cost per lead", ""],
+      ],
+    },
+    {
+      type: "p",
+      text: "For the last line you need a cost per lead. Across our 18 published roofing campaigns and 11,190 leads on Facebook and Instagram, cost per lead ranged from $3.75 to $24, with a median of $13.40. At the median, 100 leads a month is about $1,340 in ad spend, before management and creative. Your market and offer will move that number, so treat it as a starting point. The full data is in the [roofing lead cost report](/roofing-lead-cost-report-2026) and in [how much roofing leads cost](/blog/how-much-do-roofing-leads-cost).",
+    },
+
+    { type: "h2", id: "channels", text: "Step 4: Pick two or three channels and run them properly" },
+    {
+      type: "table",
+      caption: "Start with one paid channel and the two free ones. Add more only when the first is tracked and working.",
+      head: ["Channel", "What it does", "How fast", "More detail"],
+      rows: [
+        ["Facebook and Instagram ads", "Reaches homeowners in your area who are not searching yet", "Days", "[Facebook ads for roofers](/facebook-ads-for-roofers)"],
+        ["Google Ads", "Catches people searching for a roofer now", "Days", "[Google Ads for roofers](/google-ads-for-roofers)"],
+        ["SEO and Google Business Profile", "Free visibility when people search your services or name", "Months", "[Roofing SEO](/roofing-seo)"],
+        ["Reviews and referrals", "Proof that makes every other channel convert better", "Ongoing", "[Roofing marketing ideas](/blog/roofing-marketing-ideas)"],
+        ["Follow-up (CRM, text, email)", "Turns the leads you already paid for into inspections", "Immediate", "[Roofing CRM automation](/roofing-crm-automation)"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Follow-up belongs in the plan as a channel of its own. A lead that waits an hour for a call often books with someone else, so the same ad budget produces fewer jobs. A wider comparison of the options is in [digital marketing for roofing companies](/blog/digital-marketing-for-roofing-companies).",
+    },
+
+    { type: "h2", id: "calendar", text: "Step 5: The 12-month roofing marketing calendar" },
+    {
+      type: "p",
+      text: "Roofing demand follows the weather, so the plan should too. This calendar is a template for most US markets. Shift the storm quarters to match your area: in Dallas County, for example, hail reports cluster from March to June, and the Atlantic hurricane season runs from 1 June to 30 November.",
+    },
+    {
+      type: "table",
+      caption: "A template. Move the storm and peak quarters to match your local season.",
+      head: ["Quarter", "Focus", "Offer", "What to prepare"],
+      rows: [
+        ["January to March", "Replacement and financing; set up tracking", "$0 down or monthly payments (lender terms apply)", "Storm campaign ready to launch; new photos and reviews"],
+        ["April to June", "Storm and inspection season in many markets", "Free storm or hail inspection", "Extra budget and call capacity after each event"],
+        ["July to September", "Peak replacement season; ask every customer for a review", "Replacement package with warranty", "Before and after content from summer jobs"],
+        ["October to December", "Keep leads coming while others stop advertising", "Pre-winter check; financing", "Next year's goal, budget and calendar"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Do not switch everything off in the quiet months. One of our published campaigns produced [1,865 leads at $5.24 each from October to January](/case-studies/1865-roofing-leads-5-24-cpl-oct-jan), and a Texas roofer's $0-down offer brought [686 homeowner leads in 8 days](/case-studies/texas-roofer-686-leads-8-days-0-down-offer). See [roofing marketing in the off-season](/blog/roofing-marketing-off-season) for that part of the year in detail.",
+    },
+
+    { type: "h2", id: "tracking", text: "Step 6: Track four numbers every month" },
+    {
+      type: "ol",
+      items: [
+        "**Leads.** Calls, forms and messages, by channel.",
+        "**Cost per lead.** Spend divided by leads, by channel.",
+        "**Booked inspections.** How many leads agreed to a visit.",
+        "**Signed jobs and revenue.** The line the whole plan is judged on.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Once a month, compare each number with the plan and change one thing: the offer, the creative, the area or the follow-up. A Dallas roofer measured this way closed [$127,500 and 34 installs in about 60 days](/case-studies/dallas-roofer-127500-closed-34-installs). If you would rather have the whole plan built and run as one system, that is what our [roofing marketing](/roofing-marketing) service does.",
+    },
+
+    { type: "h2", id: "template", text: "The one-page roofing marketing plan template" },
+    {
+      type: "table",
+      caption: "Copy this table and fill in the right-hand column.",
+      head: ["Section", "Write down"],
+      rows: [
+        ["Goal", "Jobs and revenue for the year, split by quarter"],
+        ["Customer and area", "Job types you want; cities, counties or ZIP codes"],
+        ["Budget", "Leads needed per month and the ad budget for them"],
+        ["Channels", "One paid channel, plus Google Business Profile, reviews and follow-up"],
+        ["Calendar", "The offer and focus for each quarter"],
+        ["Tracking", "Leads, cost per lead, booked inspections, signed jobs; reviewed monthly"],
+        ["Owner", "One named person responsible for each line"],
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "What is a roofing marketing plan?",
+      a: "A roofing marketing plan is a short written document that sets a yearly job and revenue goal, works out the leads and budget needed to reach it, chooses the channels to use and schedules campaigns by season. It is reviewed every month against leads, cost per lead, booked inspections and signed jobs.",
+    },
+    {
+      q: "How do I create a marketing plan for a roofing company?",
+      a: "Set a goal in jobs and revenue, choose the job types and area you want, work backwards to the leads and budget needed, pick two or three channels, schedule an offer for each quarter and track four numbers each month: leads, cost per lead, booked inspections and signed jobs.",
+    },
+    {
+      q: "How much should a roofing company budget for marketing?",
+      a: "Work it out from your goal: jobs wanted, divided by your close rates, gives the leads you need, and leads multiplied by cost per lead gives the ad budget. In our 18 published campaigns, cost per lead ranged from $3.75 to $24, with a median of $13.40.",
+    },
+    {
+      q: "What are the best roofing marketing strategies?",
+      a: "The ones you run consistently and can measure. For most roofing companies that means one paid channel such as Facebook and Instagram ads or Google Ads, a complete Google Business Profile, a steady flow of reviews, and fast follow-up on every lead.",
+    },
+    {
+      q: "Should roofers keep marketing in the off-season?",
+      a: "Yes. Fewer roofers advertise in the quiet months, and homeowners still plan replacements. One of our published campaigns produced 1,865 leads at $5.24 each from October to January.",
+    },
+  ],
+  related: [
+    { href: "/roofing-marketing", label: "Roofing marketing" },
+    { href: "/blog/roofing-marketing-ideas", label: "Roofing marketing ideas" },
+    { href: "/blog/roofing-marketing-off-season", label: "Roofing marketing in the off-season" },
+    { href: "/roofing-lead-cost-report-2026", label: "Roofing lead cost report" },
+  ],
+};
+
 const socialMediaMarketing: ContentDoc = {
   slug: "social-media-marketing-for-roofers",
   path: "/blog/social-media-marketing-for-roofers",
@@ -167,4 +338,4 @@ const socialMediaMarketing: ContentDoc = {
 };
 
 /** Newest first. Add each day's post at the top. */
-export const dailyPosts: ContentDoc[] = [socialMediaMarketing];
+export const dailyPosts: ContentDoc[] = [roofingMarketingPlan, socialMediaMarketing];

@@ -20,7 +20,7 @@ Every topic comes from a search Google already shows the site for (Search Consol
 | Day | Topic and working title | Target search | Seen at | Links to | Status |
 |---|---|---|---|---|---|
 | 29 Nov | Social Media Marketing for Roofers: What to Post and Run | social media marketing for roofers; roofing social media posts | 71 (61 impressions) | /instagram-ads-for-roofers, /facebook-ads-for-roofers | Published 29 Nov |
-| 30 Nov | Roofing Marketing Plan: A Simple 12-Month Template | marketing plan for roofing company; roofing marketing strategies | 16; 76 (31 impressions) | /roofing-marketing, /blog/roofing-marketing-ideas | Queued |
+| 30 Nov | Roofing Marketing Plan: A Simple 12-Month Template | marketing plan for roofing company; roofing marketing strategies | 16; 76 (31 impressions) | /roofing-marketing, /blog/roofing-marketing-ideas | Published 30 Nov |
 | 1 Dec | Roofing Slogans and Taglines: Examples and How to Write One | roofing slogans; roofing advertising slogans | 51; 40 | /roofing-ad-creatives, /blog/roofing-advertising-ideas | Queued |
 | 2 Dec | Roofing Facebook Post Ideas for Every Week of the Year | roofing facebook post ideas; roofing social media posts | 31; 73 | /facebook-ads-for-roofers, the social media post | Queued |
 | 3 Dec | Roofing Retargeting Ads: How They Work and When to Use Them | roofing retargeting ads | 46 to 62 | /facebook-ads-for-roofers, /roofing-ad-creatives | Queued |
@@ -40,6 +40,13 @@ Every topic comes from a search Google already shows the site for (Search Consol
 | 17 Dec | Roofing Manufacturer Marketing Programs: What Roofers Should Know | roofing manufacturer marketing programs | 30 (7 impressions) | /roofing-marketing | Queued (needs linked outside sources) |
 | 18 Dec | How to Grow a Commercial Roofing Business | how to grow a commercial roofing business | 47 | /commercial-roofing-leads, /blog/how-to-grow-a-roofing-business | Queued |
 | 19 Dec | Roof Repair Ads: Offers and Examples That Get Calls | roof repair ads | 27 | /roof-repair-leads, /roofing-ad-creatives | Queued |
+| 20 Dec | How to Get Roofing Leads on Facebook | how to get roofing leads on facebook; roofing leads facebook | 48 to 50 | /facebook-ads-for-roofers, /blog/how-to-get-roofing-leads | Queued (added Mon 30 Nov) |
+| 21 Dec | Roofing Billboards: Do They Work and What to Put on One | roofing billboards | 50 | /blog/roofing-advertising-ideas, /roofing-ad-creatives | Queued (added Mon 30 Nov; no billboard prices unless from a linked outside source) |
+| 22 Dec | Social Media Management for Roofers: Do It Yourself or Hire It Out | social media management for roofers; roofing social media management | 65 to 83 | the social media post, /instagram-ads-for-roofers | Queued (added Mon 30 Nov) |
+| 23 Dec | Content Marketing for Roofing Companies: What to Publish | content marketing for roofing companies | 92 | /roofing-seo, /blog/roofing-marketing-ideas | Queued (added Mon 30 Nov) |
+| 24 Dec | How to Start a Commercial Roofing Division | how to start a commercial roofing division | 66 | /commercial-roofing-leads, /blog/how-to-start-a-roofing-company | Queued (added Mon 30 Nov) |
+| 25 Dec | Free Commercial Roofing Leads: Where to Find Them | free commercial roofing leads | 62 | /commercial-roofing-leads, /blog/free-roofing-leads | Queued (added Mon 30 Nov) |
+| 26 Dec | Roofing Marketing Trends for 2027 | roofing industry trends for marketing managers | 71 (7 impressions) | /roofing-marketing, the marketing plan post | Queued (added Mon 30 Nov; needs linked outside sources) |
 
 ## Keeping the queue full
 

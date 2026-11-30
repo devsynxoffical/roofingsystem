@@ -169,6 +169,7 @@ export const instagramAds: LandingDoc = {
   ],
   related: [
     { href: "/facebook-ads-for-roofers", label: "Facebook ads for roofers", text: "The full Meta ads system we install" },
+    { href: "/blog/social-media-marketing-for-roofers", label: "Social media marketing for roofers", text: "Post ideas, a weekly plan and paid costs" },
     { href: "/blog/roofing-facebook-ads-cost-per-lead", label: "Cost per lead study", text: "Data from 15 roofing campaigns" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation", text: "Offer, funnel, CRM and qualification" },
     { href: "/blog/roofing-lead-follow-up", label: "Lead follow-up guide", text: "Turn leads into booked inspections" },

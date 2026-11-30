@@ -91,6 +91,7 @@ export const blogLinks = [
     { label: "Digital marketing for roofing companies", href: "/blog/digital-marketing-for-roofing-companies" },
     { label: "Roofing marketing in the off-season", href: "/blog/roofing-marketing-off-season" },
     { label: "Roofing marketing ideas", href: "/blog/roofing-marketing-ideas" },
+    { label: "Roofing marketing plan", href: "/blog/roofing-marketing-plan" },
     { label: "How to start a roofing company", href: "/blog/how-to-start-a-roofing-company" },
     { label: "How to grow a roofing business", href: "/blog/how-to-grow-a-roofing-business" },
     { label: "Roofing sales training", href: "/blog/roofing-sales-training" },

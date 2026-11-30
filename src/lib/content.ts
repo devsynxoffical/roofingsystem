@@ -1193,7 +1193,7 @@ export const digitalMarketingRoofing: ContentDoc = {
     { type: "h2", id: "paid-social", text: "Paid social: where most of our roofing leads come from" },
     {
       type: "p",
-      text: "Facebook and Instagram reach homeowners before they start comparing roofers, so the offer and the creative do the selling. Campaigns we have run produced [1,480 roofing leads at $4.77 each](/case-studies/1480-roofing-leads-4-77-cpl) over five months and [686 leads in 8 days](/case-studies/texas-roofer-686-leads-8-days-0-down-offer) for a Texas roofer with a $0-down financing offer. See how the system is built in [Facebook ads for roofers](/facebook-ads-for-roofers).",
+      text: "Facebook and Instagram reach homeowners before they start comparing roofers, so the offer and the creative do the selling. Campaigns we have run produced [1,480 roofing leads at $4.77 each](/case-studies/1480-roofing-leads-4-77-cpl) over five months and [686 leads in 8 days](/case-studies/texas-roofer-686-leads-8-days-0-down-offer) for a Texas roofer with a $0-down financing offer. See how the system is built in [Facebook ads for roofers](/facebook-ads-for-roofers). For free posts as well as paid ads, see [social media marketing for roofers](/blog/social-media-marketing-for-roofers).",
     },
 
     { type: "h2", id: "search", text: "Search: Google Business Profile and Google Ads" },
@@ -1244,6 +1244,7 @@ export const digitalMarketingRoofing: ContentDoc = {
     { href: "/google-ads-for-roofers", label: "Google Ads for roofers" },
     { href: "/roofing-landing-pages", label: "Roofing landing pages" },
     { href: "/roofing-crm-automation", label: "Roofing CRM automation" },
+    { href: "/blog/social-media-marketing-for-roofers", label: "Social media marketing for roofers" },
     { href: "/blog/how-much-do-roofing-leads-cost", label: "How much do roofing leads cost?" },
   ],
 };
@@ -1325,6 +1326,7 @@ export const offSeasonRoofing: ContentDoc = {
     { href: "/storm-damage-leads", label: "Storm damage leads" },
     { href: "/roofing-crm-automation", label: "Roofing CRM automation" },
     { href: "/blog/how-to-get-roofing-leads", label: "How to get roofing leads" },
+    { href: "/blog/roofing-marketing-plan", label: "Roofing marketing plan: 12-month template" },
     { href: "/blog/roofing-advertising-ideas", label: "Roofing advertising ideas" },
   ],
 };
@@ -1576,6 +1578,7 @@ export const marketingIdeas: ContentDoc = {
   related: [
     { href: "/blog/roofing-advertising-ideas", label: "Roofing advertising ideas" },
     { href: "/blog/digital-marketing-for-roofing-companies", label: "Digital marketing for roofing companies" },
+    { href: "/blog/roofing-marketing-plan", label: "Roofing marketing plan template" },
     { href: "/roofing-marketing", label: "Roofing marketing agency" },
     { href: "/roofing-seo", label: "Roofing SEO" },
   ],
