@@ -4,6 +4,7 @@ import { site } from "@/lib/site";
 import { landings } from "@/lib/landings";
 import { roofingLeadsHub, cityPages } from "@/lib/cities";
 import { articles, services, costReport } from "@/lib/content";
+import { guides } from "@/lib/guides";
 import { NOINDEX_CASES, caseStudies } from "@/lib/caseStudies";
 
 // Every public page on the site. Add new pages here so search engines find them.
@@ -19,6 +20,7 @@ const pages: { path: string; priority: number; changeFrequency: MetadataRoute.Si
   { path: "/case-studies", priority: 0.9, changeFrequency: "weekly" },
   ...caseStudies.filter((c) => !NOINDEX_CASES.has(c.slug)).map((c) => ({ path: `/case-studies/${c.slug}`, priority: 0.7, changeFrequency: "monthly" as const, updated: c.date })),
   { path: costReport.path, priority: 0.8, changeFrequency: "monthly", updated: costReport.updated },
+  ...guides.map((d) => ({ path: d.path, priority: 0.8, changeFrequency: "monthly" as const, updated: d.updated })),
   { path: "/blog", priority: 0.7, changeFrequency: "weekly" },
   ...articles.map((d) => ({ path: d.path, priority: 0.7, changeFrequency: "monthly" as const, updated: d.updated })),
   { path: "/income-disclosure", priority: 0.3, changeFrequency: "yearly" },

@@ -34,7 +34,7 @@ Every topic comes from a search Google already shows the site for (Search Consol
 | 11 Dec | How to Get Commercial Roofing Leads | how to get commercial roofing leads; commercial roofing lead generation | 74 to 75 | /commercial-roofing-leads | Queued |
 | 12 Dec | Can a CRM Track Roofing Marketing ROI? | can a crm help me track my roofing marketing roi | 10 | /roofing-crm-automation | Queued |
 | 13 Dec | Roofing Ad Examples: What the Best Ads Have in Common | roofing ad examples; clever roofing ads | 34 to 54 | /roofing-ad-creatives | Queued |
-| 14 Dec | Exclusive Roofing Leads: What They Are and What They Cost | exclusive roofing leads; exclusive leads for roofers | 55 to 63 | /verified-roofing-leads, /blog/shared-vs-exclusive-roofing-leads | Queued |
+| 14 Dec | Exclusive Roofing Leads: What They Are and What They Cost | exclusive roofing leads; exclusive leads for roofers | 55 to 63 | /verified-roofing-leads, /blog/shared-vs-exclusive-roofing-leads | Dropped 30 Nov: the service page /exclusive-roofing-leads now targets this search |
 | 15 Dec | Pre-Qualified Roofing Leads: Questions That Filter Buyers | pre-qualified roofing leads | 67 | /verified-roofing-leads | Queued |
 | 16 Dec | Roofing Landing Page Examples and What Makes Them Convert | roofing landing page | 55 | /roofing-landing-pages, /roofing-website-design | Queued |
 | 17 Dec | Roofing Manufacturer Marketing Programs: What Roofers Should Know | roofing manufacturer marketing programs | 30 (7 impressions) | /roofing-marketing | Queued (needs linked outside sources) |

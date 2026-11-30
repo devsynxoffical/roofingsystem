@@ -3,6 +3,7 @@ export const dynamic = "force-static";
 import { site } from "@/lib/site";
 import { landings } from "@/lib/landings";
 import { services, articles, costReport } from "@/lib/content";
+import { guides } from "@/lib/guides";
 import { roofingLeadsHub, cityPages } from "@/lib/cities";
 import { caseStudies, NOINDEX_CASES, getCaseStudy } from "@/lib/caseStudies";
 import { faqs } from "@/lib/faqs";
@@ -69,6 +70,7 @@ export function GET() {
   for (const d of [roofingLeadsHub, ...cityPages]) lines.push(`- [${d.title}](${u(d.path)}): ${plain(d.description)}`);
   lines.push("", "## Guides", "");
   lines.push(`- [${costReport.title}](${u(costReport.path)}): ${plain(costReport.description)}`);
+  for (const g of guides) lines.push(`- [${g.title}](${u(g.path)}): ${plain(g.description)}`);
   for (const a of articles) lines.push(`- [${a.title}](${u(a.path)}): ${plain(a.description)}`);
   lines.push("", "## Case studies", "", `- [All case studies](${u("/case-studies")})`);
   for (const c of caseStudies.filter((c) => !NOINDEX_CASES.has(c.slug))) lines.push(`  - [${c.title}](${u("/case-studies/" + c.slug)})`);

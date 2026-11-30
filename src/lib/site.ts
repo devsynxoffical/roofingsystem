@@ -73,6 +73,9 @@ export const serviceLinks = [
     { label: "How to get roofing leads", href: "/blog/how-to-get-roofing-leads" },
     { label: "Roofing advertising ideas", href: "/blog/roofing-advertising-ideas" },
     { label: "Social media marketing for roofers", href: "/blog/social-media-marketing-for-roofers" },
+    { label: "Exclusive roofing leads", href: "/exclusive-roofing-leads" },
+    { label: "Roofing lead cost calculator", href: "/roofing-lead-cost-calculator" },
+    { label: "About Roofing Systems Co.", href: "/about" },
     { label: "All services", href: "/services" },
   ] },
 ] as const;
@@ -100,6 +103,9 @@ export const blogLinks = [
     { label: "Facebook ads cost per lead study", href: "/blog/roofing-facebook-ads-cost-per-lead" },
     { label: "How to follow up on roofing leads", href: "/blog/roofing-lead-follow-up" },
     { label: "Roofing lead cost report 2026", href: "/roofing-lead-cost-report-2026" },
+    { label: "Roofing marketing statistics", href: "/roofing-marketing-statistics" },
+    { label: "Facebook ads vs Google Ads for roofers", href: "/facebook-ads-vs-google-ads-for-roofers" },
+    { label: "How long does roofing marketing take?", href: "/how-long-does-roofing-marketing-take" },
     { label: "All articles", href: "/blog" },
   ] },
 ] as const;

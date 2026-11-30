@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { FaqSection } from "@/components/FaqSection";
 import { PreferredSourceCallout } from "@/components/PreferredSource";
@@ -135,7 +136,7 @@ const STEPS = [
   { icon: Rocket, title: "You close the jobs", text: "Qualified homeowners land on your calendar. Your team runs the inspections and closes." },
 ];
 
-export function ContentPage({ doc }: { doc: ContentDoc }) {
+export function ContentPage({ doc, children }: { doc: ContentDoc; children?: ReactNode }) {
   const url = `${site.url}${doc.path}`;
   const isArticle = doc.kind === "article";
   const toc = doc.blocks.filter((b): b is Extract<Block, { type: "h2" }> => b.type === "h2");
@@ -145,7 +146,22 @@ export function ContentPage({ doc }: { doc: ContentDoc }) {
   const otherServices = services.filter((s) => s.path !== doc.path);
   const otherArticles = articles.filter((a) => a.path !== doc.path);
 
-  const mainSchema = isArticle
+  const mainSchema = doc.schema
+    ? {
+        "@context": "https://schema.org",
+        "@type": doc.schema,
+        name: doc.h1,
+        description: doc.description,
+        url,
+        datePublished: doc.published,
+        dateModified: doc.updated,
+        inLanguage: "en-US",
+        isPartOf: { "@id": `${site.url}/#website` },
+        about: { "@id": `${site.url}/#organization` },
+        ...(doc.schema === "AboutPage" ? { mainEntity: { "@id": `${site.url}/#organization` } } : {}),
+        publisher: { "@id": `${site.url}/#organization` },
+      }
+    : isArticle
     ? {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
@@ -217,10 +233,10 @@ export function ContentPage({ doc }: { doc: ContentDoc }) {
               </span>
               <h1 className="mt-5 text-balance text-[clamp(2.1rem,4.6vw,3.6rem)] font-extrabold leading-[1.05] tracking-tight">{doc.h1}</h1>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-600">{doc.intro}</p>
-              {isArticle && (
+              {(isArticle || doc.updated) && (
                 <p className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-zinc-500">
-                  <span>By <strong className="font-semibold text-zinc-700">{site.name}</strong></span>
-                  <span className="inline-flex items-center gap-1.5"><Clock className="h-4 w-4" /> {minutes} min read</span>
+                  {isArticle && <span>By <strong className="font-semibold text-zinc-700">{site.name}</strong></span>}
+                  {isArticle && <span className="inline-flex items-center gap-1.5"><Clock className="h-4 w-4" /> {minutes} min read</span>}
                   <span>
                     Updated{" "}
                     <time dateTime={doc.updated}>{new Date(doc.updated + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}</time>
@@ -308,6 +324,7 @@ export function ContentPage({ doc }: { doc: ContentDoc }) {
                   <p className="mt-3 text-lg font-medium leading-relaxed text-zinc-900">{doc.shortAnswer}</p>
                 </div>
               )}
+              {children}
               {doc.blocks.map((b, i) => (
                 <BlockView key={i} block={b} />
               ))}

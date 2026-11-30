@@ -810,3 +810,8 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Blog:** today's post already live.
 - **Page work (changes.md 84, deployed):** case study ranking count fixed (18, matching the cost report).
 - **Process note:** submit only after the deploy has fully finished. The 06:19 submission ran mid-deploy and had to be repeated; from now on wait for the changed marker and then confirm a sample of pages return 200 before submitting.
+
+## 30 Nov 2026, 10:19 UTC (scheduled run plus owner brief)
+- **Search Console:** no new data. 7d: 0 clicks, 1,868 impressions, position 54.4. 28d: 0 clicks, 1,877 impressions, position 54.4.
+- **Index status:** 6 pages checked, all indexed.
+- **Owner brief (30 Nov):** six new pages built and deployed (changes.md 85). The brief brings back a 7-day rule; every existing page was edited in the last 7 days, so no existing page was upgraded this run. Owner asked which rule applies on this site.

@@ -643,6 +643,7 @@ export const verifiedLeads: LandingDoc = {
     { q: "Are verified roofing leads exclusive?", a: "With our system, yes. Campaigns run under your company name, so every verified homeowner is contacting your company and the lead is never shared or resold." },
   ],
   related: [
+    { href: "/exclusive-roofing-leads", label: "Exclusive roofing leads", text: "Leads that go to your company only" },
     { href: "/roofing-crm-automation", label: "Roofing CRM automation", text: "What happens after verification" },
     { href: "/roofing-leads-florida", label: "Roofing leads in Florida", text: "OTP-verified campaigns in Florida" },
     { href: "/blog/shared-vs-exclusive-roofing-leads", label: "Shared vs exclusive leads", text: "What you are really paying for" },
@@ -1161,6 +1162,8 @@ export const roofingMarketing: LandingDoc = {
     { q: "How long does roofing marketing take to work?", a: "Paid campaigns can bring leads in the first week. SEO and reviews take months but lower costs over time. A good plan uses ads for quick wins and organic channels for the long term." },
   ],
   related: [
+    { href: "/roofing-marketing-statistics", label: "Roofing marketing statistics", text: "Numbers from published campaigns" },
+    { href: "/how-long-does-roofing-marketing-take", label: "How long roofing marketing takes", text: "Timelines by channel" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation", text: "The system behind the results" },
     { href: "/facebook-ads-for-roofers", label: "Roofing Facebook ads", text: "How the ads are run" },
     { href: "/services", label: "All 30 services", text: "Everything we do for roofers" },
@@ -1265,6 +1268,7 @@ export const googleAds: LandingDoc = {
     { q: "Why are my roofing Google Ads not getting leads?", a: "Common causes are missing conversion tracking, broad keywords, slow or generic landing pages and slow follow-up." },
   ],
   related: [
+    { href: "/facebook-ads-vs-google-ads-for-roofers", label: "Facebook ads vs Google Ads", text: "Which to run first, with costs" },
     { href: "/facebook-ads-for-roofers", label: "Roofing Facebook ads", text: "The system we run" },
     { href: "/roofing-lead-cost-report-2026", label: "Roofing lead cost report", text: "Data from 18 roofing campaigns" },
     { href: "/roofing-landing-pages", label: "Roofing landing pages", text: "Where any ad should land" },
@@ -1553,6 +1557,7 @@ export const roofingSeo: LandingDoc = {
     { q: "Will I own the website and the Google Business Profile?", a: "Yes. The site, the profile, the content and the data stay with your company." },
   ],
   related: [
+    { href: "/how-long-does-roofing-marketing-take", label: "How long roofing marketing takes", text: "Ads in days, SEO in months" },
     { href: "/roofing-website-design", label: "Roofing website design", text: "The site SEO runs on" },
     { href: "/roofing-marketing", label: "Roofing marketing agency", text: "The full system" },
     { href: "/blog/digital-marketing-for-roofing-companies", label: "Digital marketing for roofers", text: "Every channel compared" },
@@ -1952,6 +1957,7 @@ export const payPerLead: LandingDoc = {
     { q: "Do you sell leads per lead?", a: "We build and run the lead system for your company, where you pay ad spend and management. We also run campaigns for pay-per-lead agencies that resell verified leads." },
   ],
   related: [
+    { href: "/exclusive-roofing-leads", label: "Exclusive roofing leads", text: "Exclusive leads from ads you own" },
     { href: "/best-roofing-lead-generation-companies", label: "Best lead generation companies", text: "A fair comparison" },
     { href: "/verified-roofing-leads", label: "Verified roofing leads", text: "What OTP verification means" },
     { href: "/blog/shared-vs-exclusive-roofing-leads", label: "Shared vs exclusive leads", text: "What you really pay for" },

@@ -34,6 +34,8 @@ export type ContentDoc = {
   ctaTitle: string;
   /** 1-3 sentence direct answer shown at the top (answer engines quote this) */
   shortAnswer?: string;
+  /** Page schema type for non-blog pages (About page, tools). Defaults to BlogPosting or Service by kind. */
+  schema?: "AboutPage" | "WebPage";
 };
 
 
@@ -210,6 +212,7 @@ export const facebookAdsForRoofers: ContentDoc = {
     },
   ],
   related: [
+    { href: "/facebook-ads-vs-google-ads-for-roofers", label: "Facebook ads vs Google Ads for roofers" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation system" },
     { href: "/instagram-ads-for-roofers", label: "Instagram ads for roofers" },
     { href: "/roofing-ad-creatives", label: "Roofing ad creatives and offers" },
@@ -369,6 +372,7 @@ export const roofingLeadGeneration: ContentDoc = {
     },
   ],
   related: [
+    { href: "/exclusive-roofing-leads", label: "Exclusive roofing leads" },
     { href: "/facebook-ads-for-roofers", label: "Facebook ads for roofers" },
     { href: "/roofing-leads-texas", label: "Roofing leads in Texas" },
     { href: "/roofing-leads-florida", label: "Roofing leads in Florida" },
@@ -400,6 +404,10 @@ export const sharedVsExclusive: ContentDoc = {
   shortAnswer:
     "Shared leads are sold to several roofers at once; exclusive leads are sold to one. Both are rented from a lead seller. An owned lead generation system is the third option: homeowners respond to your brand directly and the pages, CRM and data stay with you.",
   blocks: [
+    {
+      type: "p",
+      text: "Looking for the service itself? See [exclusive roofing leads](/exclusive-roofing-leads), generated from ads run under your own brand.",
+    },
     { type: "h2", id: "definitions", text: "The three options, defined" },
     {
       type: "ul",
@@ -499,6 +507,7 @@ export const sharedVsExclusive: ContentDoc = {
     },
   ],
   related: [
+    { href: "/exclusive-roofing-leads", label: "Exclusive roofing leads" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation system" },
     { href: "/blog/roofing-lead-follow-up", label: "How to follow up on roofing leads" },
     { href: "/facebook-ads-for-roofers", label: "Facebook ads for roofers" },
@@ -1025,7 +1034,7 @@ export const roofingLeadsCost: ContentDoc = {
     { type: "h2", id: "google", text: "Google Ads" },
     {
       type: "p",
-      text: "Semrush data from November 2026 puts the average cost per click at **$22.36** for \"roofing leads\", **$42.46** for \"roofing leads texas\" and **$18.77** for \"google ads for roofers\". Only some clicks become leads, so cost per lead on Google is usually several times the click price. More in [Google Ads for roofers](/google-ads-for-roofers).",
+      text: "Semrush data from November 2026 puts the average cost per click at **$22.36** for \"roofing leads\", **$42.46** for \"roofing leads texas\" and **$18.77** for \"google ads for roofers\". Only some clicks become leads, so cost per lead on Google is usually several times the click price. More in [Google Ads for roofers](/google-ads-for-roofers) and [Facebook ads vs Google Ads for roofers](/facebook-ads-vs-google-ads-for-roofers).",
     },
     { type: "h2", id: "vendors", text: "Pay-per-lead vendors" },
     {
@@ -1035,7 +1044,7 @@ export const roofingLeadsCost: ContentDoc = {
     { type: "h2", id: "per-job", text: "Cost per signed job matters more" },
     {
       type: "p",
-      text: "A cheap lead that never answers costs more than an expensive one that books. Track cost per inspection and per signed job. In [our Dallas campaign](/case-studies/dallas-roofer-127500-closed-34-installs), the result that mattered was **$127,500 closed and 34 installs** in about 60 days. [Phone verification](/verified-roofing-leads) and [fast follow-up](/blog/roofing-lead-follow-up) are what turn cheap leads into jobs.",
+      text: "A cheap lead that never answers costs more than an expensive one that books. Track cost per inspection and per signed job. In [our Dallas campaign](/case-studies/dallas-roofer-127500-closed-34-installs), the result that mattered was **$127,500 closed and 34 installs** in about 60 days. [Phone verification](/verified-roofing-leads) and [fast follow-up](/blog/roofing-lead-follow-up) are what turn cheap leads into jobs. To run your own numbers, use the [roofing lead cost calculator](/roofing-lead-cost-calculator).",
     },
     {
       type: "callout",
@@ -1053,6 +1062,7 @@ export const roofingLeadsCost: ContentDoc = {
     { q: "What is a good cost per lead for roofing?", a: "One that produces booked inspections and signed jobs at a profit. As a benchmark, our 18 published roofing campaigns had a median of $13.40 per lead." },
   ],
   related: [
+    { href: "/roofing-lead-cost-calculator", label: "Roofing lead cost calculator" },
     { href: "/roofing-lead-cost-report-2026", label: "Roofing lead cost report 2026" },
     { href: "/blog/shared-vs-exclusive-roofing-leads", label: "Shared vs exclusive roofing leads" },
     { href: "/blog/roofing-facebook-ads-cost-per-lead", label: "Roofing Facebook ads cost per lead study" },
@@ -1241,6 +1251,7 @@ export const digitalMarketingRoofing: ContentDoc = {
     { q: "How do I know if my roofing marketing is working?", a: "Track cost per booked inspection and cost per signed job, not just cost per lead, and tag every lead with its source in your CRM so you can see which channel produced the revenue." },
   ],
   related: [
+    { href: "/facebook-ads-vs-google-ads-for-roofers", label: "Facebook ads vs Google Ads for roofers" },
     { href: "/facebook-ads-for-roofers", label: "Facebook ads for roofers" },
     { href: "/google-ads-for-roofers", label: "Google Ads for roofers" },
     { href: "/roofing-landing-pages", label: "Roofing landing pages" },
@@ -1577,6 +1588,7 @@ export const marketingIdeas: ContentDoc = {
     { q: "What is the fastest roofing marketing?", a: "Paid ads with a clear offer usually bring leads fastest. Reviews, referrals and SEO build more slowly but lower costs over time." },
   ],
   related: [
+    { href: "/how-long-does-roofing-marketing-take", label: "How long does roofing marketing take?" },
     { href: "/blog/roofing-advertising-ideas", label: "Roofing advertising ideas" },
     { href: "/blog/digital-marketing-for-roofing-companies", label: "Digital marketing for roofing companies" },
     { href: "/blog/roofing-marketing-plan", label: "Roofing marketing plan template" },
@@ -1657,6 +1669,7 @@ export const growRoofingBusiness: ContentDoc = {
     { q: "Should I grow crews or marketing first?", a: "Make sure you can deliver the work first. More leads than your crews can serve wastes ad spend and hurts reviews." },
   ],
   related: [
+    { href: "/roofing-marketing-statistics", label: "Roofing marketing statistics" },
     { href: "/blog/how-to-start-a-roofing-company", label: "How to start a roofing company" },
     { href: "/blog/roofing-sales-training", label: "Roofing sales training" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation" },
@@ -1908,11 +1921,11 @@ export const costReport: ContentDoc = {
     { type: "h2", id: "method", text: "Method and limits" },
     {
       type: "p",
-      text: "Included: every case study on roofingsystems.co that states a single cost per lead, as published on 25 November 2026. Excluded: case studies without a cost per lead, ranges instead of a single figure, and the Florida home service campaign that also covered gutters and solar. Campaigns differ in market, offer, budget and length, so treat these numbers as real benchmarks, not a quote for your market. An earlier study of 15 of these campaigns is in [roofing Facebook ads cost per lead](/blog/roofing-facebook-ads-cost-per-lead).",
+      text: "The campaigns were run by [Roofing Systems Co.](/about). Included: every case study on roofingsystems.co that states a single cost per lead, as published on 25 November 2026. Excluded: case studies without a cost per lead, ranges instead of a single figure, and the Florida home service campaign that also covered gutters and solar. Campaigns differ in market, offer, budget and length, so treat these numbers as real benchmarks, not a quote for your market. An earlier study of 15 of these campaigns is in [roofing Facebook ads cost per lead](/blog/roofing-facebook-ads-cost-per-lead).",
     },
     {
       type: "p",
-      text: "You may cite this report with a link to this page. For what leads would cost in your area, see [how much roofing leads cost](/blog/how-much-do-roofing-leads-cost) or [book a free strategy call](/book).",
+      text: "You may cite this report with a link to this page. More published figures are on [roofing marketing statistics](/roofing-marketing-statistics). For what leads would cost in your area, see [how much roofing leads cost](/blog/how-much-do-roofing-leads-cost) or [book a free strategy call](/book).",
     },
   ],
   faqs: [
@@ -1922,6 +1935,8 @@ export const costReport: ContentDoc = {
     { q: "Can I cite this report?", a: "Yes, with a link to this page." },
   ],
   related: [
+    { href: "/roofing-lead-cost-calculator", label: "Roofing lead cost calculator" },
+    { href: "/roofing-marketing-statistics", label: "Roofing marketing statistics" },
     { href: "/blog/how-much-do-roofing-leads-cost", label: "How much do roofing leads cost?" },
     { href: "/blog/roofing-facebook-ads-cost-per-lead", label: "Facebook ads cost per lead study" },
     { href: "/pay-per-lead-roofing", label: "Pay per lead roofing" },

@@ -173,6 +173,8 @@ const roofingMarketingPlan: ContentDoc = {
     },
   ],
   related: [
+    { href: "/how-long-does-roofing-marketing-take", label: "How long does roofing marketing take?" },
+    { href: "/roofing-lead-cost-calculator", label: "Roofing lead cost calculator" },
     { href: "/roofing-marketing", label: "Roofing marketing" },
     { href: "/blog/roofing-marketing-ideas", label: "Roofing marketing ideas" },
     { href: "/blog/roofing-marketing-off-season", label: "Roofing marketing in the off-season" },

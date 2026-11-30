@@ -3,6 +3,7 @@ export const dynamic = "force-static";
 import { withExtras } from "@/lib/landingExtras";
 import { site } from "@/lib/site";
 import { landings, type LandingDoc } from "@/lib/landings";
+import { guides } from "@/lib/guides";
 import { services, articles, costReport, type ContentDoc, type Block } from "@/lib/content";
 import { roofingLeadsHub, cityPages } from "@/lib/cities";
 import { faqs } from "@/lib/faqs";
@@ -72,6 +73,7 @@ export function GET() {
   for (const d of [...services]) lines.push(...content(d));
   for (const d of [...landings, roofingLeadsHub, ...cityPages]) lines.push(...landing(d));
   lines.push(...content(costReport));
+  for (const d of guides) lines.push(...content(d));
   for (const d of articles) lines.push(...content(d));
   return new Response(lines.join("\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }

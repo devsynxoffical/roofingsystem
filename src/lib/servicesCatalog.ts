@@ -30,7 +30,7 @@ export const serviceGroups: ServiceGroup[] = [
     intro: "Exclusive homeowner leads from ads you own.",
     items: [
       { name: "Roofing lead generation system", text: "Ads, pages, CRM, follow-up and qualification you own.", href: "/roofing-lead-generation", icon: "layers" },
-      { name: "Exclusive roofing leads", text: "Leads that respond to your brand only, never shared or resold.", href: "/blog/shared-vs-exclusive-roofing-leads", icon: "users" },
+      { name: "Exclusive roofing leads", text: "Leads that respond to your brand only, never shared or resold.", href: "/exclusive-roofing-leads", icon: "users" },
       { name: "Verified roofing leads", text: "OTP phone verification and multi-step validation on every lead.", href: "/verified-roofing-leads", icon: "shield" },
       { name: "Roof replacement leads", text: "Offers and creative aimed at high-value replacement projects.", href: "/roof-replacement-leads", icon: "building" },
       { name: "Residential roofing leads", text: "Homeowner leads for residential shingle and replacement work.", href: "/roof-replacement-leads", icon: "building" },
