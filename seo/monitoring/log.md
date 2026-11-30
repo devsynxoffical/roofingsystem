@@ -822,3 +822,10 @@ Runs every 12 hours (05:37 and 17:37 UTC). Data: Google Search Console via OpenS
 - **Live health:** 84 URLs pass; 132 internal links, none broken; /llms.txt 200.
 - **Blog:** today's post already live.
 - **Page work:** none. Edits to existing pages are on hold until the owner says whether the 7-day rule from the 30 Nov brief applies to this site.
+
+## 30 Nov 2026, 14:19 UTC (scheduled run)
+- **Search Console:** no new data (latest day is still 29 Nov). 7d: 0 clicks, 1,868 impressions, position 54.4. 28d: 0 clicks, 1,877 impressions, position 54.4. No new queries, no movers.
+- **Index status:** all six pages published this morning are now "Submitted and indexed": /facebook-ads-vs-google-ads-for-roofers (crawled 10:44 UTC), /how-long-does-roofing-marketing-take (13:01), /roofing-lead-cost-calculator (13:13), /about (13:22), /exclusive-roofing-leads (13:33), /roofing-marketing-statistics (14:13).
+- **Live health:** 84 URLs pass; 132 internal links, none broken; /llms.txt 200.
+- **Blog:** today's post already live.
+- **Page work:** none; edits to existing pages on hold pending the owner's answer on the 7-day rule.
