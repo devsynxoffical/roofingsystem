@@ -3,7 +3,7 @@ export const site = {
   legalName: "Vaishali Media Productions LLC",
   url: "https://www.roofingsystems.co",
   bookCallUrl: "/book",
-  email: "vaishali@milliondollarmedia.us",
+  email: "hello@roofingsystems.co",
   phone: "+91 82877 82334",
   founded: 2015,
   location: {
