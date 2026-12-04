@@ -35,7 +35,7 @@ export type ContentDoc = {
   /** 1-3 sentence direct answer shown at the top (answer engines quote this) */
   shortAnswer?: string;
   /** Page schema type for non-blog pages (About page, tools). Defaults to BlogPosting or Service by kind. */
-  schema?: "AboutPage" | "WebPage";
+  schema?: "AboutPage" | "ContactPage" | "WebPage";
 };
 
 

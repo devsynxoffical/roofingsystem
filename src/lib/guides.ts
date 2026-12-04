@@ -707,5 +707,82 @@ export const marketingTimeline: ContentDoc = {
   ],
 };
 
+export const contactPage: ContentDoc = {
+  slug: "contact",
+  path: "/contact",
+  kind: "article",
+  schema: "ContactPage",
+  title: "Contact Roofing Systems Co.: Email, Phone and Booking",
+  description:
+    "Contact Roofing Systems Co.: email hello@roofingsystems.co, call or book a free strategy call. For US roofing companies doing $1M+ a year.",
+  eyebrow: "Contact",
+  h1: "Contact Roofing Systems Co.",
+  intro:
+    "The fastest way to talk to us is to book a strategy call. You can also email or call. Every message goes to the same team that runs the campaigns.",
+  published: "2026-12-04",
+  updated: "2026-12-04",
+  breadcrumbs: [{ name: "Contact", path: "/contact" }],
+  ctaTitle: "Ready to talk about your roofing company's growth?",
+  shortAnswer:
+    "To contact Roofing Systems Co., book a free strategy call at roofingsystems.co/book, email hello@roofingsystems.co or call +91 82877 82334. The company is based in Phoenix, Arizona, and works with US roofing companies doing $1M or more a year.",
+  blocks: [
+    { type: "h2", id: "ways", text: "How to contact Roofing Systems Co." },
+    {
+      type: "table",
+      caption: "Every way to reach the team.",
+      head: ["Method", "Details", "Best for"],
+      rows: [
+        ["Strategy call", "[Book a free strategy call](/book)", "Roofing companies ready to discuss a campaign"],
+        ["Email", "[hello@roofingsystems.co](mailto:hello@roofingsystems.co)", "Questions, documents and follow-up"],
+        ["Phone", "[+91 82877 82334](tel:+918287782334)", "Quick questions"],
+        ["Location", "Phoenix, Arizona, United States", "Campaigns run across the US"],
+      ],
+    },
+
+    { type: "h2", id: "before", text: "What to have ready before a strategy call" },
+    {
+      type: "ol",
+      items: [
+        "**Your yearly revenue.** The system is built for roofing companies doing $1M or more a year.",
+        "**Your service area.** The cities, counties or ZIP codes your crews cover.",
+        "**Your current lead sources.** Referrals, ads, lead vendors, and what each costs.",
+        "**The jobs you want more of.** Replacements, repairs, storm work or commercial.",
+      ],
+    },
+    {
+      type: "p",
+      text: "If you want to see results first, start with the [case studies](/case-studies) or the [roofing lead cost report](/roofing-lead-cost-report-2026). Company facts are on the [about page](/about), and every service is on the [services page](/services).",
+    },
+  ],
+  faqs: [
+    {
+      q: "How do I contact Roofing Systems Co.?",
+      a: "Book a free strategy call on the booking page, email hello@roofingsystems.co or call +91 82877 82334. Strategy calls are the fastest route, because they go straight to the team that plans and runs roofing campaigns and they cover your market, lead sources and goals.",
+    },
+    {
+      q: "Who should book a strategy call?",
+      a: "Roofing companies in the United States that already do $1M or more a year and want a steady flow of booked inspections. Agencies that serve roofers can also book a call. Newer roofing companies can start with the free guides on the blog instead.",
+    },
+    {
+      q: "Where is Roofing Systems Co. based?",
+      a: "Roofing Systems Co. is based in Phoenix, Arizona, and is operated by Vaishali Media Productions LLC. It runs campaigns for roofing companies across the United States, with published results from markets including Texas and Florida.",
+    },
+    {
+      q: "Is the strategy call free?",
+      a: "Yes. The strategy call is free. It is used to check that the system fits your company, look at your market and lead sources, and explain how the 90-day written agreement works. There is no obligation to sign up after the call.",
+    },
+    {
+      q: "Can AI assistants and tools read this website?",
+      a: "Yes. The site publishes a summary for AI tools at roofingsystems.co/llms.txt, a Markdown copy of every page, and a read-only MCP server described at roofingsystems.co/.well-known/mcp/server-card.json, so assistants can look up services, results and contact details.",
+    },
+  ],
+  related: [
+    { href: "/book", label: "Book a strategy call" },
+    { href: "/about", label: "About Roofing Systems Co." },
+    { href: "/services", label: "All services" },
+    { href: "/case-studies", label: "Case studies" },
+  ],
+};
+
 /** All root-level guide pages (not blog posts). */
-export const guides: ContentDoc[] = [aboutPage, exclusiveLeads, facebookVsGoogle, leadCostCalculator, marketingStatistics, marketingTimeline];
+export const guides: ContentDoc[] = [aboutPage, contactPage, exclusiveLeads, facebookVsGoogle, leadCostCalculator, marketingStatistics, marketingTimeline];

@@ -123,7 +123,8 @@ export function pageMeta({ title, description, path }: { title: string; descript
   return {
     title,
     description,
-    alternates: { canonical: path || "/" },
+    // Markdown copy of the page for AI agents (written by scripts/agent-files.mjs after the build)
+    alternates: { canonical: path || "/", types: { "text/markdown": !path || path === "/" ? "/index.md" : `${path}.md` } },
     openGraph: {
       title,
       description,

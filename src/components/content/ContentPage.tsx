@@ -158,7 +158,7 @@ export function ContentPage({ doc, children }: { doc: ContentDoc; children?: Rea
         inLanguage: "en-US",
         isPartOf: { "@id": `${site.url}/#website` },
         about: { "@id": `${site.url}/#organization` },
-        ...(doc.schema === "AboutPage" ? { mainEntity: { "@id": `${site.url}/#organization` } } : {}),
+        ...(doc.schema === "AboutPage" || doc.schema === "ContactPage" ? { mainEntity: { "@id": `${site.url}/#organization` } } : {}),
         publisher: { "@id": `${site.url}/#organization` },
       }
     : isArticle
