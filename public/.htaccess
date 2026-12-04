@@ -86,11 +86,11 @@ RewriteRule ^(.+?)/?$ /$1.html [L]
   </FilesMatch>
   # Pages exist as HTML and as Markdown at the same URL, chosen by the Accept header
   <FilesMatch "\.(html|md)$">
-    Header append Vary "Accept"
+    Header merge Vary "Accept"
   </FilesMatch>
   # Homepage advertises its agent resources (RFC 8288)
   <FilesMatch "^index\.(html|md)$">
-    Header set Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+    Header set Link '</index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"; type="text/plain", </.well-known/mcp/server-card.json>; rel="mcp-server-card"; type="application/json", </sitemap.xml>; rel="sitemap"; type="application/xml"'
   </FilesMatch>
   <Files "server-card.json">
     Header set Access-Control-Allow-Origin "*"
