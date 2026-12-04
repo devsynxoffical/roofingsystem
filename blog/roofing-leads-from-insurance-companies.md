@@ -1,0 +1,146 @@
+# How to Get Roofing Leads From Insurance Companies
+
+> Can roofers get leads from insurance companies? How insurance-related roofing work really comes in, the relationships that help, and the rules to follow.
+
+URL: https://www.roofingsystems.co/blog/roofing-leads-from-insurance-companies
+Last updated: 2026-11-25
+Site guide for AI tools: https://www.roofingsystems.co/llms.txt
+
+---
+1.  [Home](https://www.roofingsystems.co/)
+2.  [Blog](https://www.roofingsystems.co/blog)
+3.   Roofing Leads From Insurance Companies
+
+Insurance roofing leads
+
+# How to Get Roofing Leads From Insurance Companies (and What Actually Works)
+
+Insurance companies do not usually hand roofing leads to contractors. But a lot of roofing work involves an insurance claim, and there are honest ways to be the roofer homeowners call when it does. This guide explains how insurance-related roofing work comes in, the relationships that help and the rules to respect.
+
+By **Roofing Systems Co.** 2 min read Updated November 25, 2026
+
+[Book a free strategy call](https://www.roofingsystems.co/book) [See case studies](https://www.roofingsystems.co/case-studies)
+
+In this guide
+
+1.  [01How insurance-related roofing work really comes in](#how)
+2.  [026 honest ways to get insurance-related roofing leads](#ways)
+3.  [03Rules to respect](#rules)
+4.  [04When the next storm hits](#storm)
+
+Short answer
+
+Insurance companies rarely send leads directly to roofers. Insurance-related roofing work usually comes from homeowners after a storm, so roofers get it through storm campaigns, a strong local reputation, relationships with local insurance agents and contractor networks some carriers use, and by helping homeowners through inspections without promising claim outcomes.
+
+## How insurance-related roofing work really comes in
+
+After hail or wind, homeowners check their roofs, file claims and look for a roofer. The insurer pays according to the policy, but the homeowner usually chooses who does the work. So the real question is how to be the roofer that homeowner trusts and finds first.
+
+## 6 honest ways to get insurance-related roofing leads
+
+1.  01 **Run storm campaigns in affected areas.** Target the ZIP codes hit by a storm with an inspection offer. See [storm damage leads](https://www.roofingsystems.co/storm-damage-leads).
+2.  02 **Build relationships with local insurance agents.** Independent agents get asked by their clients which roofer to call. Be the one they trust.
+3.  03 **Learn about contractor networks.** Some carriers and claims programs work with approved contractor networks. Requirements and availability vary by carrier and state.
+4.  04 **Know the claims process.** Homeowners value a roofer who documents damage with clear photos and explains the inspection and claims steps.
+5.  05 **Get reviews that mention storm work.** Homeowners after a storm look for a local, established company, not a storm chaser.
+6.  06 **Follow up for weeks.** Claims take time. Keep in touch until the homeowner is ready.
+
+## Rules to respect
+
+- Do not promise a claim outcome. Only the insurer decides what is covered.
+- Rules on contractors and claims differ by state. Some states restrict what contractors can say or offer about deductibles and claims. Check your state's rules before you advertise.
+- Keep your license and insurance current, and show them. Homeowners and agents check.
+
+## When the next storm hits
+
+A campaign that is ready before storm season can launch within hours in affected areas, with phone verification and instant follow-up. See [storm damage leads](https://www.roofingsystems.co/storm-damage-leads), our seasonal notes for [Texas](https://www.roofingsystems.co/roofing-leads-texas) and [Florida](https://www.roofingsystems.co/roofing-leads-florida), and [how to follow up on roofing leads](https://www.roofingsystems.co/blog/roofing-lead-follow-up).
+
+Found this useful?
+
+Add Roofing Systems Co. as a preferred source on Google to see more of our roofing marketing guides in your search results.
+
+[Make Roofing Systems Co. a preferred source on Google](https://www.google.com/preferences/source?q=roofingsystems.co)
+
+On this page
+
+1.  [How insurance-related roofing work really comes in](#how)
+2.  [6 honest ways to get insurance-related roofing leads](#ways)
+3.  [Rules to respect](#rules)
+4.  [When the next storm hits](#storm)
+
+Want storm and insurance-related leads in your market?
+
+Free 1:1 call for roofing companies doing $1M+ a year.
+
+[Book a strategy call](https://www.roofingsystems.co/book)
+
+Our services
+
+- [Facebook Ads for Roofers](https://www.roofingsystems.co/facebook-ads-for-roofers)
+- [Roofing Lead Generation](https://www.roofingsystems.co/roofing-lead-generation)
+
+Proof, not promises
+
+## Results from real roofing campaigns
+
+[All 32 case studies](https://www.roofingsystems.co/case-studies)
+
+- [Preview $127.5K closed | 34 installs](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs)
+
+    ### [$127,500 in Closed Roofing Deals and 34 Installs in About 60 Days for a Dallas Roofer](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs) [Play Video](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs)
+
+- [Preview 1,480 leads | $4.77 CPL](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl)
+
+    ### [1,480 Roofing Leads at $4.77 per Lead From October to February](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl) [Play Video](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl)
+
+- [Preview 686 leads | $5.31 CPL](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer)
+
+    ### [686 Homeowner Leads in 8 Days for a Texas Roofer With a $0-Down Offer](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer) [Play Video](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer)
+
+- [Preview 825 leads | $4.95 CPL](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl)
+
+    ### [825 Verified Roofing Leads at a $4.95 CPL in Five Weeks](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl) [Play Video](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl)
+
+FAQ
+
+## Frequently asked questions
+
+Still have a question? [Ask us on a free call](https://www.roofingsystems.co/book) or read the [full FAQ](https://www.roofingsystems.co/#faq).
+
+Do insurance companies give roofing leads?
+
+Rarely directly. Homeowners usually choose their own roofer after filing a claim, so roofers win this work through storm campaigns, local reputation and relationships with insurance agents.
+
+How do roofers work with insurance agents?
+
+By building trust with local independent agents, whose clients often ask which roofer to call after a storm.
+
+Can a roofer promise the insurance will pay?
+
+No. Only the insurer decides what is covered. Roofers can document damage and explain the inspection and claims steps.
+
+Are there rules for insurance roofing work?
+
+Yes, and they differ by state. Some states restrict what contractors can offer or say about deductibles and claims, so check your state's rules before advertising.
+
+## Keep reading
+
+- [Guide Roofing Marketing Plan: A Simple 12-Month Template for a Roofing Company A roofing marketing plan you can copy: goals, budget maths, channels and a 12-month calendar by season, with real numbers from published roofing campaigns. Read the guide](https://www.roofingsystems.co/blog/roofing-marketing-plan)
+- [Guide Social Media Marketing for Roofers: What to Post, Where and What to Pay For Social media marketing for roofers: which platforms matter, 10 post ideas, a weekly plan and what paid social costs, with real roofing campaign numbers. Read the guide](https://www.roofingsystems.co/blog/social-media-marketing-for-roofers)
+- [Guide What Do Roofing Facebook Ads Cost Per Lead? Data From 15 Real Campaigns Real cost per lead from 15 roofing Meta ad campaigns and 7,765 leads: median $11.41, range $3.75 to $24, what drove it, and why CPL isn't everything. Read the guide](https://www.roofingsystems.co/blog/roofing-facebook-ads-cost-per-lead)
+
+For roofers doing $1M+ a year
+
+## Want storm and insurance-related leads in your market?
+
+Book a free 1:1 strategy call. We look at your market, your numbers and your lead flow, and show you exactly what we would install, backed by a written agreement.
+
+[Book your free strategy call](https://www.roofingsystems.co/book)

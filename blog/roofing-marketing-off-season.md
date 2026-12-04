@@ -1,0 +1,161 @@
+# Roofing Marketing in the Off-Season: Keep Leads Coming
+
+> How roofing companies keep leads coming between storms and in winter: replacement offers, old estimates, reviews and follow-up, with off-season results.
+
+URL: https://www.roofingsystems.co/blog/roofing-marketing-off-season
+Last updated: 2026-11-24
+Site guide for AI tools: https://www.roofingsystems.co/llms.txt
+
+---
+1.  [Home](https://www.roofingsystems.co/)
+2.  [Blog](https://www.roofingsystems.co/blog)
+3.   Roofing Marketing in the Off-Season
+
+Off-season roofing marketing
+
+# Roofing Marketing in the Off-Season: How to Keep Leads Coming
+
+When the weather is quiet, many roofing calendars go quiet too. It does not have to happen: some of our strongest roofing campaigns ran between October and February. Here is what works when there is no storm to ride.
+
+By **Roofing Systems Co.** 3 min read Updated November 24, 2026
+
+[Book a free strategy call](https://www.roofingsystems.co/book) [See case studies](https://www.roofingsystems.co/case-studies)
+
+In this guide
+
+1.  [01Why roofing leads slow down between storms](#why-slow)
+2.  [02What worked between October and February](#results)
+3.  [037 ways to get roofing leads in the off-season](#tactics)
+4.  [04Should you cut your ad budget in winter?](#budget)
+5.  [05Use the quiet months to get storm-ready](#storm-ready)
+
+Short answer
+
+To get roofing leads in the off-season, shift from storm messaging to replacement and financing offers, contact old estimates and past customers, ask for reviews and referrals, and keep fast follow-up running. Campaigns we ran from October to February produced over 1,400 leads each at around $5 per lead.
+
+## Why roofing leads slow down between storms
+
+Many roofing companies depend on storms, referrals and door knocking. When the weather is quiet, demand from storm damage drops, but homeowners with ageing roofs still plan replacements, sell homes and compare quotes. The work is still there; the message has to change.
+
+## What worked between October and February
+
+| Campaign | Period | Result |
+| --- | --- | --- |
+| [1,865 roofing leads at $5.24](https://www.roofingsystems.co/case-studies/1865-roofing-leads-5-24-cpl-oct-jan) | 18 Oct 2025 to 14 Jan 2026 | 1,865 leads, $9,770 spent |
+| [1,480 roofing leads at $4.77](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl) | October to February | 1,480 leads at $4.77 each |
+| [Dallas roofer, $127,500 closed](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs) | 18 Dec to 19 Feb | $18,000 in late December, $75,600 in January, $33,900 in February; 34 installs |
+
+Published roofing campaigns that ran in the off-season.
+
+## 7 ways to get roofing leads in the off-season
+
+1.  01 **Lead with replacement and financing offers.** A clear payment option answers the biggest objection to a new roof. A $0-down, 0%-for-12-months offer produced [686 leads in 8 days](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer) for a Texas roofer, with no storm involved. See [roof replacement leads](https://www.roofingsystems.co/roof-replacement-leads).
+2.  02 **Contact old estimates.** Homeowners who got a quote and never signed are the warmest list you have. A seasonal message or offer costs nothing in ad spend.
+3.  03 **Ask for reviews and referrals.** Quiet weeks are the time to ask every recent customer for a Google review and a referral.
+4.  04 **Retarget past visitors.** People who visited your site or landing page in storm season can be reminded with financing and warranty ads.
+5.  05 **Sell pre-season inspections.** Before hail season or the hurricane season, offer inspections to homeowners who want to be ready.
+6.  06 **Keep follow-up running.** Off-season leads take longer to decide, so text and email sequences matter even more. See [roofing CRM automation](https://www.roofingsystems.co/roofing-crm-automation).
+7.  07 **Add commercial maintenance.** Property managers plan roof work and budgets year-round. See [commercial roofing leads](https://www.roofingsystems.co/commercial-roofing-leads).
+
+## Should you cut your ad budget in winter?
+
+Not automatically. Fewer roofers advertise in quiet months, so a campaign with a strong replacement offer can keep cost per lead low, as the October to February campaigns above show. Judge it on cost per booked inspection and per signed job, and pause only when your crews are full. For budgeting, see [how much roofing leads cost](https://www.roofingsystems.co/blog/how-much-do-roofing-leads-cost).
+
+## Use the quiet months to get storm-ready
+
+The off-season is also the time to prepare: creative from this year's jobs, landing pages for each area you serve, and a CRM that can respond in minutes. When the next storm hits, the campaign is ready to launch the same day. See [storm damage leads](https://www.roofingsystems.co/storm-damage-leads) and the full [roofing lead generation](https://www.roofingsystems.co/roofing-lead-generation) system.
+
+Found this useful?
+
+Add Roofing Systems Co. as a preferred source on Google to see more of our roofing marketing guides in your search results.
+
+[Make Roofing Systems Co. a preferred source on Google](https://www.google.com/preferences/source?q=roofingsystems.co)
+
+On this page
+
+1.  [Why roofing leads slow down between storms](#why-slow)
+2.  [What worked between October and February](#results)
+3.  [7 ways to get roofing leads in the off-season](#tactics)
+4.  [Should you cut your ad budget in winter?](#budget)
+5.  [Use the quiet months to get storm-ready](#storm-ready)
+
+Want a plan for your slow season?
+
+Free 1:1 call for roofing companies doing $1M+ a year.
+
+[Book a strategy call](https://www.roofingsystems.co/book)
+
+Our services
+
+- [Facebook Ads for Roofers](https://www.roofingsystems.co/facebook-ads-for-roofers)
+- [Roofing Lead Generation](https://www.roofingsystems.co/roofing-lead-generation)
+
+Proof, not promises
+
+## Results from real roofing campaigns
+
+[All 32 case studies](https://www.roofingsystems.co/case-studies)
+
+- [Preview $127.5K closed | 34 installs](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs)
+
+    ### [$127,500 in Closed Roofing Deals and 34 Installs in About 60 Days for a Dallas Roofer](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs) [Play Video](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs)
+
+- [Preview 1,480 leads | $4.77 CPL](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl)
+
+    ### [1,480 Roofing Leads at $4.77 per Lead From October to February](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl) [Play Video](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl)
+
+- [Preview 686 leads | $5.31 CPL](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer)
+
+    ### [686 Homeowner Leads in 8 Days for a Texas Roofer With a $0-Down Offer](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer) [Play Video](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer)
+
+- [Preview 825 leads | $4.95 CPL](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl)
+
+    ### [825 Verified Roofing Leads at a $4.95 CPL in Five Weeks](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl) [Play Video](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl)
+
+FAQ
+
+## Frequently asked questions
+
+Still have a question? [Ask us on a free call](https://www.roofingsystems.co/book) or read the [full FAQ](https://www.roofingsystems.co/#faq).
+
+How do roofers get leads in the off-season?
+
+By switching from storm messaging to replacement and financing offers, contacting old estimates and past customers, asking for reviews and referrals, retargeting past visitors and keeping fast follow-up running.
+
+Do roofing ads work in winter?
+
+Yes. Some of our strongest roofing campaigns ran in the off-season: 1,865 leads at $5.24 from October to January, and 1,480 leads at $4.77 from October to February.
+
+Should roofers stop advertising when it is slow?
+
+Not automatically. Fewer competitors advertise in quiet months, so a strong replacement offer can keep costs low. Pause only when your crews are fully booked.
+
+What is the best offer for off-season roofing leads?
+
+A replacement offer that answers the cost objection, such as financing. A $0-down, 0%-for-12-months offer produced 686 leads in 8 days for a Texas roofer. Financing offers need the lender's terms and disclosures.
+
+Can a roofer close jobs in December and January?
+
+Yes. A Dallas roofer in our case studies closed $18,000 in the last two weeks of December and $75,600 in January, part of $127,500 and 34 installs in about 60 days.
+
+## Keep reading
+
+- [Guide Roofing Marketing Plan: A Simple 12-Month Template for a Roofing Company A roofing marketing plan you can copy: goals, budget maths, channels and a 12-month calendar by season, with real numbers from published roofing campaigns. Read the guide](https://www.roofingsystems.co/blog/roofing-marketing-plan)
+- [Guide Social Media Marketing for Roofers: What to Post, Where and What to Pay For Social media marketing for roofers: which platforms matter, 10 post ideas, a weekly plan and what paid social costs, with real roofing campaign numbers. Read the guide](https://www.roofingsystems.co/blog/social-media-marketing-for-roofers)
+- [Guide What Do Roofing Facebook Ads Cost Per Lead? Data From 15 Real Campaigns Real cost per lead from 15 roofing Meta ad campaigns and 7,765 leads: median $11.41, range $3.75 to $24, what drove it, and why CPL isn't everything. Read the guide](https://www.roofingsystems.co/blog/roofing-facebook-ads-cost-per-lead)
+
+For roofers doing $1M+ a year
+
+## Want a plan for your slow season?
+
+Book a free 1:1 strategy call. We look at your market, your numbers and your lead flow, and show you exactly what we would install, backed by a written agreement.
+
+[Book your free strategy call](https://www.roofingsystems.co/book)

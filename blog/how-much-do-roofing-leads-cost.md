@@ -1,0 +1,169 @@
+# How Much Do Roofing Leads Cost? 2026 Prices by Source
+
+> What roofing leads cost in 2026: Facebook ads (median $13.40 across 18 campaigns), Google clicks ($18 to $42), pay-per-lead vendors (about $55).
+
+URL: https://www.roofingsystems.co/blog/how-much-do-roofing-leads-cost
+Last updated: 2026-11-30
+Site guide for AI tools: https://www.roofingsystems.co/llms.txt
+
+---
+1.  [Home](https://www.roofingsystems.co/)
+2.  [Blog](https://www.roofingsystems.co/blog)
+3.   How Much Do Roofing Leads Cost?
+
+Roofing lead pricing
+
+# How Much Do Roofing Leads Cost? 2026 Prices by Source
+
+Roofing lead prices vary more by source than by market. Here is what each source costs, using our own campaign data, Semrush click prices and published vendor prices, with links so you can check every number.
+
+By **Roofing Systems Co.** 3 min read Updated November 30, 2026
+
+[Book a free strategy call](https://www.roofingsystems.co/book) [See case studies](https://www.roofingsystems.co/case-studies)
+
+In this guide
+
+1.  [01Roofing lead cost by source](#by-source)
+2.  [02Facebook and Instagram ads](#facebook)
+3.  [03Google Ads](#google)
+4.  [04Pay-per-lead vendors](#vendors)
+5.  [05Cost per signed job matters more](#per-job)
+
+Short answer
+
+Roofing leads typically cost $4 to $25 each from your own Facebook and Instagram ads (median $13.40 across our 18 published campaigns), around $55 each from exclusive pay-per-lead vendors, and $18 to $42 per click on Google before a single form is filled. The number that matters most is cost per signed job.
+
+## Roofing lead cost by source
+
+| Source | Typical cost | Exclusive? | Notes |
+| --- | --- | --- | --- |
+| Your own Meta ads (Facebook and Instagram) | $3.75–$24 per lead (median $13.40) | Yes | Our 18 published campaigns, 11,190 leads |
+| Google Ads | $18–$42 per click | Yes | Semrush CPC, Nov 2026; cost per lead is higher than per click |
+| Exclusive pay-per-lead vendors | Around $55 per lead | Yes | Published Texas vendor price |
+| Shared lead sellers | Varies | No | Same homeowner sold to several roofers |
+| Referrals, reviews, yard signs | Free (time) | Yes | Slow but high trust |
+
+Typical roofing lead costs by source. Sources linked in the text below.
+
+## Facebook and Instagram ads
+
+Across our 18 published roofing campaigns and 11,190 leads on Meta, cost per lead ranged from $3.75 to $24 with a median of **$13.40**. Phone-verified campaigns had a median of $14.80 per lead and standard campaigns $5.31. The lowest costs came with a specific offer, creative holding a click-through rate above 2%, and fast follow-up. Every campaign is linked in the [roofing lead cost report](https://www.roofingsystems.co/roofing-lead-cost-report-2026); an earlier look at 15 of them is in the [roofing Facebook ads cost per lead study](https://www.roofingsystems.co/blog/roofing-facebook-ads-cost-per-lead).
+
+## Google Ads
+
+Semrush data from November 2026 puts the average cost per click at **$22.36** for "roofing leads", **$42.46** for "roofing leads texas" and **$18.77** for "google ads for roofers". Only some clicks become leads, so cost per lead on Google is usually several times the click price. More in [Google Ads for roofers](https://www.roofingsystems.co/google-ads-for-roofers) and [Facebook ads vs Google Ads for roofers](https://www.roofingsystems.co/facebook-ads-vs-google-ads-for-roofers).
+
+## Pay-per-lead vendors
+
+Exclusive pay-per-lead vendors publish prices around **$55 per lead** (for example, [99 Calls Texas roofing leads](https://99calls.com/locations/Texas/Roofing-Leads.htm)). Shared leads are cheaper per lead but go to several contractors at once. See [shared vs exclusive roofing leads](https://www.roofingsystems.co/blog/shared-vs-exclusive-roofing-leads).
+
+## Cost per signed job matters more
+
+A cheap lead that never answers costs more than an expensive one that books. Track cost per inspection and per signed job. In [our Dallas campaign](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs), the result that mattered was **$127,500 closed and 34 installs** in about 60 days. [Phone verification](https://www.roofingsystems.co/verified-roofing-leads) and [fast follow-up](https://www.roofingsystems.co/blog/roofing-lead-follow-up) are what turn cheap leads into jobs. To run your own numbers, use the [roofing lead cost calculator](https://www.roofingsystems.co/roofing-lead-cost-calculator).
+
+Lowering your cost per lead
+
+Use a specific offer, real job creative, verified forms and instant follow-up. We build all four as one system: [roofing lead generation](https://www.roofingsystems.co/roofing-lead-generation).
+
+Found this useful?
+
+Add Roofing Systems Co. as a preferred source on Google to see more of our roofing marketing guides in your search results.
+
+[Make Roofing Systems Co. a preferred source on Google](https://www.google.com/preferences/source?q=roofingsystems.co)
+
+On this page
+
+1.  [Roofing lead cost by source](#by-source)
+2.  [Facebook and Instagram ads](#facebook)
+3.  [Google Ads](#google)
+4.  [Pay-per-lead vendors](#vendors)
+5.  [Cost per signed job matters more](#per-job)
+
+Want to know what leads would cost in your market?
+
+Free 1:1 call for roofing companies doing $1M+ a year.
+
+[Book a strategy call](https://www.roofingsystems.co/book)
+
+Our services
+
+- [Facebook Ads for Roofers](https://www.roofingsystems.co/facebook-ads-for-roofers)
+- [Roofing Lead Generation](https://www.roofingsystems.co/roofing-lead-generation)
+
+Proof, not promises
+
+## Results from real roofing campaigns
+
+[All 32 case studies](https://www.roofingsystems.co/case-studies)
+
+- [Preview $127.5K closed | 34 installs](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs)
+
+    ### [$127,500 in Closed Roofing Deals and 34 Installs in About 60 Days for a Dallas Roofer](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs) [Play Video](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs)
+
+- [Preview 1,480 leads | $4.77 CPL](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl)
+
+    ### [1,480 Roofing Leads at $4.77 per Lead From October to February](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl) [Play Video](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl)
+
+- [Preview 686 leads | $5.31 CPL](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer)
+
+    ### [686 Homeowner Leads in 8 Days for a Texas Roofer With a $0-Down Offer](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer) [Play Video](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer)
+
+- [Preview 825 leads | $4.95 CPL](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl)
+
+    ### [825 Verified Roofing Leads at a $4.95 CPL in Five Weeks](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl) [Play Video](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl)
+
+FAQ
+
+## Frequently asked questions
+
+Still have a question? [Ask us on a free call](https://www.roofingsystems.co/book) or read the [full FAQ](https://www.roofingsystems.co/#faq).
+
+How much does a roofing lead cost?
+
+From your own Facebook and Instagram ads, typically $4 to $25 (median $13.40 across our 18 published campaigns). Exclusive pay-per-lead vendors publish prices around $55. Google clicks alone cost $18 to $42.
+
+Are cheaper roofing leads worse?
+
+Not necessarily. Cheap leads can be unqualified, but verification, qualifying questions and fast follow-up decide whether they turn into inspections.
+
+Why are roofing leads more expensive in Texas?
+
+Competition. Semrush shows a $42.46 cost per click for "roofing leads texas", about double the national figure for "roofing leads". Our own Texas Meta campaigns still came in at $5.31 and $7.60 per lead.
+
+Are roofing leads worth it?
+
+They are worth it when your cost per signed job stays well below the profit on a roof. Work it out as cost per lead divided by your close rate. For scale, a Dallas roofer in our case studies closed $127,500 from 34 installs, about $3,750 per job, so the cost to win each job has to stay well under that.
+
+How much do shared vs exclusive roofing leads cost?
+
+Exclusive pay-per-lead vendors publish prices around $55 per lead. Shared leads cost less per lead but go to several roofers at once. Leads from your own Facebook and Instagram ads cost $3.75 to $24 in our 18 published campaigns, with a median of $13.40, and are exclusive to you.
+
+What is the average cost of a roofing lead in 2026?
+
+Across 18 published roofing campaigns and 11,190 leads from Roofing Systems Co., the median cost per lead was $13.40, with a range of $3.75 to $24. Phone-verified campaigns had a median of $14.80 and standard campaigns $5.31. The full data is in the Roofing Lead Cost Report 2026.
+
+What is a good cost per lead for roofing?
+
+One that produces booked inspections and signed jobs at a profit. As a benchmark, our 18 published roofing campaigns had a median of $13.40 per lead.
+
+## Keep reading
+
+- [Guide Roofing Marketing Plan: A Simple 12-Month Template for a Roofing Company A roofing marketing plan you can copy: goals, budget maths, channels and a 12-month calendar by season, with real numbers from published roofing campaigns. Read the guide](https://www.roofingsystems.co/blog/roofing-marketing-plan)
+- [Guide Social Media Marketing for Roofers: What to Post, Where and What to Pay For Social media marketing for roofers: which platforms matter, 10 post ideas, a weekly plan and what paid social costs, with real roofing campaign numbers. Read the guide](https://www.roofingsystems.co/blog/social-media-marketing-for-roofers)
+- [Guide What Do Roofing Facebook Ads Cost Per Lead? Data From 15 Real Campaigns Real cost per lead from 15 roofing Meta ad campaigns and 7,765 leads: median $11.41, range $3.75 to $24, what drove it, and why CPL isn't everything. Read the guide](https://www.roofingsystems.co/blog/roofing-facebook-ads-cost-per-lead)
+
+For roofers doing $1M+ a year
+
+## Want to know what leads would cost in your market?
+
+Book a free 1:1 strategy call. We look at your market, your numbers and your lead flow, and show you exactly what we would install, backed by a written agreement.
+
+[Book your free strategy call](https://www.roofingsystems.co/book)

@@ -1,0 +1,142 @@
+# Contact Roofing Systems Co.: Email, Phone and Booking
+
+> Contact Roofing Systems Co.: email hello@roofingsystems.co, call or book a free strategy call. For US roofing companies doing $1M+ a year.
+
+URL: https://www.roofingsystems.co/contact
+Last updated: 2026-12-04
+Site guide for AI tools: https://www.roofingsystems.co/llms.txt
+
+---
+1.  [Home](https://www.roofingsystems.co/)
+2.   Contact
+
+Contact
+
+# Contact Roofing Systems Co.
+
+The fastest way to talk to us is to book a strategy call. You can also email or call. Every message goes to the same team that runs the campaigns.
+
+By **Roofing Systems Co.** 2 min read Updated December 4, 2026
+
+[Book a free strategy call](https://www.roofingsystems.co/book) [See case studies](https://www.roofingsystems.co/case-studies)
+
+In this guide
+
+1.  [01How to contact Roofing Systems Co.](#ways)
+2.  [02What to have ready before a strategy call](#before)
+
+Short answer
+
+To contact Roofing Systems Co., book a free strategy call at roofingsystems.co/book, email hello@roofingsystems.co or call +91 82877 82334. The company is based in Phoenix, Arizona, and works with US roofing companies doing $1M or more a year.
+
+## How to contact Roofing Systems Co.
+
+| Method | Details | Best for |
+| --- | --- | --- |
+| Strategy call | [Book a free strategy call](https://www.roofingsystems.co/book) | Roofing companies ready to discuss a campaign |
+| Email | [hello@roofingsystems.co](mailto:hello@roofingsystems.co) | Questions, documents and follow-up |
+| Phone | [+91 82877 82334](tel:+918287782334) | Quick questions |
+| Location | Phoenix, Arizona, United States | Campaigns run across the US |
+
+Every way to reach the team.
+
+## What to have ready before a strategy call
+
+1.  01 **Your yearly revenue.** The system is built for roofing companies doing $1M or more a year.
+2.  02 **Your service area.** The cities, counties or ZIP codes your crews cover.
+3.  03 **Your current lead sources.** Referrals, ads, lead vendors, and what each costs.
+4.  04 **The jobs you want more of.** Replacements, repairs, storm work or commercial.
+
+If you want to see results first, start with the [case studies](https://www.roofingsystems.co/case-studies) or the [roofing lead cost report](https://www.roofingsystems.co/roofing-lead-cost-report-2026). Company facts are on the [about page](https://www.roofingsystems.co/about), and every service is on the [services page](https://www.roofingsystems.co/services).
+
+Found this useful?
+
+Add Roofing Systems Co. as a preferred source on Google to see more of our roofing marketing guides in your search results.
+
+[Make Roofing Systems Co. a preferred source on Google](https://www.google.com/preferences/source?q=roofingsystems.co)
+
+On this page
+
+1.  [How to contact Roofing Systems Co.](#ways)
+2.  [What to have ready before a strategy call](#before)
+
+Ready to talk about your roofing company's growth?
+
+Free 1:1 call for roofing companies doing $1M+ a year.
+
+[Book a strategy call](https://www.roofingsystems.co/book)
+
+Our services
+
+- [Facebook Ads for Roofers](https://www.roofingsystems.co/facebook-ads-for-roofers)
+- [Roofing Lead Generation](https://www.roofingsystems.co/roofing-lead-generation)
+
+Proof, not promises
+
+## Results from real roofing campaigns
+
+[All 32 case studies](https://www.roofingsystems.co/case-studies)
+
+- [Preview $127.5K closed | 34 installs](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs)
+
+    ### [$127,500 in Closed Roofing Deals and 34 Installs in About 60 Days for a Dallas Roofer](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs) [Play Video](https://www.roofingsystems.co/case-studies/dallas-roofer-127500-closed-34-installs)
+
+- [Preview 1,480 leads | $4.77 CPL](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl)
+
+    ### [1,480 Roofing Leads at $4.77 per Lead From October to February](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl) [Play Video](https://www.roofingsystems.co/case-studies/1480-roofing-leads-4-77-cpl)
+
+- [Preview 686 leads | $5.31 CPL](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer)
+
+    ### [686 Homeowner Leads in 8 Days for a Texas Roofer With a $0-Down Offer](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer) [Play Video](https://www.roofingsystems.co/case-studies/texas-roofer-686-leads-8-days-0-down-offer)
+
+- [Preview 825 leads | $4.95 CPL](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl)
+
+    ### [825 Verified Roofing Leads at a $4.95 CPL in Five Weeks](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl)
+
+    [View Breakdown](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl) [Play Video](https://www.roofingsystems.co/case-studies/825-verified-roofing-leads-4-95-cpl)
+
+FAQ
+
+## Frequently asked questions
+
+Still have a question? [Ask us on a free call](https://www.roofingsystems.co/book) or read the [full FAQ](https://www.roofingsystems.co/#faq).
+
+How do I contact Roofing Systems Co.?
+
+Book a free strategy call on the booking page, email hello@roofingsystems.co or call +91 82877 82334. Strategy calls are the fastest route, because they go straight to the team that plans and runs roofing campaigns and they cover your market, lead sources and goals.
+
+Who should book a strategy call?
+
+Roofing companies in the United States that already do $1M or more a year and want a steady flow of booked inspections. Agencies that serve roofers can also book a call. Newer roofing companies can start with the free guides on the blog instead.
+
+Where is Roofing Systems Co. based?
+
+Roofing Systems Co. is based in Phoenix, Arizona, and is operated by Vaishali Media Productions LLC. It runs campaigns for roofing companies across the United States, with published results from markets including Texas and Florida.
+
+Is the strategy call free?
+
+Yes. The strategy call is free. It is used to check that the system fits your company, look at your market and lead sources, and explain how the 90-day written agreement works. There is no obligation to sign up after the call.
+
+Can AI assistants and tools read this website?
+
+Yes. The site publishes a summary for AI tools at roofingsystems.co/llms.txt, a Markdown copy of every page, and a read-only MCP server described at roofingsystems.co/.well-known/mcp/server-card.json, so assistants can look up services, results and contact details.
+
+## Keep reading
+
+- [Guide Roofing Marketing Plan: A Simple 12-Month Template for a Roofing Company A roofing marketing plan you can copy: goals, budget maths, channels and a 12-month calendar by season, with real numbers from published roofing campaigns. Read the guide](https://www.roofingsystems.co/blog/roofing-marketing-plan)
+- [Guide Social Media Marketing for Roofers: What to Post, Where and What to Pay For Social media marketing for roofers: which platforms matter, 10 post ideas, a weekly plan and what paid social costs, with real roofing campaign numbers. Read the guide](https://www.roofingsystems.co/blog/social-media-marketing-for-roofers)
+- [Guide What Do Roofing Facebook Ads Cost Per Lead? Data From 15 Real Campaigns Real cost per lead from 15 roofing Meta ad campaigns and 7,765 leads: median $11.41, range $3.75 to $24, what drove it, and why CPL isn't everything. Read the guide](https://www.roofingsystems.co/blog/roofing-facebook-ads-cost-per-lead)
+
+For roofers doing $1M+ a year
+
+## Ready to talk about your roofing company's growth?
+
+Book a free 1:1 strategy call. We look at your market, your numbers and your lead flow, and show you exactly what we would install, backed by a written agreement.
+
+[Book your free strategy call](https://www.roofingsystems.co/book)
