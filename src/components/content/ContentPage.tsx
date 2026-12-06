@@ -81,7 +81,7 @@ function BlockView({ block }: { block: Block }) {
         <ol className="mt-6 grid gap-3 sm:grid-cols-2">
           {block.items.map((item, i) => (
             <li key={i} className="relative rounded-2xl border border-zinc-200 bg-white p-5 pt-12 text-[0.98rem] leading-[1.7] text-zinc-600">
-              <span className="absolute left-5 top-4 font-extrabold text-[#ed1c24]">{String(i + 1).padStart(2, "0")}</span>
+              <span className="absolute left-5 top-4 font-extrabold text-[#c4121a]">{String(i + 1).padStart(2, "0")}</span>
               <Inline text={item} />
             </li>
           ))}

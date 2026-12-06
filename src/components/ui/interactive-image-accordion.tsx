@@ -59,7 +59,7 @@ function AccordionItem({
       <Image
         src={item.imageUrl}
         unoptimized
-        alt={item.title}
+        alt=""
         fill
         sizes="(max-width: 768px) 100vw, 40vw"
         className="absolute inset-0 h-full w-full object-cover"

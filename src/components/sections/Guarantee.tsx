@@ -243,7 +243,7 @@ export function Guarantee() {
                       <ShieldCheck className="h-5 w-5" />
                     </div>
                     <div>
-                      <h4 className="font-bold text-white text-base leading-snug">{pt.title}</h4>
+                      <h3 className="font-bold text-white text-base leading-snug">{pt.title}</h3>
                       <p className="mt-0.5 text-xs text-zinc-400 leading-relaxed">{pt.desc}</p>
                     </div>
                   </div>

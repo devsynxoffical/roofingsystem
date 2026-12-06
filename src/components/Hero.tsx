@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { preconnect } from "react-dom";
+import { preconnect, preload } from "react-dom";
 import { BOOKING_PATH } from "../lib/offer";
 import { HeroVideo } from "./HeroVideo";
 
@@ -19,6 +19,9 @@ const rise = (delay: number) => ({ animation: `fade-up 0.8s cubic-bezier(0.16,1,
 
 export function Hero() {
   // Open connections to Vimeo in the <head> so the background video starts sooner.
+  // The poster is the page's largest paint: preload the right size in the <head> so it starts at once.
+  preload("/hero/hero-poster-sm.webp", { as: "image", fetchPriority: "high", media: "(max-width: 640px)" });
+  preload("/hero/hero-poster.webp", { as: "image", fetchPriority: "high", media: "(min-width: 641px)" });
   for (const host of ["https://player.vimeo.com", "https://f.vimeocdn.com", "https://i.vimeocdn.com", "https://vod-adaptive-ak.vimeocdn.com"]) {
     preconnect(host, { crossOrigin: "anonymous" });
   }
