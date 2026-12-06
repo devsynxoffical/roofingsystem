@@ -5,16 +5,15 @@ import { faqs } from "./faqs";
 /*
   Structured data (schema.org JSON-LD) for search engines and AI answer engines.
   Only facts already stated on the site are used here — no ratings or reviews.
-  Social profiles are left out until the real profile URLs replace the
-  placeholders in site.socials.
+  sameAs lists the company's own social profiles from site.socials.
 */
 
 const ORG_ID = `${site.url}/#organization`;
 const SITE_ID = `${site.url}/#website`;
 
 const realSocials = site.socials
-  .map((s) => s.href)
-  .filter((href) => new URL(href).pathname.replace(/\/$/, "") !== "");
+  .filter((s) => s.sameAs && new URL(s.href).pathname.replace(/\/$/, "") !== "")
+  .map((s) => s.href);
 
 export const organizationSchema = {
   "@context": "https://schema.org",

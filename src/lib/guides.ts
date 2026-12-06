@@ -23,7 +23,7 @@ export const aboutPage: ContentDoc = {
   intro:
     "This page lists the plain facts about Roofing Systems Co.: what the company is, who it works with, what it builds, how the agreement works and the results it has published. Every result links to its case study.",
   published: UPDATED,
-  updated: UPDATED,
+  updated: "2026-12-06",
   breadcrumbs: [{ name: "About", path: "/about" }],
   ctaTitle: "Want to see what this system would look like for your roofing company?",
   shortAnswer:
@@ -43,6 +43,7 @@ export const aboutPage: ContentDoc = {
         ["What we do", "Roofing marketing: ads, roofing SEO, landing pages, verified leads and CRM follow-up"],
         ["Agreement", "90-day written agreement; no management fee if milestones are not hit in 90 days"],
         ["Contact", "[Book a free strategy call](/book)"],
+        ["Official profiles", "[Facebook](https://www.facebook.com/profile.php?id=61587947944980), [Instagram](https://www.instagram.com/roofingsystemsco/), [LinkedIn](https://www.linkedin.com/company/roofing-systems-co/), [YouTube](https://www.youtube.com/@RoofingSystemsCo)"],
       ],
     },
 
@@ -720,7 +721,7 @@ export const contactPage: ContentDoc = {
   intro:
     "The fastest way to talk to us is to book a strategy call. You can also email or call. Every message goes to the same team that runs the campaigns.",
   published: "2026-12-04",
-  updated: "2026-12-04",
+  updated: "2026-12-06",
   breadcrumbs: [{ name: "Contact", path: "/contact" }],
   ctaTitle: "Ready to talk about your roofing company's growth?",
   shortAnswer:
@@ -736,6 +737,11 @@ export const contactPage: ContentDoc = {
         ["Email", "[hello@roofingsystems.co](mailto:hello@roofingsystems.co)", "Questions, documents and follow-up"],
         ["Phone", "[+91 82877 82334](tel:+918287782334)", "Quick questions"],
         ["Location", "Phoenix, Arizona, United States", "Campaigns run across the US"],
+        ["Facebook", "[Roofing Systems Co. on Facebook](https://www.facebook.com/profile.php?id=61587947944980)", "Updates and results"],
+        ["Facebook Community", "[Roofing Systems Co. community group](https://www.facebook.com/groups/roofingsystemsco)", "Roofing business owners talking growth"],
+        ["Instagram", "[@roofingsystemsco](https://www.instagram.com/roofingsystemsco/)", "Campaign results and short videos"],
+        ["LinkedIn", "[Roofing Systems Co. on LinkedIn](https://www.linkedin.com/company/roofing-systems-co/)", "Company news"],
+        ["YouTube", "[@RoofingSystemsCo](https://www.youtube.com/@RoofingSystemsCo)", "Videos and trainings"],
       ],
     },
 

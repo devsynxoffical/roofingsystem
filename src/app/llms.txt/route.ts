@@ -77,7 +77,7 @@ export function GET() {
   lines.push("", "## Frequently asked questions", "");
   for (const f of faqs) lines.push(`### ${f.q}`, "", f.a, "");
   lines.push("## Full text", "", `- [Full text of key pages](${u("/llms-full.txt")})`, "");
-  lines.push("## Contact", "", `- Contact page: ${u("/contact")}`, `- Book a call: ${u("/book")}`, `- Email: ${site.email}`, "");
+  lines.push("## Contact", "", `- Contact page: ${u("/contact")}`, `- Book a call: ${u("/book")}`, `- Email: ${site.email}`, ...site.socials.map((x) => `- ${x.label}: ${x.href}`), "");
   lines.push("## For AI agents", "", `- Markdown copy of any page: request it with the header Accept: text/markdown, or add .md to the path (homepage: ${u("/index.md")})`, `- MCP server (read-only, no sign-in): ${u("/mcp")}; server card: ${u("/.well-known/mcp/server-card.json")}`, `- Content use: search=yes, ai-input=yes, ai-train=no (Content Signals in ${u("/robots.txt")})`, "");
   return new Response(lines.join("\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }

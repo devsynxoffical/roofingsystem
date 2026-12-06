@@ -13,11 +13,15 @@ export const site = {
   },
   description:
     "Roofing Systems Co. is a roofing marketing agency that builds owned client acquisition systems for US roofing companies doing $1M+ a year: Meta ads, roofing SEO, landing pages, phone verification and CRM follow-up, with exclusive leads and published results.",
+  /** Official profiles. `sameAs: true` marks the company's own profiles, used in the Organization
+      schema so search engines and AI tools can confirm they are the same entity. The Facebook group is a
+      community the company runs, so it is linked but not claimed as the company itself. */
   socials: [
-    { label: "Facebook", href: "https://facebook.com" },
-    { label: "Instagram", href: "https://instagram.com" },
-    { label: "YouTube", href: "https://youtube.com" },
-    { label: "TikTok", href: "https://tiktok.com" },
+    { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61587947944980", sameAs: true },
+    { label: "Instagram", href: "https://www.instagram.com/roofingsystemsco/", sameAs: true },
+    { label: "LinkedIn", href: "https://www.linkedin.com/company/roofing-systems-co/", sameAs: true },
+    { label: "YouTube", href: "https://www.youtube.com/@RoofingSystemsCo", sameAs: true },
+    { label: "Facebook Community", href: "https://www.facebook.com/groups/roofingsystemsco", sameAs: false },
   ],
 } as const;
 
