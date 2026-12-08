@@ -162,6 +162,7 @@ export const extraGuide: Record<string, Guide> = {
           ["Florida", "[Roofing leads in Florida](/roofing-leads-florida)", "365 OTP-verified leads across 4 locations; $111,200 won in 31 days"],
           ["Miami, FL", "[Roofing leads in Miami](/roofing-leads/miami-fl)", "295 verified leads across Miami, Tampa and Orlando"],
           ["Nashville, TN", "[Roofing leads in Nashville](/roofing-leads/nashville-tn)", "No Nashville case study yet"],
+          ["Outside the US", "[International roofing marketing](/international): UK, Australia, Canada, Germany, UAE", "No case study outside the US yet"],
         ],
       },
     },

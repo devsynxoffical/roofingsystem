@@ -5,6 +5,7 @@ import { landings } from "@/lib/landings";
 import { roofingLeadsHub, cityPages } from "@/lib/cities";
 import { articles, services, costReport } from "@/lib/content";
 import { guides } from "@/lib/guides";
+import { intlPages } from "@/lib/international";
 import { NOINDEX_CASES, caseStudies } from "@/lib/caseStudies";
 
 // Every public page on the site. Add new pages here so search engines find them.
@@ -17,6 +18,7 @@ const pages: { path: string; priority: number; changeFrequency: MetadataRoute.Si
   ...landings.map((d) => ({ path: d.path, priority: 0.9, changeFrequency: "monthly" as const, updated: d.updated })),
   { path: roofingLeadsHub.path, priority: 0.8, changeFrequency: "monthly", updated: roofingLeadsHub.updated },
   ...cityPages.map((d) => ({ path: d.path, priority: 0.7, changeFrequency: "monthly" as const, updated: d.updated })),
+  ...intlPages.map((d) => ({ path: d.path, priority: d.areaCity ? 0.6 : 0.7, changeFrequency: "monthly" as const, updated: d.updated })),
   { path: "/case-studies", priority: 0.9, changeFrequency: "weekly" },
   ...caseStudies.filter((c) => !NOINDEX_CASES.has(c.slug)).map((c) => ({ path: `/case-studies/${c.slug}`, priority: 0.7, changeFrequency: "monthly" as const, updated: c.date })),
   { path: costReport.path, priority: 0.8, changeFrequency: "monthly", updated: costReport.updated },

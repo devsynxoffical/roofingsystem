@@ -4,6 +4,7 @@ import { site } from "@/lib/site";
 import { landings } from "@/lib/landings";
 import { services, articles, costReport } from "@/lib/content";
 import { guides } from "@/lib/guides";
+import { intlPages } from "@/lib/international";
 import { roofingLeadsHub, cityPages } from "@/lib/cities";
 import { caseStudies, NOINDEX_CASES, getCaseStudy } from "@/lib/caseStudies";
 import { faqs } from "@/lib/faqs";
@@ -68,6 +69,8 @@ export function GET() {
   lines.push(`- [All services](${u("/services")}): every roofing marketing service, grouped.`);
   lines.push("", "## Markets", "");
   for (const d of [roofingLeadsHub, ...cityPages]) lines.push(`- [${d.title}](${u(d.path)}): ${plain(d.description)}`);
+  lines.push("", "## International markets (outside the US; all published case studies are US campaigns)", "");
+  for (const d of intlPages) lines.push(`- [${d.title}](${u(d.path)}): ${plain(d.description)}`);
   lines.push("", "## Guides", "");
   lines.push(`- [${costReport.title}](${u(costReport.path)}): ${plain(costReport.description)}`);
   for (const g of guides) lines.push(`- [${g.title}](${u(g.path)}): ${plain(g.description)}`);

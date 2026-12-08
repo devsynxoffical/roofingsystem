@@ -39,6 +39,10 @@ export type LandingDoc = {
   breadcrumbs?: { name: string; path: string }[];
   /** City pages: the city served, for Service areaServed. */
   areaCity?: { name: string; state: string };
+  /** International pages: the country served (Service areaServed; areaCity.state is then the region). */
+  country?: string;
+  /** Page language. Defaults to English; "de" switches the template's fixed labels, form and FAQ to German. */
+  locale?: "en" | "de";
   /** Last content update (YYYY-MM-DD), shown under the H1 and used as dateModified. */
   updated: string;
   /** Page schema type. Defaults to Service. */

@@ -54,10 +54,36 @@ export const ICONS: Record<IconName, LucideIcon> = {
 
 const cases = (slugs: string[]) => slugs.map(getCaseStudy).filter((c): c is CaseStudy => Boolean(c));
 
+/** Fixed template text in each page language. */
+const LABELS = {
+  en: {
+    home: "Home", updated: "Updated", dateLocale: "en-US", heroCta: "Get my free breakdown", seeResults: "See the results",
+    keyResults: "Key results", caseStudy: "Case study", quickAnswer: "Quick answer", problem: "The problem", readCase: "Read case study",
+    proof: "Proof", pickResult: "Pick a result to see the campaign and its numbers.", allCases: "All case studies", how: "How it works",
+    howTitle: "From first ad to booked inspection", asideEyebrow: "Free breakdown", asideTitle: "See what this would look like in your market",
+    asideFor: "For roofing companies doing $1M+ a year.", getStarted: "Get started", faqTitle: "Questions and answers", keepReading: "Keep reading",
+    finalEyebrow: "For roofers doing $1M+ a year", finalTitle: "Ready for leads that are yours alone?",
+    finalText: "Tell us about your company. We'll look at your market and show you the offer, ads and follow-up we would build, on a free call.",
+    finalForm: "Book your free strategy call",
+  },
+  de: {
+    home: "Start", updated: "Aktualisiert am", dateLocale: "de-DE", heroCta: "Kostenlose Analyse anfordern", seeResults: "Ergebnisse ansehen",
+    keyResults: "Wichtige Ergebnisse", caseStudy: "Fallstudie (Englisch)", quickAnswer: "Kurze Antwort", problem: "Das Problem", readCase: "Fallstudie lesen",
+    proof: "Belege", pickResult: "Wählen Sie ein Ergebnis, um die Kampagne und ihre Zahlen zu sehen.", allCases: "Alle Fallstudien", how: "So funktioniert es",
+    howTitle: "Von der ersten Anzeige zum vereinbarten Termin", asideEyebrow: "Kostenlose Analyse", asideTitle: "So sähe das System für Ihren Betrieb aus",
+    asideFor: "Für Dachdeckerbetriebe ab etwa 1 Mio. US$ Jahresumsatz.", getStarted: "Jetzt anfragen", faqTitle: "Häufige Fragen", keepReading: "Weiterlesen",
+    finalEyebrow: "Für Dachdeckerbetriebe mit über 1 Mio. US$ Umsatz", finalTitle: "Bereit für Anfragen, die nur Ihnen gehören?",
+    finalText: "Erzählen Sie uns von Ihrem Betrieb. In einem kostenlosen Gespräch zeigen wir Ihnen das Angebot, die Anzeigen und die Nachverfolgung, die wir für Sie aufbauen würden.",
+    finalForm: "Kostenloses Strategiegespräch buchen",
+  },
+} as const;
+
 export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
   const doc = withExtras(raw);
   const url = `${site.url}${doc.path}`;
   const crumbs = doc.breadcrumbs ?? [{ name: doc.breadcrumb, path: doc.path }];
+  const locale = doc.locale ?? "en";
+  const t = LABELS[locale];
   const proof: ProofItem[] = cases(doc.proofSlugs).map((c) => {
     const m = caseMedia(c);
     return { slug: c.slug, title: c.title, summary: c.summary, poster: m.poster, video: m.video, metrics: c.metrics };
@@ -83,9 +109,14 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
     description: doc.description,
     url,
     provider: { "@id": `${site.url}/#organization` },
-    ...(doc.areaCity
+    ...(doc.country
+      ? doc.areaCity
+        ? { areaServed: { "@type": "City", name: doc.areaCity.name, containedInPlace: { "@type": "AdministrativeArea", name: doc.areaCity.state, containedInPlace: { "@type": "Country", name: doc.country } } } }
+        : { areaServed: { "@type": "Country", name: doc.country } }
+      : doc.areaCity
       ? { areaServed: { "@type": "City", name: doc.areaCity.name, containedInPlace: { "@type": "State", name: doc.areaCity.state } } }
       : doc.areaServed ? { areaServed: { "@type": "State", name: doc.areaServed } } : { areaServed: { "@type": "Country", name: "United States" } }),
+    ...(doc.locale === "de" ? { inLanguage: "de-DE" } : {}),
     audience: { "@type": "BusinessAudience", name: "Roofing companies doing $1M+ in annual revenue" },
   };
   const faqSchema = {
@@ -104,7 +135,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
       <JsonLd data={faqSchema} />
       <JsonLd data={breadcrumbSchema(crumbs)} />
 
-      <main className="relative overflow-x-clip bg-white text-zinc-900">
+      <main lang={locale === "de" ? "de" : undefined} className="relative overflow-x-clip bg-white text-zinc-900">
         {/* HERO */}
         <section className="relative overflow-hidden pb-16 pt-32 md:pb-24 md:pt-40">
           <div className="pointer-events-none absolute inset-0" aria-hidden>
@@ -114,7 +145,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
           <div className="container-x relative grid items-center gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
             <div>
               <nav aria-label="Breadcrumb" className="text-[12px] font-semibold uppercase tracking-[0.16em] text-zinc-500">
-                <Link href="/" className="hover:text-[#ed1c24]">Home</Link>
+                <Link href="/" className="hover:text-[#ed1c24]">{t.home}</Link>
                 {crumbs.map((c, i) => (
                   <span key={c.path}>
                     {" "}<span aria-hidden>/</span>{" "}
@@ -127,7 +158,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
               </span>
               <h1 className="mt-5 text-balance text-[clamp(2.1rem,4.6vw,3.6rem)] font-extrabold leading-[1.05] tracking-tight">{doc.h1}</h1>
               <p className="mt-3 text-sm text-zinc-500">
-                Updated <time dateTime={doc.updated}>{new Date(doc.updated + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}</time>
+                {t.updated} <time dateTime={doc.updated}>{new Date(doc.updated + "T12:00:00Z").toLocaleDateString(t.dateLocale, { month: "long", day: "numeric", year: "numeric" })}</time>
               </p>
               <p className="mt-5 max-w-2xl text-lg leading-relaxed text-zinc-600">{doc.intro}</p>
               <ul className="mt-7 space-y-3">
@@ -139,19 +170,19 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
               </ul>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#get-started" className="group inline-flex items-center gap-2 rounded-full bg-[#d4151c] px-7 py-3.5 text-sm font-bold text-white transition hover:bg-[#b3111a]">
-                  Get my free breakdown <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                  {t.heroCta} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </a>
                 <a href="#results" className="inline-flex items-center gap-2 rounded-full border border-zinc-300 px-7 py-3.5 text-sm font-bold text-zinc-900 transition hover:border-zinc-400">
-                  See the results
+                  {t.seeResults}
                 </a>
               </div>
             </div>
-            <LeadForm id="get-started" form={`${doc.slug}-hero`} title={doc.formTitle} market={doc.market} />
+            <LeadForm id="get-started" form={`${doc.slug}-hero`} title={doc.formTitle} market={doc.market} locale={locale} />
           </div>
         </section>
 
         {/* STATS */}
-        <section aria-label="Key results" className="border-y border-zinc-200 bg-zinc-50 py-10">
+        <section aria-label={t.keyResults} className="border-y border-zinc-200 bg-zinc-50 py-10">
           <ul className="container-x grid grid-cols-2 gap-4 lg:grid-cols-4">
             {doc.stats.map((s) => (
               <li key={s.label}>
@@ -159,7 +190,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
                   <p className="text-3xl font-extrabold text-zinc-900 sm:text-4xl">{s.value}</p>
                   <p className="mt-2 text-sm leading-snug text-zinc-500">{s.label}</p>
                   <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#d4151c]">
-                    {s.source ?? "Case study"} <ArrowUpRight className="h-3 w-3" />
+                    {s.source ?? t.caseStudy} <ArrowUpRight className="h-3 w-3" />
                   </span>
                 </Link>
               </li>
@@ -173,7 +204,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
             <div className="container-x">
               <div className="relative mx-auto max-w-4xl overflow-hidden rounded-3xl border border-[#ed1c24]/25 bg-gradient-to-br from-[#fff1f2] via-white to-white p-7 shadow-[0_25px_60px_-40px_rgba(237,28,36,0.55)] sm:p-10">
                 <span className="absolute inset-y-0 left-0 w-1.5 bg-[#ed1c24]" aria-hidden />
-                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b3111a]">Quick answer</p>
+                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b3111a]">{t.quickAnswer}</p>
                 <h2 id="quick-answer" className="mt-3 text-balance text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl">{doc.answer.q}</h2>
                 <p className="mt-4 text-[1.0625rem] leading-[1.8] text-zinc-700 sm:text-lg">{doc.answer.a}</p>
               </div>
@@ -185,7 +216,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
         <section className="bg-white py-20 text-zinc-900 md:py-24">
           <div className="container-x">
             <div className="max-w-2xl">
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b3111a]">The problem</p>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b3111a]">{t.problem}</p>
               <h2 className="mt-3 text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">{doc.problems.title}</h2>
               <p className="mt-4 text-lg text-zinc-600"><Inline text={doc.problems.intro} /></p>
             </div>
@@ -235,7 +266,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
                         <img src={img} alt={cs?.title ?? ""} loading="lazy" className="relative h-full w-full object-contain transition duration-500 group-hover:scale-105" />
                         <div className="absolute inset-0 bg-gradient-to-t from-white/90 via-transparent to-transparent" />
                         <span className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-black/60 px-3 py-1 text-xs font-semibold text-white opacity-0 backdrop-blur transition group-hover:opacity-100">
-                          Read case study <ArrowUpRight className="h-3 w-3" />
+                          {t.readCase} <ArrowUpRight className="h-3 w-3" />
                         </span>
                       </div>
                     )}
@@ -262,12 +293,12 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
           <div className="container-x">
             <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
               <div className="max-w-2xl">
-                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b3111a]">Proof</p>
+                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b3111a]">{t.proof}</p>
                 <h2 className="mt-3 text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">{doc.proofTitle}</h2>
-                <p className="mt-3 text-zinc-500">{doc.proofIntro ? <Inline text={doc.proofIntro} /> : "Pick a result to see the campaign and its numbers."}</p>
+                <p className="mt-3 text-zinc-500">{doc.proofIntro ? <Inline text={doc.proofIntro} /> : t.pickResult}</p>
               </div>
               <Link href="/case-studies" className="inline-flex items-center gap-2 self-start rounded-full border border-zinc-300 px-5 py-2.5 text-sm font-bold transition hover:border-zinc-400 sm:self-auto">
-                All case studies <ArrowRight className="h-4 w-4" />
+                {t.allCases} <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
             <div className="mt-10">
@@ -280,8 +311,8 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
         <section className="bg-zinc-50 py-20 text-zinc-900 md:py-24">
           <div className="container-x">
             <div className="max-w-2xl">
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b3111a]">How it works</p>
-              <h2 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">From first ad to booked inspection</h2>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b3111a]">{t.how}</p>
+              <h2 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">{t.howTitle}</h2>
             </div>
             <ol className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {doc.process.map((p, i) => (
@@ -371,11 +402,11 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
             </article>
             <aside className="lg:sticky lg:top-28 lg:self-start">
               <div className="rounded-3xl border border-[#ed1c24]/25 bg-gradient-to-br from-[#fff1f2] to-white p-6 text-zinc-900 shadow-[0_25px_60px_-35px_rgba(237,28,36,0.5)]">
-                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b3111a]">Free breakdown</p>
-                <p className="mt-3 text-xl font-extrabold leading-snug">See what this would look like in your market</p>
-                <p className="mt-2 text-sm text-zinc-500">For roofing companies doing $1M+ a year.</p>
+                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b3111a]">{t.asideEyebrow}</p>
+                <p className="mt-3 text-xl font-extrabold leading-snug">{t.asideTitle}</p>
+                <p className="mt-2 text-sm text-zinc-500">{t.asideFor}</p>
                 <a href="#final-form" className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#d4151c] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#b3111a]">
-                  Get started <ArrowRight className="h-4 w-4" />
+                  {t.getStarted} <ArrowRight className="h-4 w-4" />
                 </a>
                 <ul className="mt-6 space-y-2 border-t border-zinc-200 pt-5 text-sm">
                   {doc.guide.map((g) => (
@@ -387,13 +418,32 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
           </div>
         </section>
 
-        {/* FAQ: same chat-style FAQ as the homepage */}
-        <FaqSection items={doc.faqs} />
+        {/* FAQ: same chat-style FAQ as the homepage (English); a plain list on German pages */}
+        {locale === "de" ? (
+          <section aria-labelledby="faq-de" className="bg-zinc-50 py-20 md:py-24">
+            <div className="container-x max-w-4xl">
+              <h2 id="faq-de" className="text-3xl font-extrabold tracking-tight sm:text-4xl">{t.faqTitle}</h2>
+              <div className="mt-8 divide-y divide-zinc-200 rounded-2xl border border-zinc-200 bg-white">
+                {doc.faqs.map((f) => (
+                  <details key={f.q} className="group p-6 [&_summary::-webkit-details-marker]:hidden">
+                    <summary className="flex cursor-pointer list-none items-start justify-between gap-4 text-lg font-bold text-zinc-900">
+                      {f.q}
+                      <span className="mt-1 text-[#ed1c24] transition-transform group-open:rotate-45" aria-hidden>+</span>
+                    </summary>
+                    <p className="mt-3 text-[1.0625rem] leading-[1.8] text-zinc-700">{f.a}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        ) : (
+          <FaqSection items={doc.faqs} />
+        )}
 
         {/* RELATED */}
         <section className="pb-20">
           <div className="container-x">
-            <h2 className="text-2xl font-extrabold tracking-tight">Keep reading</h2>
+            <h2 className="text-2xl font-extrabold tracking-tight">{t.keepReading}</h2>
             {doc.relatedIntro && <p className="mt-3 max-w-3xl text-zinc-600"><Inline text={doc.relatedIntro} /></p>}
             <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {doc.related.map((r) => (
@@ -414,13 +464,11 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_20%_0%,rgba(237,28,36,0.7),transparent_70%)]" aria-hidden />
           <div className="container-x relative grid items-center gap-10 lg:grid-cols-2">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-white/80">For roofers doing $1M+ a year</p>
-              <h2 className="mt-3 text-balance text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">Ready for leads that are yours alone?</h2>
-              <p className="mt-5 max-w-lg text-lg text-white/85">
-                Tell us about your company. We&apos;ll look at your market and show you the offer, ads and follow-up we would build, on a free call.
-              </p>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-white/80">{t.finalEyebrow}</p>
+              <h2 className="mt-3 text-balance text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">{t.finalTitle}</h2>
+              <p className="mt-5 max-w-lg text-lg text-white/85">{t.finalText}</p>
             </div>
-            <LeadForm id="final-form" form={`${doc.slug}-final`} title="Book your free strategy call" market={doc.market} />
+            <LeadForm id="final-form" form={`${doc.slug}-final`} title={t.finalForm} market={doc.market} locale={locale} />
           </div>
         </section>
       </main>
