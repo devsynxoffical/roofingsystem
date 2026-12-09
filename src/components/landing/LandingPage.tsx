@@ -118,6 +118,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
       : doc.areaServed ? { areaServed: { "@type": "State", name: doc.areaServed } } : { areaServed: { "@type": "Country", name: "United States" } }),
     ...(doc.locale === "de" ? { inLanguage: "de-DE" } : {}),
     audience: { "@type": "BusinessAudience", name: "Roofing companies doing $1M+ in annual revenue" },
+    offers: { "@type": "Offer", description: doc.description, url, seller: { "@id": `${site.url}/#organization` } },
   };
   const faqSchema = {
     "@context": "https://schema.org",

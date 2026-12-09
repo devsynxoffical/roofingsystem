@@ -40,6 +40,7 @@ function guidesFor(c: CaseStudy) {
     out.push({ href: "/blog/roofing-lead-follow-up", label: "How to follow up on roofing leads", why: "The follow-up process behind verified leads" });
   if (/shared|\$80|\$100|\$150|garbage|junk|lead seller|pay-per-lead|ppl/.test(text))
     out.push({ href: "/blog/shared-vs-exclusive-roofing-leads", label: "Shared vs exclusive roofing leads", why: "Why owned leads beat bought ones" });
+  if (c.category !== "Masterminds") out.unshift({ href: "/digital-marketing-for-roofers", label: "Digital marketing for roofers", why: "The full system behind this result" });
   out.push({ href: "/facebook-ads-for-roofers", label: "Facebook ads for roofers", why: "The ad system used in this campaign" });
   if (c.category !== "Masterminds") out.push({ href: "/instagram-ads-for-roofers", label: "Instagram ads for roofers", why: "Reels, Stories and Feed placements" });
   out.push({ href: "/roofing-lead-generation", label: "Roofing lead generation system", why: "Offer, funnel, CRM and qualification" });

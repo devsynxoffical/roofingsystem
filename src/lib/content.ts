@@ -5,6 +5,7 @@
 */
 
 import { dailyPosts } from "./posts";
+import { servicePages } from "./servicePages";
 
 export type Block =
   | { type: "h2"; text: string; id: string }
@@ -36,6 +37,8 @@ export type ContentDoc = {
   shortAnswer?: string;
   /** Page schema type for non-blog pages (About page, tools). Defaults to BlogPosting or Service by kind. */
   schema?: "AboutPage" | "ContactPage" | "WebPage";
+  /** Service pages: what the Offer in the Service schema covers (no price is published). */
+  offerDescription?: string;
 };
 
 
@@ -773,7 +776,7 @@ export const costPerLeadStudy: ContentDoc = {
   ],
 };
 
-export const services = [facebookAdsForRoofers, roofingLeadGeneration];
+export const services = [facebookAdsForRoofers, roofingLeadGeneration, ...servicePages];
 
 export const howToGetRoofingLeads: ContentDoc = {
   slug: "how-to-get-roofing-leads",
@@ -887,6 +890,10 @@ export const roofingAdvertisingIdeas: ContentDoc = {
   shortAnswer:
     "The roofing advertising ideas that work best lead with a specific offer (such as financing), use real job footage instead of stock photos, build on your reviews, and send every click to a matching landing page with fast follow-up.",
   blocks: [
+    {
+      type: "p",
+      text: "Looking for the service rather than ideas? See [roofing advertising](/roofing-ads): Facebook, Instagram and Google ads run under your own name, with real campaign costs.",
+    },
     { type: "h2", id: "at-a-glance", text: "12 roofing advertising ideas at a glance" },
     {
       type: "table",
@@ -1170,6 +1177,10 @@ export const digitalMarketingRoofing: ContentDoc = {
   shortAnswer:
     "Digital marketing for roofing companies works best as one system: paid social or search ads that reach homeowners in your area, a landing page that matches the ad, phone verification, instant follow-up and a CRM that tracks every lead to a signed job. Reviews and a strong Google Business Profile support it.",
   blocks: [
+    {
+      type: "p",
+      text: "Want it done for you? See our [digital marketing for roofers](/digital-marketing-for-roofers) service: the channels, real costs and the 90-day launch plan.",
+    },
     { type: "h2", id: "what-it-includes", text: "What digital marketing for roofers includes" },
     {
       type: "ul",
@@ -1356,7 +1367,7 @@ export const startRoofingCompany: ContentDoc = {
   intro:
     "Starting a roofing company takes more than knowing how to roof. You need the right licenses and insurance, prices that cover your real costs, a crew and suppliers you can count on, and a steady way to find homeowners who need work. This guide walks through each step in order.",
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: "2026-12-09",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "How to Start a Roofing Company", path: "/blog/how-to-start-a-roofing-company" },
@@ -1386,6 +1397,51 @@ export const startRoofingCompany: ContentDoc = {
     {
       type: "p",
       text: "Costs depend on your state, whether you buy or lease a vehicle and equipment, insurance premiums and how much marketing you do in the first months. Build a budget that covers several months of overhead before revenue arrives, because roofing jobs are often paid on completion and insurance-related work can take longer to pay.",
+    },
+
+    {
+      type: "table",
+      caption: "A startup budget checklist. Prices vary too much by state and setup to quote; get real quotes for each line.",
+      head: ["Cost item", "What to price", "Notes"],
+      rows: [
+        ["Business setup", "Registration, tax ID, bank account, accounting", "Usually the smallest line"],
+        ["License and bond", "State or city license fees, exams, any bond required", "Check your state board first"],
+        ["Insurance", "General liability, workers compensation, commercial auto", "Often the biggest ongoing cost"],
+        ["Vehicle and trailer", "Buy or lease, plus fuel and upkeep", "Lease to protect cash early on"],
+        ["Tools and safety gear", "Harnesses, ladders, nail guns, tarps, dump trailer or bins", "Safety equipment first"],
+        ["Marketing", "Website, Google Business Profile, ads budget for the first months", "Plan a monthly ads budget from day one"],
+        ["Working capital", "Materials and payroll before customers pay", "Several months of overhead"],
+      ],
+    },
+
+    { type: "h2", id: "licensing", text: "Roofing license rules: where to check in your state" },
+    {
+      type: "p",
+      text: "There is no national roofing license. Each state decides, and some cities add their own rules. These examples show how different it is, so always check your own state's contractor board before taking a job.",
+    },
+    {
+      type: "table",
+      caption: "Examples only. Rules change; confirm with the state board.",
+      head: ["State", "How roofing is licensed", "Where to check"],
+      rows: [
+        ["Texas", "No statewide roofing license; some cities require registration or permits", "Your city building department"],
+        ["Florida", "Roofing contractors need a state license", "Florida DBPR, Construction Industry Licensing Board"],
+        ["California", "Roofing is the C-39 classification of a contractor license", "Contractors State License Board (CSLB)"],
+        ["Arizona", "Roofing contractors are licensed by the state", "Arizona Registrar of Contractors (ROC)"],
+        ["North Carolina", "Roofing work above a set value needs a contractor license", "NC Licensing Board for General Contractors"],
+      ],
+    },
+
+    { type: "h2", id: "first-90-days", text: "Your first 90 days as a new roofing company" },
+    {
+      type: "ol",
+      items: [
+        "**Weeks 1 to 2:** form the business, get licensed and insured, open supplier accounts.",
+        "**Weeks 2 to 4:** set your prices from real costs, build a simple website and a complete Google Business Profile.",
+        "**Month 2:** do your first jobs well, photograph every one, and ask every customer for a review and a referral.",
+        "**Month 2 to 3:** start one paid channel with a clear offer and set up fast follow-up, so leads do not wait. See [digital marketing for roofers](/digital-marketing-for-roofers).",
+        "**Month 3:** review the numbers: leads, booked inspections, close rate and profit per job, and fix the weakest step first.",
+      ],
     },
 
     { type: "h2", id: "first-customers", text: "How to get your first roofing customers" },
@@ -1422,6 +1478,7 @@ export const startRoofingCompany: ContentDoc = {
     { q: "What insurance does a roofing company need?", a: "General liability and workers compensation are the basics homeowners, contractors and suppliers usually ask about. A commercial insurance agent can tell you what your state and jobs require." },
     { q: "How do new roofing companies get customers?", a: "Usually from people who already know them, a strong Google Business Profile, local partners and paid ads that reach homeowners in their service area." },
     { q: "How much do roofing leads cost for a new company?", a: "It depends on market and offer. Our published roofing campaigns ranged from $3.75 to $24 per lead." },
+    { q: "How much does it cost to start a roofing company?", a: "It depends on your state, your insurance premiums, whether you buy or lease a vehicle and equipment, and how much marketing you do early on. Price each line of the startup checklist with real quotes, and keep several months of overhead as working capital before revenue arrives." },
     { q: "Should I start with residential or commercial roofing?", a: "Most new roofing companies start with residential repair and replacement, which needs less equipment and has shorter sales cycles. Commercial work usually comes later." },
   ],
   related: [

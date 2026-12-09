@@ -188,6 +188,10 @@ export function ContentPage({ doc, children }: { doc: ContentDoc; children?: Rea
         provider: { "@id": `${site.url}/#organization` },
         areaServed: { "@type": "Country", name: "United States" },
         audience: { "@type": "BusinessAudience", audienceType: "Roofing contractors doing $1M+ in annual revenue" },
+        ...(doc.offerDescription
+          ? { offers: { "@type": "Offer", description: doc.offerDescription, url, seller: { "@id": `${site.url}/#organization` }, areaServed: { "@type": "Country", name: "United States" } } }
+          : {}),
+        dateModified: doc.updated,
       };
   const faqSchema = doc.faqs.length
     ? {

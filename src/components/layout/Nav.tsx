@@ -78,7 +78,7 @@ function MenuButton({ open, onClick }: { open: boolean; onClick: () => void }) {
   );
 }
 
-const LIGHT_ROUTES = ["/instagram-ads-for-roofers", "/roofing-leads-texas", "/roofing-leads-florida", "/lead-generation-for-roofing-agencies", "/verified-roofing-leads", "/roofing-crm-automation", "/roof-replacement-leads", "/roofing-ad-creatives", "/roofing-landing-pages", "/services", "/roofing-marketing", "/google-ads-for-roofers", "/commercial-roofing-leads", "/storm-damage-leads", "/facebook-ads-for-roofers", "/roofing-lead-generation", "/blog", "/case-studies", "/about", "/contact", "/exclusive-roofing-leads", "/facebook-ads-vs-google-ads-for-roofers", "/roofing-lead-cost-calculator", "/roofing-marketing-statistics", "/how-long-does-roofing-marketing-take", "/international", "/uk", "/au", "/ca", "/de", "/ae"];
+const LIGHT_ROUTES = ["/instagram-ads-for-roofers", "/roofing-leads-texas", "/roofing-leads-florida", "/lead-generation-for-roofing-agencies", "/verified-roofing-leads", "/roofing-crm-automation", "/roof-replacement-leads", "/roofing-ad-creatives", "/roofing-landing-pages", "/services", "/roofing-marketing", "/google-ads-for-roofers", "/commercial-roofing-leads", "/storm-damage-leads", "/facebook-ads-for-roofers", "/roofing-lead-generation", "/blog", "/case-studies", "/about", "/contact", "/exclusive-roofing-leads", "/facebook-ads-vs-google-ads-for-roofers", "/roofing-lead-cost-calculator", "/roofing-marketing-statistics", "/how-long-does-roofing-marketing-take", "/international", "/uk", "/au", "/ca", "/de", "/ae", "/digital-marketing-for-roofers", "/roofing-ads"];
 
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);

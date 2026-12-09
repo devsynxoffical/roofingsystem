@@ -13,11 +13,11 @@ const acs = (geo: string) => `https://data.census.gov/table/ACSDP5Y2023.DP04?g=$
 export const roofingLeadsHub: LandingDoc = {
   slug: "roofing-leads",
   path: "/roofing-leads",
-  title: "Roofing Leads Near Me: Markets We Serve",
+  title: "Roofing Leads by State and City: Exclusive, Verified",
   description:
-    "Exclusive roofing leads by market: Texas, Florida, Dallas, Houston, Miami and Nashville, with local storm and housing data and real campaign results.",
+    "Roofing leads by state and city: exclusive, phone-verified leads in Texas, Florida, Dallas, Houston, Miami, Nashville and more, with real results.",
   eyebrow: "Roofing leads by market",
-  h1: "Roofing Leads Near You: Exclusive Leads by State and City",
+  h1: "Roofing Leads by State and City: Exclusive Leads Near You",
   intro:
     "We run roofing lead campaigns anywhere in the US, targeted to the ZIP codes, counties or radius you serve. Our published results come mostly from Texas and Florida, so those markets have their own pages, along with city pages for Dallas, Houston, Miami and Nashville. Every lead is exclusive to your company.",
   heroPoints: ["Campaigns targeted to your exact service area", "Market pages with local storm and housing data", "Real results from Texas and Florida campaigns"],
@@ -110,7 +110,7 @@ export const roofingLeadsHub: LandingDoc = {
     { href: "/roofing-lead-generation", label: "Roofing lead generation", text: "The system behind every market" },
     { href: "/case-studies", label: "Case studies", text: "Every campaign, with numbers" },
   ],
-  updated: "2026-11-25",
+  updated: "2026-12-09",
   formTitle: "Get a breakdown of your market",
 };
 

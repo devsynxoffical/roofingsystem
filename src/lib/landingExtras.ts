@@ -289,6 +289,60 @@ export const extraGuide: Record<string, Guide> = {
       ],
     },
   ],
+  "/roofing-seo": [
+    {
+      id: "seo-pricing",
+      title: "How much does roofing SEO cost?",
+      body: [
+        "We do not publish a fixed price for roofing SEO, because the work depends on how many services and cities you want to rank for, how strong your current site and Google Business Profile are, and how competitive your markets are. We quote it after an audit on a strategy call.",
+        "What we can say is what drives the cost, so you can compare quotes fairly:",
+      ],
+      table: {
+        caption: "Questions to ask any roofing SEO company before you sign.",
+        head: ["Cost driver", "Why it matters", "What to ask"],
+        rows: [
+          ["Number of service and city pages", "Each page needs real local detail, not copied text", "How many pages per month, and who writes them?"],
+          ["Google Business Profile work", "The map pack drives most local roofing calls", "Is the profile managed weekly, with review requests after every job?"],
+          ["Technical fixes", "Google has to crawl and index the site first", "Will you fix speed, indexing and structured data?"],
+          ["Links", "Real local and industry links build trust; paid link packages do not", "Where will links come from? (Avoid anyone selling link packages.)"],
+          ["Reporting", "You should see calls and leads, not just rankings", "Is it reported from my own Search Console and analytics?"],
+        ],
+      },
+    },
+    {
+      id: "map-pack",
+      title: "Map pack checklist for roofers",
+      body: ["Most roofing searches show a map with three companies before the regular results. These are the steps that decide whether yours is one of them. Your distance from the searcher also matters and cannot be changed, which is why every other step counts."],
+      steps: [
+        "**Choose the right primary category**, Roofing contractor, and add secondary categories only for work you really do.",
+        "**List every service** you offer, with a short description, and set the service areas you actually cover.",
+        "**Use the same business name, address and phone number** on your website, profile and every directory listing.",
+        "**Add real photos every week:** crews, finished roofs and before and after shots from jobs in your area.",
+        "**Ask for a review after every job** and reply to every review, good or bad.",
+        "**Post updates** about recent jobs, offers and storm inspections.",
+        "**Link the profile to a matching page** on your site for each main service and city.",
+        "**Answer the questions** homeowners ask on the profile before competitors do.",
+      ],
+    },
+    {
+      id: "storm-pages",
+      title: "Storm and insurance-claim keyword pages",
+      body: [
+        "After a storm, homeowners search for help with the damage and with the claim. A roofing site that has a page for each of those searches is the one Google can show. Each page should describe your real process and the areas you serve, and should never promise what an insurer will pay.",
+      ],
+      table: {
+        caption: "Page types we build for storm and claim searches. Each needs real local detail.",
+        head: ["Page", "Searches it answers", "Links to"],
+        rows: [
+          ["Storm damage roof repair in [your city]", "storm damage roof repair, roof leak after storm", "[Storm damage leads](/storm-damage-leads)"],
+          ["Hail damage roof inspection", "hail damage roof, hail roof inspection near me", "Your booking page"],
+          ["Wind damage roof repair", "wind damage roof, missing shingles after storm", "Repair service page"],
+          ["Roof insurance claim help", "roof insurance claim, how to file a roof claim", "Your inspection process page"],
+          ["Emergency roof tarping", "emergency roof repair, roof tarp service", "Your phone number and form"],
+        ],
+      },
+    },
+  ],
   "/roofing-website-design": [
     {
       id: "website-checklist",
@@ -302,6 +356,22 @@ export const extraGuide: Record<string, Guide> = {
         "**Fast on a phone,** with compressed images and clean code.",
         "**Set up to be indexed:** a sitemap, structured data, unique titles and descriptions, and [roofing SEO](/roofing-seo) basics in place.",
       ],
+    },
+    {
+      id: "website-pages",
+      title: "The pages every roofing website needs, with examples",
+      body: ["Website pricing depends on the number of pages and services, so we quote it after a call. The page types below are what a roofing site needs to rank and convert. Each example links to a live page on this site built the same way."],
+      table: {
+        head: ["Page type", "What it does", "Live example"],
+        rows: [
+          ["Home page", "Says what you do, where, and why to trust you, with one clear next step", "[Our home page](/)"],
+          ["Service page", "One page per service, such as repair, replacement or storm work", "[Roof replacement leads](/roof-replacement-leads)"],
+          ["City page", "One page per city you serve, with real local detail", "[Roofing leads in Dallas](/roofing-leads/dallas-tx)"],
+          ["Offer landing page", "One ad, one offer, one form, no menu to wander into", "[Roofing landing pages](/roofing-landing-pages)"],
+          ["Proof page", "Real jobs, reviews and results with numbers", "[Case studies](/case-studies)"],
+          ["Tool or calculator", "Helps homeowners or owners work out a number and earns links", "[Roofing lead cost calculator](/roofing-lead-cost-calculator)"],
+        ],
+      },
     },
   ],
 };

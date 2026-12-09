@@ -8,9 +8,9 @@ import { site } from "@/lib/site";
 import { JsonLd, breadcrumbSchema, pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Roofing Marketing Case Studies and Results",
+  title: "Roofing Marketing Case Studies: Leads and Cost per Lead",
   description:
-    "Real roofing campaigns, real ad spend, real numbers: lead volume, cost per lead and revenue from the roofing contractors and agencies we work with.",
+    "Real roofing campaigns with real numbers: 201 leads at $14.45, 664 verified leads at $4.51 and more. See lead volume, spend and cost per lead.",
   path: "/case-studies",
 });
 
@@ -55,10 +55,10 @@ export default function CaseStudiesPage() {
                 We don&apos;t just talk about scaling.
               </span>
 
-              <h1 className="mt-7 flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-[clamp(2.1rem,5.4vw,4.4rem)] font-extrabold uppercase leading-none tracking-[-0.045em] lg:flex-nowrap">
-                <span className="whitespace-nowrap">We show you</span>
-                <span className="inline-block -rotate-2 whitespace-nowrap rounded-[1.1rem] bg-gradient-to-r from-[#ff6a2b] to-[#ff4513] px-6 pb-3 pt-2 italic shadow-[0_18px_40px_-12px_rgba(0,0,0,0.6)] ring-1 ring-white/25">
-                  The numbers.
+              <h1 className="mt-7 flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-[clamp(2.1rem,5.4vw,4.4rem)] font-extrabold uppercase leading-none tracking-[-0.045em]">
+                <span>Roofing Marketing Case Studies</span>
+                <span className="inline-block -rotate-2 rounded-[1.1rem] bg-gradient-to-r from-[#ff6a2b] to-[#ff4513] px-6 pb-3 pt-2 italic shadow-[0_18px_40px_-12px_rgba(0,0,0,0.6)] ring-1 ring-white/25">
+                  With Real Numbers
                 </span>
               </h1>
 

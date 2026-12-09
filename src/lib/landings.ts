@@ -862,11 +862,11 @@ export const replacementLeads: LandingDoc = {
 export const adCreatives: LandingDoc = {
   slug: "roofing-ad-creatives",
   path: "/roofing-ad-creatives",
-  title: "Roofing Advertising and Ad Creatives That Convert",
+  title: "Roofing Ad Creatives: Video and Image Ads That Convert",
   description:
     "Roofing video and image ads plus offer positioning for Meta, TikTok and YouTube Shorts, with click-through rates up to 3.79% in our roofing campaigns.",
-  eyebrow: "Roofing ads and creatives",
-  h1: "Roofing Ads and Creatives That Stop the Scroll and Get the Click",
+  eyebrow: "Roofing ad creatives",
+  h1: "Roofing Ad Creatives That Stop the Scroll and Get the Click",
   intro:
     "Creative is the biggest lever in paid social. We write the offer, the angles and the copy, and produce video, GIF and image ads from your real jobs for Meta, TikTok and YouTube Shorts.",
   heroPoints: ["Offer positioning that stands out from local competitors", "Video, GIF and image ads from your real work", "Tested weekly: keep winners, replace the rest"],
@@ -960,7 +960,7 @@ export const adCreatives: LandingDoc = {
     { href: "/roofing-landing-pages", label: "Roofing landing pages", text: "Where the click lands" },
     { href: "/roof-replacement-leads", label: "Roof replacement leads", text: "Offers for high-value jobs" },
   ],
-  updated: "2026-11-24",
+  updated: "2026-12-09",
   formTitle: "Get free ad angles for your market",
 };
 
@@ -1559,15 +1559,18 @@ export const roofingSeo: LandingDoc = {
     { q: "Is SEO or paid ads better for roofers?", a: "They do different jobs. Ads bring leads quickly and scale on demand; SEO builds a source of leads that keeps paying back. Most growing roofing companies use both." },
     { q: "Do you build city pages for roofing SEO?", a: "Yes, for markets you actually serve, each with real local detail. We do not copy one page and swap the city name, because that tends to hurt rankings." },
     { q: "Will I own the website and the Google Business Profile?", a: "Yes. The site, the profile, the content and the data stay with your company." },
+    { q: "How much does roofing SEO cost?", a: "We do not publish a fixed price, because it depends on how many services and cities you want to rank for, the state of your site and profile, and how competitive your markets are. We quote it after a free audit on a strategy call, and never sell paid link packages." },
+    { q: "How long until a roofer ranks in the map pack?", a: "It varies by market. A complete Google Business Profile, steady reviews and a matching page for each service and city can show movement within a few months in less competitive areas. Large metros take longer, and distance from the searcher always plays a part." },
+    { q: "Do you do roofing SEO in my city?", a: "Yes, anywhere in the US. We build a page for each city you actually serve, with real local detail such as housing, weather and the work homeowners ask for, and set up your Google Business Profile for those areas. We never copy one page and swap the city name." },
   ],
   related: [
+    { href: "/digital-marketing-for-roofers", label: "Digital marketing for roofers", text: "Every channel in one system" },
     { href: "/how-long-does-roofing-marketing-take", label: "How long roofing marketing takes", text: "Ads in days, SEO in months" },
     { href: "/roofing-website-design", label: "Roofing website design", text: "The site SEO runs on" },
     { href: "/roofing-marketing", label: "Roofing marketing agency", text: "The full system" },
-    { href: "/blog/digital-marketing-for-roofing-companies", label: "Digital marketing for roofers", text: "Every channel compared" },
     { href: "/case-studies", label: "Case studies", text: "Real campaign numbers" },
   ],
-  updated: "2026-11-25",
+  updated: "2026-12-09",
   formTitle: "Get a free roofing SEO audit",
 };
 
@@ -1664,7 +1667,7 @@ export const websiteDesign: LandingDoc = {
     { href: "/blog/how-to-get-roofing-leads", label: "How to get roofing leads", text: "Every channel compared" },
     { href: "/case-studies", label: "Case studies", text: "Real campaign numbers" },
   ],
-  updated: "2026-11-25",
+  updated: "2026-12-09",
   formTitle: "Get a free website review",
 };
 
