@@ -719,13 +719,13 @@ export const contactPage: ContentDoc = {
   eyebrow: "Contact",
   h1: "Contact Roofing Systems Co.",
   intro:
-    "The fastest way to talk to us is to book a strategy call. You can also email or call. Every message goes to the same team that runs the campaigns.",
+    "The fastest way to talk to us is to book a strategy call. You can also send a message with the form below, email or call. Every message goes to the same team that runs the campaigns.",
   published: "2026-12-04",
-  updated: "2026-12-06",
+  updated: "2026-12-10",
   breadcrumbs: [{ name: "Contact", path: "/contact" }],
   ctaTitle: "Ready to talk about your roofing company's growth?",
   shortAnswer:
-    "To contact Roofing Systems Co., book a free strategy call at roofingsystems.co/book, email hello@roofingsystems.co or call +91 82877 82334. The company is based in Phoenix, Arizona, and works with US roofing companies doing $1M or more a year.",
+    "To contact Roofing Systems Co., book a free strategy call at roofingsystems.co/book, send a message with the form on this page, email hello@roofingsystems.co or call +91 82877 82334. The company is based in Phoenix, Arizona, and works with US roofing companies doing $1M or more a year.",
   blocks: [
     { type: "h2", id: "ways", text: "How to contact Roofing Systems Co." },
     {
@@ -734,6 +734,7 @@ export const contactPage: ContentDoc = {
       head: ["Method", "Details", "Best for"],
       rows: [
         ["Strategy call", "[Book a free strategy call](/book)", "Roofing companies ready to discuss a campaign"],
+        ["Contact form", "[Send a message](#contact-form) (goes to hello@roofingsystems.co)", "Questions of any kind"],
         ["Email", "[hello@roofingsystems.co](mailto:hello@roofingsystems.co)", "Questions, documents and follow-up"],
         ["Phone", "[+91 82877 82334](tel:+918287782334)", "Quick questions"],
         ["Location", "Phoenix, Arizona, United States", "Campaigns run across the US"],

@@ -17,7 +17,7 @@ export type Lead = Record<string, string>;
 
 const LEAD_EMAIL = process.env.NEXT_PUBLIC_LEAD_EMAIL || site.email;
 
-async function viaEmail(lead: Lead, source: string) {
+async function viaEmail(lead: Lead, source: string, subject?: string) {
   try {
     const r = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(LEAD_EMAIL)}`, {
       method: "POST",
@@ -25,7 +25,7 @@ async function viaEmail(lead: Lead, source: string) {
       body: JSON.stringify({
         ...lead,
         source_page: source,
-        _subject: `New roofing lead: ${lead.company || lead.name || "website"} (${source})`,
+        _subject: subject || `New roofing lead: ${lead.company || lead.name || "website"} (${source})`,
         _template: "table",
         _captcha: "false",
       }),
@@ -51,20 +51,20 @@ async function viaWebhook(lead: Lead, source: string) {
   }
 }
 
-export async function submitLead(lead: Lead, form: string): Promise<boolean> {
+export async function submitLead(lead: Lead, form: string, subject?: string): Promise<boolean> {
   if (lead._honey) return true; // bot filled the hidden field
   const source = typeof window !== "undefined" ? window.location.pathname : "";
-  const results = await Promise.all([viaEmail(lead, source), viaWebhook(lead, source)]);
+  const results = await Promise.all([viaEmail(lead, source, subject), viaWebhook({ ...lead, form }, source)]);
   const ok = results.some(Boolean);
   track(ok ? "generate_lead" : "lead_delivery_failed", { form });
   return ok;
 }
 
 /** mailto: link with the lead's details, used when automatic delivery fails. */
-export function leadMailto(lead: Lead) {
+export function leadMailto(lead: Lead, subject = "Strategy call request") {
   const body = Object.entries(lead)
     .filter(([k, v]) => v && !k.startsWith("_"))
     .map(([k, v]) => `${k}: ${v}`)
     .join("\n");
-  return `mailto:${site.email}?subject=${encodeURIComponent("Strategy call request")}&body=${encodeURIComponent(body)}`;
+  return `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }

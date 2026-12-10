@@ -188,6 +188,18 @@ export function Footer() {
               >
                 {site.phone}
               </a>
+              <a
+                href={`mailto:${site.email}`}
+                className="mt-2 block text-lg font-semibold text-zinc-200 transition-colors hover:text-[#ed1c24]"
+              >
+                {site.email}
+              </a>
+              <Link
+                href="/contact#contact-form"
+                className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-white underline decoration-[#ed1c24] underline-offset-4 hover:text-[#ed1c24]"
+              >
+                Send us a message <ChevronRight className="h-4 w-4" />
+              </Link>
             </div>
             <p className="text-sm leading-relaxed text-zinc-400">
               {site.name} is operated by {site.legalName}. Results vary and are not a guarantee of income. See our{" "}
