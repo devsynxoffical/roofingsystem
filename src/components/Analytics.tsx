@@ -1,11 +1,12 @@
 import Script from "next/script";
 
 /*
-  Google Analytics 4. Loads only when NEXT_PUBLIC_GA_ID is set (e.g. "G-XXXXXXX"),
-  so nothing is sent until the owner adds the measurement ID in Vercel.
+  Google Analytics 4 (property 568967554, stream roofingsystems.co).
+  NEXT_PUBLIC_GA_ID overrides the measurement ID if it is ever set at build time.
 */
+const GA_ID = "G-TD9ZNZSXJB";
 export function Analytics() {
-  const id = process.env.NEXT_PUBLIC_GA_ID;
+  const id = process.env.NEXT_PUBLIC_GA_ID || GA_ID;
   if (!id) return null;
   return (
     <>
