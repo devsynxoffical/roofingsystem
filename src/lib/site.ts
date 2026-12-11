@@ -59,6 +59,13 @@ export const serviceLinks = [
     { label: "Roofing leads in Houston", href: "/roofing-leads/houston-tx" },
     { label: "Roofing leads in Miami", href: "/roofing-leads/miami-fl" },
     { label: "Roofing leads in Nashville", href: "/roofing-leads/nashville-tn" },
+    { label: "Roofing leads in Fort Worth", href: "/roofing-leads/fort-worth-tx" },
+    { label: "Roofing leads in Austin", href: "/roofing-leads/austin-tx" },
+    { label: "Roofing leads in San Antonio", href: "/roofing-leads/san-antonio-tx" },
+    { label: "Roofing leads in Tampa", href: "/roofing-leads/tampa-fl" },
+    { label: "Roofing leads in Orlando", href: "/roofing-leads/orlando-fl" },
+    { label: "Roofing leads in Oklahoma City", href: "/roofing-leads/oklahoma-city-ok" },
+    { label: "Roofing leads in Phoenix", href: "/roofing-leads/phoenix-az" },
   ] },
   { group: "Marketing and ads", links: [
     { label: "Roofing contractor marketing", href: "/roofing-marketing" },

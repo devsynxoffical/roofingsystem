@@ -213,7 +213,7 @@ export const exclusiveLeads: ContentDoc = {
     { type: "h2", id: "results", text: "Do exclusive roofing leads turn into jobs?" },
     {
       type: "p",
-      text: "They do when the follow-up is fast. A Dallas roofer using this system closed [$127,500 and 34 installs in about 60 days](/case-studies/dallas-roofer-127500-closed-34-installs). A Florida roofing company recorded [$111,200 in won revenue in 31 days](/case-studies/florida-roofer-111k-31-days), with 26 opportunities won. To work out your own numbers, use the [roofing lead cost calculator](/roofing-lead-cost-calculator). Campaigns are set up per market: see roofing leads in [Dallas](/roofing-leads/dallas-tx), [Houston](/roofing-leads/houston-tx), [Miami](/roofing-leads/miami-fl) and [Nashville](/roofing-leads/nashville-tn). Company facts are on the [about page](/about).",
+      text: "They do when the follow-up is fast. A Dallas roofer using this system closed [$127,500 and 34 installs in about 60 days](/case-studies/dallas-roofer-127500-closed-34-installs). A Florida roofing company recorded [$111,200 in won revenue in 31 days](/case-studies/florida-roofer-111k-31-days), with 26 opportunities won. To work out your own numbers, use the [roofing lead cost calculator](/roofing-lead-cost-calculator). Campaigns are set up per market: see roofing leads in [Dallas](/roofing-leads/dallas-tx), [Houston](/roofing-leads/houston-tx), [Miami](/roofing-leads/miami-fl), [Tampa](/roofing-leads/tampa-fl), [Phoenix](/roofing-leads/phoenix-az) and [all markets](/roofing-leads). Company facts are on the [about page](/about).",
     },
 
     { type: "h2", id: "ask", text: "What should you ask before buying exclusive roofing leads?" },

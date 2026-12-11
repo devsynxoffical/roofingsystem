@@ -115,7 +115,7 @@ export const extraGuide: Record<string, Guide> = {
       id: "texas-results",
       title: "Texas roofing lead results at a glance",
       body: [
-        "These are the published Texas results behind this page. Each row links to the full case study with its screenshots. For city detail, see [roofing leads in Dallas](/roofing-leads/dallas-tx) and [roofing leads in Houston](/roofing-leads/houston-tx).",
+        "These are the published Texas results behind this page. Each row links to the full case study with its screenshots. For city detail, see roofing leads in [Dallas](/roofing-leads/dallas-tx), [Fort Worth](/roofing-leads/fort-worth-tx), [Houston](/roofing-leads/houston-tx), [Austin](/roofing-leads/austin-tx) and [San Antonio](/roofing-leads/san-antonio-tx).",
       ],
       table: {
         caption: "Published Texas campaigns. Results vary by market, offer and follow-up.",
@@ -134,7 +134,7 @@ export const extraGuide: Record<string, Guide> = {
       id: "florida-results",
       title: "Florida roofing lead results at a glance",
       body: [
-        "These are the published Florida results behind this page. Each row links to the full case study. For city detail, see [roofing leads in Miami](/roofing-leads/miami-fl); Tampa and Orlando are covered in the sections above.",
+        "These are the published Florida results behind this page. Each row links to the full case study. For city detail, see roofing leads in [Miami](/roofing-leads/miami-fl), [Tampa](/roofing-leads/tampa-fl), [Orlando](/roofing-leads/orlando-fl), [Fort Lauderdale](/roofing-leads/fort-lauderdale-fl) and [Jacksonville](/roofing-leads/jacksonville-fl).",
       ],
       table: {
         caption: "Published Florida campaigns. Results vary by market, offer and follow-up.",
@@ -152,7 +152,7 @@ export const extraGuide: Record<string, Guide> = {
     {
       id: "markets-table",
       title: "Roofing lead markets and published proof",
-      body: ["Each market page covers the local roofing market, the lead types that fit it and the results we can show. Where we have no local case study, the page says so."],
+      body: ["Each market page covers the local roofing market, the lead types that fit it and the results we can show. Where we have no local case study, the page says so. To compare hail, wind and tornado risk across these markets, see our [hail and storm season by city](/blog/roofing-storm-season-by-city) data."],
       table: {
         head: ["Market", "Page", "Published proof"],
         rows: [
@@ -161,7 +161,19 @@ export const extraGuide: Record<string, Guide> = {
           ["Houston, TX", "[Roofing leads in Houston](/roofing-leads/houston-tx)", "No Houston-only case study yet; Texas results apply"],
           ["Florida", "[Roofing leads in Florida](/roofing-leads-florida)", "365 OTP-verified leads across 4 locations; $111,200 won in 31 days"],
           ["Miami, FL", "[Roofing leads in Miami](/roofing-leads/miami-fl)", "295 verified leads across Miami, Tampa and Orlando"],
+          ["Fort Worth, TX", "[Roofing leads in Fort Worth](/roofing-leads/fort-worth-tx)", "No Fort Worth-only case study yet; Dallas result is 30 miles away"],
+          ["Austin, TX", "[Roofing leads in Austin](/roofing-leads/austin-tx)", "No Austin-only case study yet; Texas results apply"],
+          ["San Antonio, TX", "[Roofing leads in San Antonio](/roofing-leads/san-antonio-tx)", "No San Antonio-only case study yet; Texas results apply"],
+          ["Tampa, FL", "[Roofing leads in Tampa](/roofing-leads/tampa-fl)", "Part of 295 verified leads across Miami, Tampa and Orlando"],
+          ["Orlando, FL", "[Roofing leads in Orlando](/roofing-leads/orlando-fl)", "Part of 295 verified leads across Miami, Tampa and Orlando"],
+          ["Fort Lauderdale, FL", "[Roofing leads in Fort Lauderdale](/roofing-leads/fort-lauderdale-fl)", "No Fort Lauderdale-only case study yet; Florida results apply"],
+          ["Jacksonville, FL", "[Roofing leads in Jacksonville](/roofing-leads/jacksonville-fl)", "No Jacksonville case study yet; Florida results apply"],
           ["Nashville, TN", "[Roofing leads in Nashville](/roofing-leads/nashville-tn)", "No Nashville case study yet"],
+          ["Oklahoma City, OK", "[Roofing leads in Oklahoma City](/roofing-leads/oklahoma-city-ok)", "No Oklahoma case study yet"],
+          ["Denver, CO", "[Roofing leads in Denver](/roofing-leads/denver-co)", "No Colorado case study yet"],
+          ["Atlanta, GA", "[Roofing leads in Atlanta](/roofing-leads/atlanta-ga)", "No Georgia case study yet"],
+          ["Charlotte, NC", "[Roofing leads in Charlotte](/roofing-leads/charlotte-nc)", "No North Carolina case study yet"],
+          ["Phoenix, AZ", "[Roofing leads in Phoenix](/roofing-leads/phoenix-az)", "No Arizona case study yet; our team is based in Phoenix"],
           ["Outside the US", "[International roofing marketing](/international): UK, Australia, Canada, Germany, UAE", "No case study outside the US yet"],
         ],
       },

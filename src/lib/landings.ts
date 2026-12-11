@@ -1435,6 +1435,7 @@ export const stormLeads: LandingDoc = {
       body: [
         "After a storm, homeowners are wary of out-of-town crews knocking on doors. Ads that show your local address, your reviews and roofs you have finished nearby win their trust. Phone verification and an instant reply by text then show a real, organized company is on the other end.",
         "Storm leads are also time-sensitive, so follow-up has to run around the clock: see [roofing CRM automation](/roofing-crm-automation). The ads themselves run on the system described in [Facebook ads for roofers](/facebook-ads-for-roofers), and [how much roofing leads cost](/blog/how-much-do-roofing-leads-cost) explains what to budget for a storm push.",
+        "Storm timing differs by market. Our [hail and storm season by city](/blog/roofing-storm-season-by-city) data shows NOAA hail, wind and tornado records for 16 markets from 2021 to 2025, so you can plan budget before your peak months.",
       ],
     },
     {
@@ -1458,6 +1459,7 @@ export const stormLeads: LandingDoc = {
   related: [
     { href: "/roofing-leads-texas", label: "Roofing leads in Texas", text: "Texas campaigns and results" },
     { href: "/roofing-leads-florida", label: "Roofing leads in Florida", text: "Florida campaigns and results" },
+    { href: "/blog/roofing-storm-season-by-city", label: "Storm season by city", text: "NOAA data for 16 markets" },
     { href: "/verified-roofing-leads", label: "Verified roofing leads", text: "OTP verification" },
     { href: "/commercial-roofing-leads", label: "Commercial roofing leads", text: "Leads for commercial work" },
   ],

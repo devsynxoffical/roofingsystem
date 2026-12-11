@@ -23,7 +23,14 @@ const MARKETS = [
   { href: "/roofing-leads/houston-tx", label: "Houston" },
   { href: "/roofing-leads-florida", label: "Florida" },
   { href: "/roofing-leads/miami-fl", label: "Miami" },
+  { href: "/roofing-leads/fort-worth-tx", label: "Fort Worth" },
+  { href: "/roofing-leads/austin-tx", label: "Austin" },
+  { href: "/roofing-leads/san-antonio-tx", label: "San Antonio" },
+  { href: "/roofing-leads/tampa-fl", label: "Tampa" },
+  { href: "/roofing-leads/orlando-fl", label: "Orlando" },
   { href: "/roofing-leads/nashville-tn", label: "Nashville" },
+  { href: "/roofing-leads/atlanta-ga", label: "Atlanta" },
+  { href: "/roofing-leads/phoenix-az", label: "Phoenix" },
   { href: "/international", label: "International" },
 ];
 

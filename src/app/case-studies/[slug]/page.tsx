@@ -53,6 +53,9 @@ function guidesFor(c: CaseStudy) {
   if (/dallas/.test(text)) out.unshift({ href: "/roofing-leads/dallas-tx", label: "Roofing leads in Dallas", why: "The Dallas market and this result" });
   if (/houston/.test(text)) out.unshift({ href: "/roofing-leads/houston-tx", label: "Roofing leads in Houston", why: "The Houston roofing market" });
   if (/miami/.test(text)) out.unshift({ href: "/roofing-leads/miami-fl", label: "Roofing leads in Miami", why: "The Miami market and this result" });
+  if (/tampa/.test(text)) out.unshift({ href: "/roofing-leads/tampa-fl", label: "Roofing leads in Tampa", why: "The Tampa market and this result" });
+  if (/orlando/.test(text)) out.unshift({ href: "/roofing-leads/orlando-fl", label: "Roofing leads in Orlando", why: "The Orlando market and this result" });
+  if (/dallas/.test(text)) out.push({ href: "/roofing-leads/fort-worth-tx", label: "Roofing leads in Fort Worth", why: "The other side of the Metroplex" });
   if (c.category === "Masterminds") out.unshift({ href: "/privatemastermind", label: "Free mastermind training", why: "Watch a full recorded session" });
   return out.filter((g, i, a) => a.findIndex((x) => x.href === g.href) === i).slice(0, 7);
 }

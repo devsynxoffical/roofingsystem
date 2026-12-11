@@ -6,6 +6,7 @@
   Proof comes only from the site's own case studies.
 */
 import type { LandingDoc } from "./landings";
+import { moreCityPages } from "./citiesMore";
 
 const NOAA = "https://www.ncei.noaa.gov/stormevents/";
 const acs = (geo: string) => `https://data.census.gov/table/ACSDP5Y2023.DP04?g=${geo}`;
@@ -214,7 +215,7 @@ export const dallas: LandingDoc = {
       id: "nearby",
       title: "Areas near Dallas we target",
       body: [
-        "Campaigns can cover Dallas and nearby cities such as Plano, Frisco, Arlington, Irving and Garland, set by ZIP code to match where your crews work. For the rest of the state, see [roofing leads in Texas](/roofing-leads-texas) and [roofing leads in Houston](/roofing-leads/houston-tx).",
+        "Campaigns can cover Dallas and nearby cities such as Plano, Frisco, Arlington, Irving and Garland, set by ZIP code to match where your crews work. For the west side of the Metroplex, see [roofing leads in Fort Worth](/roofing-leads/fort-worth-tx). For the rest of the state, see [roofing leads in Texas](/roofing-leads-texas), [Houston](/roofing-leads/houston-tx), [Austin](/roofing-leads/austin-tx) and [San Antonio](/roofing-leads/san-antonio-tx).",
       ],
     },
   ],
@@ -335,7 +336,7 @@ export const houston: LandingDoc = {
       id: "nearby",
       title: "Areas near Houston we target",
       body: [
-        "Campaigns can cover Houston and nearby cities such as Pasadena, Pearland, Sugar Land, Katy and The Woodlands, set by ZIP code. For North Texas, see [roofing leads in Dallas](/roofing-leads/dallas-tx); for the whole state, the [Texas hub](/roofing-leads-texas).",
+        "Campaigns can cover Houston and nearby cities such as Pasadena, Pearland, Sugar Land, Katy and The Woodlands, set by ZIP code. For other Texas markets, see [Dallas](/roofing-leads/dallas-tx), [Fort Worth](/roofing-leads/fort-worth-tx), [Austin](/roofing-leads/austin-tx) and [San Antonio](/roofing-leads/san-antonio-tx); for the whole state, the [Texas hub](/roofing-leads-texas).",
       ],
     },
   ],
@@ -456,7 +457,7 @@ export const miami: LandingDoc = {
       id: "nearby",
       title: "Areas near Miami we target",
       body: [
-        "Campaigns can cover Miami and nearby cities such as Hialeah, Miami Beach, Coral Gables, Doral and Kendall, set by ZIP code. Tampa and Orlando are covered on the [Florida hub](/roofing-leads-florida); for Texas markets, see [roofing leads in Dallas](/roofing-leads/dallas-tx).",
+        "Campaigns can cover Miami and nearby cities such as Hialeah, Miami Beach, Coral Gables, Doral and Kendall, set by ZIP code. For Broward County, see [roofing leads in Fort Lauderdale](/roofing-leads/fort-lauderdale-fl). Tampa and Orlando, the other two cities in the 295-lead campaign, have their own pages: [Tampa](/roofing-leads/tampa-fl) and [Orlando](/roofing-leads/orlando-fl). For the state, see the [Florida hub](/roofing-leads-florida).",
       ],
     },
   ],
@@ -574,7 +575,7 @@ export const nashville: LandingDoc = {
       id: "nearby",
       title: "Areas near Nashville we target",
       body: [
-        "Campaigns can cover Nashville and nearby cities such as Franklin, Brentwood, Murfreesboro, Hendersonville and Mount Juliet, set by ZIP code. Our other city pages are [roofing leads in Dallas](/roofing-leads/dallas-tx) and [roofing leads in Miami](/roofing-leads/miami-fl).",
+        "Campaigns can cover Nashville and nearby cities such as Franklin, Brentwood, Murfreesboro, Hendersonville and Mount Juliet, set by ZIP code. Other southeastern markets we cover include [Atlanta](/roofing-leads/atlanta-ga) and [Charlotte](/roofing-leads/charlotte-nc). Our strongest city proof is [roofing leads in Dallas](/roofing-leads/dallas-tx).",
       ],
     },
   ],
@@ -595,4 +596,4 @@ export const nashville: LandingDoc = {
   formTitle: "Get your free Nashville market breakdown",
 };
 
-export const cityPages = [dallas, houston, miami, nashville];
+export const cityPages = [dallas, houston, miami, nashville, ...moreCityPages];
