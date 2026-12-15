@@ -1984,6 +1984,11 @@ export const costReport: ContentDoc = {
       type: "p",
       text: "You may cite this report with a link to this page. More published figures are on [roofing marketing statistics](/roofing-marketing-statistics). For what leads would cost in your area, see [how much roofing leads cost](/blog/how-much-do-roofing-leads-cost) or [book a free strategy call](/book).",
     },
+    {
+      type: "callout",
+      title: "Cite this data",
+      text: "You are welcome to use these figures. Please credit \"Roofing Systems Co., Roofing Lead Cost Report 2026\" and link to this page. Logos and more data are in our [media kit](/media-kit).",
+    },
   ],
   faqs: [
     { q: "How much do roofing leads cost in 2026?", a: "Across 18 published roofing campaigns and 11,190 leads, cost per lead ranged from $3.75 to $24, with a median of $13.40." },

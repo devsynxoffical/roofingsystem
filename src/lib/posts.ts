@@ -435,6 +435,11 @@ const stormSeasonByCity: ContentDoc = {
       title: "About this data",
       text: "Storm Events records are reports, not a full count of every storm. Busier areas can have more reports simply because more people see and report the weather. Use the table to compare timing and type of risk, not to predict a single year.",
     },
+    {
+      type: "callout",
+      title: "Cite this data",
+      text: "You are welcome to use these figures. Please credit \"Roofing Systems Co., Hail and Storm Season by City (NOAA Storm Events data, 2021 to 2025)\" and link to this page. Logos and more data are in our [media kit](/media-kit).",
+    },
   ],
   faqs: [
     {

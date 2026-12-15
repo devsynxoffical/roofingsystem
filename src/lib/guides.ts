@@ -792,4 +792,138 @@ export const contactPage: ContentDoc = {
 };
 
 /** All root-level guide pages (not blog posts). */
-export const guides: ContentDoc[] = [aboutPage, contactPage, exclusiveLeads, facebookVsGoogle, leadCostCalculator, marketingStatistics, marketingTimeline];
+export const mediaKitPage: ContentDoc = {
+  slug: "media-kit",
+  path: "/media-kit",
+  kind: "article",
+  schema: "WebPage",
+  title: "Roofing Systems Co. Media Kit: Logos, Facts and Data",
+  description:
+    "Media kit for Roofing Systems Co.: company boilerplate, facts, logo downloads, roofing data you can cite with suggested citations, and press contact.",
+  eyebrow: "Media kit",
+  h1: "Roofing Systems Co. Media Kit",
+  intro:
+    "Everything a journalist, podcast host, directory or partner needs in one place: the company description in three lengths, plain facts, logo files, the roofing data we publish with a suggested citation for each, and who to contact.",
+  published: "2026-12-15",
+  updated: "2026-12-15",
+  breadcrumbs: [{ name: "Media kit", path: "/media-kit" }],
+  ctaTitle: "Writing about roofing marketing or roofing leads? Ask us for the numbers.",
+  shortAnswer:
+    "Roofing Systems Co. is a roofing marketing agency founded in 2015 and based in Phoenix, Arizona. This media kit has the company description, facts, logos and the original roofing data it publishes, such as NOAA storm records for 16 cities and cost per lead across 18 campaigns. Press contact: hello@roofingsystems.co.",
+  blocks: [
+    { type: "h2", id: "boilerplate", text: "Company description" },
+    { type: "h3", text: "One sentence" },
+    {
+      type: "p",
+      text: "Roofing Systems Co. is a roofing marketing agency that builds owned client acquisition systems for US roofing companies doing $1M+ a year: Meta ads, roofing SEO, landing pages, phone verification and CRM follow-up, with exclusive leads and published results.",
+    },
+    { type: "h3", text: "Short (about 50 words)" },
+    {
+      type: "p",
+      text: "Roofing Systems Co. is a roofing marketing agency based in Phoenix, Arizona, founded in 2015. It runs Facebook and Instagram ads, roofing SEO, landing pages, phone verification and CRM follow-up for US roofing companies doing $1M+ a year. Campaigns run in accounts the roofer owns, and every result is published with its numbers.",
+    },
+    { type: "h3", text: "Long (about 100 words)" },
+    {
+      type: "p",
+      text: "Roofing Systems Co. builds and runs client acquisition systems for established US roofing contractors. Campaigns run on Facebook and Instagram under the roofer's own brand, send homeowners to matching landing pages, verify phone numbers and follow up within minutes through the CRM. The roofer owns the ad account, pages and data. Across 18 published campaigns and 11,190 leads, cost per lead ranged from $3.75 to $24, with a median of $13.40. Published results include $127,500 closed for a Dallas roofer and $111,200 won in 31 days for a Florida roofing company. The company is based in Phoenix, Arizona, and was founded in 2015.",
+    },
+
+    { type: "h2", id: "facts", text: "Company facts" },
+    {
+      type: "table",
+      caption: "Use these details exactly as written so every listing matches.",
+      head: ["Fact", "Detail"],
+      rows: [
+        ["Name", "Roofing Systems Co."],
+        ["Legal name", "Vaishali Media Productions LLC"],
+        ["Website", "https://www.roofingsystems.co"],
+        ["Founded", "2015"],
+        ["Based in", "Phoenix, Arizona, United States"],
+        ["Category", "Marketing agency (roofing and home services)"],
+        ["Serves", "US roofing companies doing $1M+ a year, and agencies that serve roofers"],
+        ["Services", "Facebook and Instagram ads, Google Ads, roofing SEO, landing pages, verified leads, CRM follow-up"],
+        ["Email", "[hello@roofingsystems.co](mailto:hello@roofingsystems.co)"],
+        ["Phone", "[+91 82877 82334](tel:+918287782334)"],
+        ["Official profiles", "[Facebook](https://www.facebook.com/profile.php?id=61587947944980), [Instagram](https://www.instagram.com/roofingsystemsco/), [LinkedIn](https://www.linkedin.com/company/roofing-systems-co/), [YouTube](https://www.youtube.com/@RoofingSystemsCo)"],
+      ],
+    },
+
+    { type: "h2", id: "logos", text: "Logo downloads" },
+    {
+      type: "table",
+      caption: "PNG files. Please do not change the colours or stretch the logo.",
+      head: ["File", "Size", "Use it for"],
+      rows: [
+        ["[Logo on dark background](/media-kit/roofing-systems-co-logo-dark-1200x630.png)", "1200 x 630", "Articles, social posts, link previews"],
+        ["[Square logo, dark](/media-kit/roofing-systems-co-logo-square-dark-1000.png)", "1000 x 1000", "Directory and profile pictures"],
+        ["[Square logo, dark, small](/media-kit/roofing-systems-co-logo-square-dark-400.png)", "400 x 400", "Small avatars and listings"],
+        ["[Logo, white on transparent](/media-kit/roofing-systems-co-logo-white-transparent.png)", "640 x 283", "Dark backgrounds only"],
+        ["[Roof icon on white](/media-kit/roofing-systems-co-icon-white-512.png)", "512 x 512", "Favicons and small icons"],
+        ["[Banner](/media-kit/roofing-systems-co-banner-1584x396.png)", "1584 x 396", "Cover and header images"],
+      ],
+    },
+
+    { type: "h2", id: "data", text: "Roofing data you can cite" },
+    {
+      type: "p",
+      text: "We publish original roofing market data. You are welcome to quote any figure below. Please link to the page the figure comes from, so readers can check the source.",
+    },
+    {
+      type: "table",
+      caption: "Original data published by Roofing Systems Co., with a suggested citation for each.",
+      head: ["Data", "Key figures", "Suggested citation"],
+      rows: [
+        ["[Hail and storm season by city](/blog/roofing-storm-season-by-city)", "NOAA records 2021 to 2025 for 16 US markets: Fort Worth 304 hail reports, Oklahoma City 15 tornadoes, Phoenix 416 wind reports", "Roofing Systems Co., Hail and Storm Season by City (NOAA Storm Events data, 2021 to 2025)"],
+        ["[Roofing lead cost report](/roofing-lead-cost-report-2026)", "18 campaigns, 11,190 leads, cost per lead $3.75 to $24, median $13.40", "Roofing Systems Co., Roofing Lead Cost Report 2026"],
+        ["[Roofing marketing statistics](/roofing-marketing-statistics)", "Figures from published roofing campaigns, each with date and source", "Roofing Systems Co., Roofing Marketing Statistics"],
+        ["[Roofing lead cost calculator](/roofing-lead-cost-calculator)", "Free calculator: leads, cost per lead and cost per job from a budget", "Roofing Systems Co., Roofing Lead Cost Calculator"],
+        ["[City market pages](/roofing-leads)", "16 US cities with NOAA storm records and Census housing data", "Roofing Systems Co., Roofing Leads in [City]"],
+        ["[Case studies](/case-studies)", "Published campaign results with spend, leads and cost per lead", "Roofing Systems Co. case study: [title]"],
+      ],
+    },
+
+    { type: "h2", id: "topics", text: "Topics we can talk about" },
+    {
+      type: "ul",
+      items: [
+        "What roofing leads really cost, and why cost per signed job matters more than cost per lead.",
+        "Exclusive versus shared roofing leads, and what to ask a lead seller.",
+        "Speed to lead: what happens when roofers call new leads within minutes.",
+        "Timing roofing advertising to hail, hurricane and monsoon season, city by city.",
+        "Facebook and Instagram ads versus Google Ads for roofing companies.",
+      ],
+    },
+
+    { type: "h2", id: "contact", text: "Press and partnership contact" },
+    {
+      type: "p",
+      text: "Email [hello@roofingsystems.co](mailto:hello@roofingsystems.co) with your deadline and what you need. For general questions, see the [contact page](/contact). Company background is on the [about page](/about).",
+    },
+  ],
+  faqs: [
+    {
+      q: "Can I use Roofing Systems Co. data in my article?",
+      a: "Yes. You can quote any figure we publish, including the NOAA storm data for 16 cities and the roofing lead cost report. Please credit Roofing Systems Co. and link to the page the figure comes from, so readers can check the source.",
+    },
+    {
+      q: "Where can I download the Roofing Systems Co. logo?",
+      a: "The logo files are in the logo downloads table on this page, as PNG files in six sizes: a dark background version, square versions for profiles, a white transparent version for dark backgrounds, a roof icon and a banner.",
+    },
+    {
+      q: "How do I contact Roofing Systems Co. for an interview or quote?",
+      a: "Email hello@roofingsystems.co with your topic and deadline. We can comment on roofing lead costs, lead generation, roofing advertising, storm season marketing and follow-up, using numbers from our published campaigns.",
+    },
+    {
+      q: "What is the official name and website of Roofing Systems Co.?",
+      a: "The business name is Roofing Systems Co., operated by Vaishali Media Productions LLC. The official website is https://www.roofingsystems.co. The company was founded in 2015 and is based in Phoenix, Arizona.",
+    },
+  ],
+  related: [
+    { href: "/about", label: "About Roofing Systems Co." },
+    { href: "/blog/roofing-storm-season-by-city", label: "Hail and storm season by city" },
+    { href: "/roofing-lead-cost-report-2026", label: "Roofing lead cost report 2026" },
+    { href: "/contact", label: "Contact" },
+  ],
+};
+
+export const guides: ContentDoc[] = [aboutPage, contactPage, mediaKitPage, exclusiveLeads, facebookVsGoogle, leadCostCalculator, marketingStatistics, marketingTimeline];
