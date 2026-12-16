@@ -1,6 +1,7 @@
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
 import { FaqSection } from "@/components/FaqSection";
+import { LeadForm } from "@/components/landing/LeadForm";
 import { PreferredSourceCallout } from "@/components/PreferredSource";
 import { ArrowRight, ArrowUpRight, BookOpen, CalendarCheck, CheckCircle2, Clock, Hammer, Rocket, TrendingUp } from "lucide-react";
 import { Footer } from "@/components/Footer";
@@ -145,6 +146,10 @@ export function ContentPage({ doc, children }: { doc: ContentDoc; children?: Rea
   const proof = PROOF.map(getCaseStudy).filter((c): c is NonNullable<typeof c> => Boolean(c));
   const otherServices = services.filter((s) => s.path !== doc.path);
   const otherArticles = articles.filter((a) => a.path !== doc.path);
+  // Inline lead form on articles and service guides (not About, Contact, Media Kit or tools)
+  const showForm = !doc.schema;
+  const h2Index = doc.blocks.map((b, i) => (b.type === "h2" ? i : -1)).filter((i) => i >= 0);
+  const midCtaAt = h2Index.length >= 4 ? h2Index[2] : -1;
 
   const mainSchema = doc.schema
     ? {
@@ -330,8 +335,26 @@ export function ContentPage({ doc, children }: { doc: ContentDoc; children?: Rea
               )}
               {children}
               {doc.blocks.map((b, i) => (
-                <BlockView key={i} block={b} />
+                <Fragment key={i}>
+                  {showForm && i === midCtaAt && (
+                    <aside className="my-10 flex flex-col gap-4 rounded-2xl border border-zinc-200 bg-zinc-50 p-6 sm:flex-row sm:items-center sm:justify-between">
+                      <p className="font-bold leading-snug text-zinc-900">
+                        Want this done for your roofing company?
+                        <span className="mt-1 block text-sm font-normal text-zinc-500">Get a free breakdown of your market and lead flow. No obligation.</span>
+                      </p>
+                      <a href="#get-plan" className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#d4151c] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#b3111a]">
+                        Get my free breakdown <ArrowRight className="h-4 w-4" />
+                      </a>
+                    </aside>
+                  )}
+                  <BlockView block={b} />
+                </Fragment>
               ))}
+              {showForm && (
+                <div className="mt-14 scroll-mt-28" id="get-plan">
+                  <LeadForm form={`${doc.slug}-article`} title={doc.ctaTitle} />
+                </div>
+              )}
               {isArticle && <PreferredSourceCallout />}
             </article>
 

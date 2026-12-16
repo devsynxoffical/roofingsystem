@@ -1160,7 +1160,7 @@ export const digitalMarketingRoofing: ContentDoc = {
   slug: "digital-marketing-for-roofing-companies",
   path: "/blog/digital-marketing-for-roofing-companies",
   kind: "article",
-  title: "Digital Marketing for Roofing Companies: What Works",
+  title: "Digital Marketing for Roofers and Roofing Companies (2026)",
   description:
     "Digital marketing for roofing companies in 2026: which channels bring roofing leads, what each costs, and how to measure it, with real campaign numbers.",
   eyebrow: "Digital marketing for roofers",
@@ -1276,7 +1276,7 @@ export const offSeasonRoofing: ContentDoc = {
   slug: "roofing-marketing-off-season",
   path: "/blog/roofing-marketing-off-season",
   kind: "article",
-  title: "Roofing Marketing in the Off-Season: Keep Leads Coming",
+  title: "Winter Roofing Marketing: Keep Leads Coming Off-Season",
   description:
     "How roofing companies keep leads coming between storms and in winter: replacement offers, old estimates, reviews and follow-up, with off-season results.",
   eyebrow: "Off-season roofing marketing",
@@ -1572,7 +1572,7 @@ export const marketingIdeas: ContentDoc = {
   slug: "roofing-marketing-ideas",
   path: "/blog/roofing-marketing-ideas",
   kind: "article",
-  title: "Roofing Marketing Ideas and Strategies That Work",
+  title: "Roofing Marketing Ideas: How to Market a Roofing Company",
   description:
     "Roofing marketing ideas and strategies for 2026: reviews, referrals, Google Business Profile, partnerships, retargeting, old estimates and paid ads.",
   eyebrow: "Roofing marketing ideas",
