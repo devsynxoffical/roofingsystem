@@ -16,7 +16,7 @@ const mainLinks = [
   { label: "Contact", href: "/contact" },
   { label: "Media Kit", href: "/media-kit" },
   { label: "Case Studies", href: "/case-studies" },
-  { label: "Digital Marketing for Roofers", href: "/digital-marketing-for-roofers" },
+  { label: "Digital Marketing Services", href: "/digital-marketing-for-roofers" },
   { label: "Roofing SEO", href: "/roofing-seo" },
   { label: "Roofing Advertising", href: "/roofing-ads" },
   { label: "Facebook Ads for Roofers", href: "/facebook-ads-for-roofers" },

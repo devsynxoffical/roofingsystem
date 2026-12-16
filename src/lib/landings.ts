@@ -926,7 +926,7 @@ export const adCreatives: LandingDoc = {
     },
     {
       id: "examples",
-      title: "Roofing ad examples that work",
+      title: "Best roofing ads: examples that work",
       body: [
         "**Financing offer.** A clear payment offer answers the biggest objection to a new roof. A $0-down, 0%-for-12-months offer took a Texas roofer from zero leads to [686 leads in 8 days](/case-studies/texas-roofer-686-leads-8-days-0-down-offer). Lender terms and disclosures are required.",
         "**Local authority.** Ads built around your Google reviews, years in business and finished roofs in the area. That angle was behind [$127,500 closed and 34 installs in Dallas](/case-studies/dallas-roofer-127500-closed-34-installs).",
@@ -1067,11 +1067,11 @@ export const landingPages: LandingDoc = {
 export const roofingMarketing: LandingDoc = {
   slug: "roofing-marketing",
   path: "/roofing-marketing",
-  title: "Roofing Marketing: A Full System, Not Just Ads",
+  title: "Marketing for Roofers: Roofing Marketing That Books Jobs",
   description:
-    "Roofing marketing as one system: offer, Meta ads, landing pages and CRM follow-up that book inspections. Real results and how to market a roofing company.",
-  eyebrow: "Roofing contractor marketing",
-  h1: "Roofing Contractor Marketing That Builds a System, Not Just Ads",
+    "Marketing for roofers, run as one system: offer, Meta ads, landing pages and CRM follow-up that book inspections, with real roofing campaign results.",
+  eyebrow: "Marketing for roofers",
+  h1: "Marketing for Roofers: The Full System That Books Roofing Jobs",
   intro:
     "Most roofing marketing stops at running ads. We build the whole client acquisition system for roofing contractors doing $1M+ a year: the offer, the creative, Meta ads, landing pages, CRM, AI follow-up and lead qualification, measured by booked inspections and signed jobs.",
   heroPoints: ["One team for offer, ads, pages, CRM and follow-up", "Exclusive leads under your brand, never shared", "Backed by a 90-day written agreement"],
@@ -1566,7 +1566,7 @@ export const roofingSeo: LandingDoc = {
     { q: "Do you do roofing SEO in my city?", a: "Yes, anywhere in the US. We build a page for each city you actually serve, with real local detail such as housing, weather and the work homeowners ask for, and set up your Google Business Profile for those areas. We never copy one page and swap the city name." },
   ],
   related: [
-    { href: "/digital-marketing-for-roofers", label: "Digital marketing for roofers", text: "Every channel in one system" },
+    { href: "/digital-marketing-for-roofers", label: "Digital marketing services for roofers", text: "Every channel in one system" },
     { href: "/how-long-does-roofing-marketing-take", label: "How long roofing marketing takes", text: "Ads in days, SEO in months" },
     { href: "/roofing-website-design", label: "Roofing website design", text: "The site SEO runs on" },
     { href: "/roofing-marketing", label: "Roofing marketing agency", text: "The full system" },
@@ -1951,6 +1951,30 @@ export const payPerLead: LandingDoc = {
       ],
     },
     {
+      id: "pay-per-close",
+      title: "Pay per close roofing leads: how they differ",
+      body: [
+        "With pay per close, you pay only when a lead becomes a signed roofing job, usually as a share of the job value or a fixed fee per sale. The vendor carries more of the risk, so the price per closed job is higher than the price of a single lead. Before signing, ask how a \"close\" is defined, how the vendor knows a job was signed, how long after the lead the fee still applies, and whether the leads are exclusive.",
+      ],
+      table: {
+        caption: "Pay per lead, pay per close and running your own ads",
+        head: ["", "Pay per lead", "Pay per close", "Your own ads"],
+        rows: [
+          ["You pay for", "Each homeowner request", "Each signed job", "Ad spend plus management"],
+          ["Who carries the risk", "You", "Mostly the vendor", "You"],
+          ["Leads shared?", "Often, unless sold as exclusive", "Usually exclusive", "Always exclusive, under your brand"],
+          ["What to check", "How many roofers get each lead", "How a close is defined and tracked", "Cost per signed job, not just per lead"],
+        ],
+      },
+    },
+    {
+      id: "exclusive-cost",
+      title: "What do exclusive roofing leads cost?",
+      body: [
+        "Exclusive leads cost more per lead than shared ones because only one roofer gets each homeowner. 99 Calls lists exclusive roofing leads at under $50 per lead. When you run the ads yourself, every lead is exclusive by default: across our own published roofing campaigns, cost per lead ranged from $3.75 to $24. See [exclusive roofing leads](/exclusive-roofing-leads) for how that works.",
+      ],
+    },
+    {
       id: "agencies",
       title: "For pay-per-lead agencies",
       body: [
@@ -1961,6 +1985,7 @@ export const payPerLead: LandingDoc = {
   faqs: [
     { q: "What is pay per lead roofing?", a: "A model where you pay a vendor a set price for each homeowner request instead of paying for ads yourself. Leads may be shared with other roofers or sold exclusively." },
     { q: "How much do pay per lead roofing leads cost?", a: "It varies by market and exclusivity. 99 Calls lists exclusive roofing leads at under $50 per lead. Our own published campaigns ranged from $3.75 to $24 per lead." },
+    { q: "What are pay per close roofing leads?", a: "Leads you pay for only when they turn into a signed job, usually as a share of the job value or a fixed fee per sale. Ask how a close is defined and tracked, and how long the fee applies after the lead." },
     { q: "Are pay per lead roofing leads exclusive?", a: "Some are and some are not. Ask each vendor in writing how many contractors receive every lead." },
     { q: "Is pay per lead cheaper than running my own ads?", a: "Not always. Compare cost per signed job. Shared leads can cost more per job, and with your own system you keep the pages, audiences and data." },
     { q: "Do you sell leads per lead?", a: "We build and run the lead system for your company, where you pay ad spend and management. We also run campaigns for pay-per-lead agencies that resell verified leads." },

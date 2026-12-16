@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 
 const OUTCOMES = ["More Leads", "More Inspections", "More Estimates", "More Roofing Jobs", "Scalable Results"];
@@ -9,11 +10,14 @@ const DURATION = 2600; // ms for the counter to reach 100
 const STORAGE_KEY = "rs-preloader-seen";
 
 export function Preloader() {
+  // Intro only on the homepage: visitors landing on an article or service page from search see the content at once.
+  const isHome = usePathname() === "/";
   const [visible, setVisible] = useState(true);
   const [count, setCount] = useState(0);
   const [wordIndex, setWordIndex] = useState(0);
 
   useEffect(() => {
+    if (!isHome) return;
     let skip = false;
     try {
       skip =
@@ -58,7 +62,7 @@ export function Preloader() {
       cancelAnimationFrame(raf);
       document.documentElement.style.overflow = "";
     };
-  }, []);
+  }, [isHome]);
 
   useEffect(() => {
     if (!visible) document.documentElement.style.overflow = "";
@@ -66,7 +70,7 @@ export function Preloader() {
 
   return (
     <AnimatePresence>
-      {visible && (
+      {isHome && visible && (
         <motion.div
           key="preloader"
           className="fixed inset-0 z-[200] flex flex-col justify-between overflow-hidden bg-[#070709] px-6 py-6 text-white sm:px-10 sm:py-8"

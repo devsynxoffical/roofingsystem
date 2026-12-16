@@ -14,21 +14,21 @@ export const digitalMarketingRoofers: ContentDoc = {
   kind: "service",
   serviceType: "Digital marketing for roofers",
   offerDescription: "Done-for-you digital marketing for roofing companies doing $1M+ a year: Facebook and Instagram ads, Google Ads, roofing SEO, website and landing pages, review growth and CRM follow-up, reported by booked inspections and signed jobs.",
-  title: "Digital Marketing for Roofers: Ads, SEO and Leads",
+  title: "Digital Marketing Agency for Roofers: Services and Results",
   description:
-    "Digital marketing for roofers: Facebook ads, Google Ads, roofing SEO, websites and reviews in one system, with real campaign costs and a 90-day plan.",
-  eyebrow: "Digital marketing for roofers",
-  h1: "Digital Marketing for Roofers: The Channels, Costs and a 90-Day Plan",
+    "Digital marketing services for roofers, done for you: Facebook ads, Google Ads, roofing SEO, websites and reviews as one system, with real results.",
+  eyebrow: "Digital marketing agency for roofers",
+  h1: "Digital Marketing Services for Roofers, Done for You",
   intro:
-    "Digital marketing for roofers is every online channel that brings a roofing company new jobs. This page shows what each channel does, which one to start with, what our published roofing campaigns cost and produced, and the 90-day plan we use to launch it as one system.",
+    "Our digital marketing services for roofers cover every online channel that brings a roofing company new jobs. This page shows what each channel does, which one to start with, what our published roofing campaigns cost and produced, and the 90-day plan we use to launch it as one system.",
   published: UPDATED,
   updated: UPDATED,
-  breadcrumbs: [{ name: "Digital Marketing for Roofers", path: "/digital-marketing-for-roofers" }],
+  breadcrumbs: [{ name: "Digital Marketing Services", path: "/digital-marketing-for-roofers" }],
   ctaTitle: "Want a digital marketing plan for your roofing company?",
   shortAnswer:
     "Digital marketing for roofers combines paid ads on Facebook, Instagram and Google, roofing SEO and a Google Business Profile, a website that converts, reviews and fast CRM follow-up. Across our 18 published roofing campaigns, Facebook and Instagram leads cost $3.75 to $24 each, with a median of $13.40.",
   blocks: [
-    { type: "h2", id: "includes", text: "What digital marketing for roofers includes" },
+    { type: "h2", id: "includes", text: "What our digital marketing services for roofers include" },
     {
       type: "p",
       text: "A roofing company does not need every channel at once. It needs the channels that bring booked inspections in its market, connected so that no lead is lost. These are the five that matter for most roofing companies doing $1M+ a year.",

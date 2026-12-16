@@ -105,28 +105,28 @@ const LABELS = [
   "Revenue You Own",
 ];
 
-// Roofing images (Unsplash CDN) — varied: workers, gutters, damage, materials
+// Our own roofing ad creatives and campaign result screenshots, self-hosted (public/gallery)
 const IMAGES = [
-  "https://images.unsplash.com/photo-1635424709845-3a85ad5e1f5e?w=300&q=80", // roofers at work
-  "https://images.unsplash.com/photo-1635424824849-1b09bdcc55b1?w=300&q=80", // roofer with power drill
-  "https://images.unsplash.com/photo-1635424709961-f3a150459ad4?w=300&q=80", // two roofers installing
-  "https://images.unsplash.com/photo-1635424710928-0544e8512eae?w=300&q=80", // roofer with safety rope
-  "https://images.unsplash.com/photo-1726589004565-bedfba94d3a2?w=300&q=80", // roofer working on roof
-  "https://images.unsplash.com/photo-1763665814605-a6489a3bf2a0?w=300&q=80", // shingles on steep roof
-  "https://images.unsplash.com/photo-1760331840361-d751cfc1becf?w=300&q=80", // repairing damaged roof
-  "https://images.unsplash.com/photo-1599446328861-1e1eca848454?w=300&q=80", // roofer in hard hat
-  "https://images.unsplash.com/photo-1634853982486-c06f0e17940f?w=300&q=80", // rain gutter close-up
-  "https://images.unsplash.com/photo-1669215526577-c25a8f063677?w=300&q=80", // damaged roof, missing shingles
-  "https://images.unsplash.com/photo-1755114203680-d39d95efa82c?w=300&q=80", // aerial view house roof
-  "https://images.unsplash.com/photo-1534073804884-d80017c6a5ba?w=300&q=80", // house with pitched roof
-  "https://images.unsplash.com/photo-1590365876016-da05ac533e83?w=300&q=80", // shingle roof with window
-  "https://images.unsplash.com/photo-1528223871781-8f4c984f6164?w=300&q=80", // brown roof tiles
-  "https://images.unsplash.com/photo-1603517431529-6ba96d7525bb?w=300&q=80", // black & white tiles
-  "https://images.unsplash.com/photo-1673645652350-6a4c31c1c78f?w=300&q=80", // metal roof with sky
-  "https://images.unsplash.com/photo-1673645652864-9c285c1eed29?w=300&q=80", // slate roof blue tint
-  "https://images.unsplash.com/photo-1765025315539-52c45c051c54?w=300&q=80", // wavy ceramic tiles
-  "https://images.unsplash.com/photo-1759772700933-0b478ab0cb68?w=300&q=80", // weathered wooden shingles
-  "https://images.unsplash.com/photo-1673645652590-9d21295bf4ac?w=300&q=80", // asphalt shingle close-up
+  "/gallery/01-roofing-ad-zero-down-roof.webp",
+  "/gallery/02-roofing-ad-no-upfront-cost.webp",
+  "/gallery/03-roofing-ad-new-roof-offer.webp",
+  "/gallery/04-roofing-ad-storm-ready-roof.webp",
+  "/gallery/05-roofing-ad-comparison.webp",
+  "/gallery/06-roofing-ad-zero-before-work.webp",
+  "/gallery/07-roofing-ad-homeowners.webp",
+  "/gallery/08-roofing-ads-201-leads.webp",
+  "/gallery/09-825-verified-roofing-leads.webp",
+  "/gallery/10-537-qualified-roofing-leads.webp",
+  "/gallery/11-texas-roofing-686-leads.webp",
+  "/gallery/12-validated-roofing-leads.webp",
+  "/gallery/13-roofing-lead-cost-breakdown.webp",
+  "/gallery/14-texas-roofing-client-8-days.webp",
+  "/gallery/15-1024-otp-verified-roofing-leads.webp",
+  "/gallery/16-roofing-installs-127500.webp",
+  "/gallery/17-roofing-crm-pipeline-dashboard.webp",
+  "/gallery/18-roofing-ads-manager-results.webp",
+  "/gallery/19-roofing-opportunity-dashboard.webp",
+  "/gallery/20-roofing-campaign-cost-per-lead.webp",
 ];
 
 // Helper for linear interpolation

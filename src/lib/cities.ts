@@ -581,6 +581,7 @@ export const nashville: LandingDoc = {
   ],
   faqs: [
     { q: "Are Nashville roofing leads exclusive?", a: "Yes. Campaigns run under your company name, so leads go to your company only." },
+    { q: "Do you offer roofing marketing for Nashville roofing companies?", a: "Yes. We run marketing for roofers in Nashville as one system: Facebook and Instagram ads under your company name, a landing page, phone verification and fast CRM follow-up. Every lead is exclusive to your company, and results are reported as booked inspections and signed jobs." },
     { q: "Do you have Nashville results?", a: "Not yet. This page uses our national results, clearly labeled, and we will publish Nashville results when a campaign completes reporting." },
     { q: "What causes most roof damage in Nashville?", a: "In NOAA's 2021 to 2025 records for Davidson County, thunderstorm wind reports were far more common than hail, with spring the busiest time for hail." },
     { q: "How much do roofing leads cost in Nashville?", a: "We have no Nashville figure yet. Across our published campaigns, cost per lead ranged from $3.75 to $24." },

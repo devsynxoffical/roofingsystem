@@ -17,7 +17,7 @@ export const serviceGroups: ServiceGroup[] = [
       { name: "Facebook ads for roofers", text: "Done-for-you Meta ads built into a full acquisition system.", href: "/facebook-ads-for-roofers", icon: "megaphone" },
       { name: "Instagram ads for roofers", text: "Reels, Stories and Feed ads inside your Meta campaigns.", href: "/instagram-ads-for-roofers", icon: "camera" },
       { name: "Meta ads management", text: "Daily launch, management and optimisation of your campaigns.", href: "/facebook-ads-for-roofers", icon: "target" },
-      { name: "Digital marketing for roofers", text: "Ads, SEO, website, reviews and follow-up run as one system.", href: "/digital-marketing-for-roofers", icon: "layers" },
+      { name: "Digital marketing services for roofers", text: "Ads, SEO, website, reviews and follow-up run as one system.", href: "/digital-marketing-for-roofers", icon: "layers" },
       { name: "Roofing advertising", text: "Facebook, Instagram and Google ads under your own name.", href: "/roofing-ads", icon: "megaphone" },
       { name: "Roofing video ads", text: "Short vertical videos from your crews, roofs and reviews.", href: "/roofing-ad-creatives", icon: "film" },
       { name: "TikTok and YouTube Shorts creatives", text: "Vertical creative formats that also run on TikTok and YouTube Shorts.", href: "/roofing-ad-creatives", icon: "film" },

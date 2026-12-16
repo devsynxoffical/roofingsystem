@@ -47,7 +47,7 @@ export const facebookAdsForRoofers: ContentDoc = {
   path: "/facebook-ads-for-roofers",
   kind: "service",
   serviceType: "Facebook and Instagram advertising for roofing companies",
-  title: "Facebook Ads for Roofers: Exclusive Leads",
+  title: "Facebook Ads for Roofers and Roofing Companies (Meta Ads)",
   description:
     "Facebook and Instagram ads for roofing companies, built into a full system: offer, creatives, landing page, CRM and AI follow-up that book inspections.",
   eyebrow: "Roofing Facebook ads",
@@ -752,6 +752,10 @@ export const costPerLeadStudy: ContentDoc = {
   ],
   faqs: [
     {
+      q: "Do Facebook lead ads work for roofing companies?",
+      a: "They can. The 15 Facebook and Instagram campaigns in this report produced 7,765 roofing leads at a median of $11.41 per lead. Whether you use Facebook lead forms or a landing page, add a qualifying question such as roof age or damage, and verify phone numbers, so cheap leads do not waste sales time.",
+    },
+    {
       q: "What is a good cost per lead for roofing Facebook ads?",
       a: "Across our 15 roofing Meta campaigns the median was $11.41 per lead, and 13 of 15 were under $15. Industry benchmarks commonly cited for roofing Facebook leads are around $40 to $80. A good CPL is one that turns into booked inspections and signed jobs at a profitable cost.",
     },
@@ -1179,7 +1183,7 @@ export const digitalMarketingRoofing: ContentDoc = {
   blocks: [
     {
       type: "p",
-      text: "Want it done for you? See our [digital marketing for roofers](/digital-marketing-for-roofers) service: the channels, real costs and the 90-day launch plan.",
+      text: "Want it done for you? See our [digital marketing services for roofers](/digital-marketing-for-roofers): the channels, real costs and the 90-day launch plan.",
     },
     { type: "h2", id: "what-it-includes", text: "What digital marketing for roofers includes" },
     {
@@ -1439,7 +1443,7 @@ export const startRoofingCompany: ContentDoc = {
         "**Weeks 1 to 2:** form the business, get licensed and insured, open supplier accounts.",
         "**Weeks 2 to 4:** set your prices from real costs, build a simple website and a complete Google Business Profile.",
         "**Month 2:** do your first jobs well, photograph every one, and ask every customer for a review and a referral.",
-        "**Month 2 to 3:** start one paid channel with a clear offer and set up fast follow-up, so leads do not wait. See [digital marketing for roofers](/digital-marketing-for-roofers).",
+        "**Month 2 to 3:** start one paid channel with a clear offer and set up fast follow-up, so leads do not wait. See the guide to [digital marketing for roofers](/blog/digital-marketing-for-roofing-companies).",
         "**Month 3:** review the numbers: leads, booked inspections, close rate and profit per job, and fix the weakest step first.",
       ],
     },
@@ -1555,6 +1559,7 @@ export const salesTraining: ContentDoc = {
     },
   ],
   faqs: [
+    { q: "How can a roofing company close more roofing jobs?", a: "Call new leads within minutes, book the inspection on the first call, document the roof with photos, present clear options with financing, and follow up on every open estimate until you get a yes or no. Start with qualified, exclusive leads, because no script fixes a homeowner who never wanted a roof." },
     { q: "What should roofing sales training cover?", a: "Speed to lead, booking the inspection, building trust, documenting the inspection with photos, presenting options, financing and follow-up." },
     { q: "How fast should a roofing rep call a new lead?", a: "Within minutes. Homeowners often book the first roofer who responds, so automate the first text and call as soon as you can." },
     { q: "How do roofing reps handle price objections?", a: "By comparing what each quote includes, such as materials, ventilation, warranty and cleanup, and showing inspection photos that explain the work." },
@@ -1589,6 +1594,10 @@ export const marketingIdeas: ContentDoc = {
   shortAnswer:
     "The roofing marketing strategies that work best combine a strong Google Business Profile and reviews, referrals and local partners, a fast website with a page for every service, paid ads with a specific offer, and fast follow-up on every lead, including old estimates. Measure each by cost per signed job.",
   blocks: [
+    {
+      type: "p",
+      text: "These are the ideas you can run yourself. To turn them into a year-long schedule with a budget, use the [marketing plan for a roofing company](/blog/roofing-marketing-plan) template; if you would rather have it done for you, see our [marketing for roofers](/roofing-marketing) service.",
+    },
     { type: "h2", id: "reputation", text: "Reputation and referrals" },
     {
       type: "ol",
@@ -1635,7 +1644,7 @@ export const marketingIdeas: ContentDoc = {
     { type: "h2", id: "strategy", text: "Turning ideas into a roofing marketing strategy" },
     {
       type: "p",
-      text: "Pick a few ideas you can run every week, track which ones produce signed jobs, and put more into those. Paid ads bring volume quickly; reviews, referrals and SEO lower your cost over time. For ad creative ideas, read [roofing advertising ideas](/blog/roofing-advertising-ideas); for how it fits together, see [digital marketing for roofing companies](/blog/digital-marketing-for-roofing-companies) and [roofing marketing](/roofing-marketing).",
+      text: "Pick a few ideas you can run every week, track which ones produce signed jobs, and put more into those. Paid ads bring volume quickly; reviews, referrals and SEO lower your cost over time. For ad creative ideas, read [roofing advertising ideas](/blog/roofing-advertising-ideas); for how it fits together, see [digital marketing for roofing companies](/blog/digital-marketing-for-roofing-companies) and [marketing for roofers](/roofing-marketing).",
     },
   ],
   faqs: [

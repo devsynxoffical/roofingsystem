@@ -399,6 +399,7 @@ export const fortLauderdale = city({
     },
   ],
   faqs: [
+    { q: "Do you offer lead generation for roofers in Broward County?", a: "Yes. We run lead generation for Fort Lauderdale and Broward County roofers through ads under your own company name, so every homeowner lead is exclusive to you, verified by a one-time code and sent to your team for follow-up within minutes." },
     { q: "Do you have Fort Lauderdale results?", a: "Not yet as a separate campaign. This page uses our published Florida results, clearly labeled, including 295 verified leads across Miami, Tampa and Orlando and 365 verified leads across 4 Florida locations." },
     { q: "Why do so many Fort Lauderdale homes need new roofs?", a: "About 66.3% of homes in Fort Lauderdale were built before 1980, according to the Census Bureau's 2019 to 2023 American Community Survey, so many roofs are old or have already been replaced once." },
     { q: "What is the High Velocity Hurricane Zone?", a: "It is the part of the Florida Building Code that covers Broward and Miami-Dade counties, with stricter requirements for roofing products and installation than the rest of Florida." },
