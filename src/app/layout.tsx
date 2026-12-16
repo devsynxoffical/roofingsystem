@@ -9,6 +9,7 @@ import { SmoothScroll } from "../components/providers/SmoothScroll";
 
 import { site } from "../lib/site";
 import { Analytics } from "../components/Analytics";
+import { ContactDock } from "../components/ContactDock";
 import { JsonLd, organizationSchema } from "../lib/seo";
 
 import "./globals.css";
@@ -99,6 +100,7 @@ export default function RootLayout({
           <Nav />
           {children}
         </SmoothScroll>
+        <ContactDock />
         <Analytics />
       </body>
     </html>

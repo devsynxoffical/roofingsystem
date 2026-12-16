@@ -5,6 +5,8 @@ export const site = {
   bookCallUrl: "/book",
   email: "hello@roofingsystems.co",
   phone: "+91 82877 82334",
+  /** WhatsApp number in international format, digits only (wa.me links) */
+  whatsapp: "918287782334",
   founded: 2015,
   location: {
     addressLocality: "Phoenix",
