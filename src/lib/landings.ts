@@ -91,7 +91,7 @@ export const instagramAds: LandingDoc = {
   features: {
     eyebrow: "Placements",
     title: "Where your roofing ads show on Instagram",
-    intro: "One Meta campaign can run in all of these. We build creative for each format and let delivery move budget to whichever produces cheaper qualified leads.",
+    intro: "One Meta campaign can run in all of these. We build creative for each format and let delivery move budget to whichever produces cheaper qualified leads. For the unpaid side (what to post and how often), see our guide to [social media marketing for roofers](/blog/social-media-marketing-for-roofers).",
     cards: [
       { icon: "film", title: "Reels", text: "Full-screen vertical video. Best for crew footage, drone shots, before-and-after reveals and quick owner-to-camera offers." },
       { icon: "camera", title: "Stories", text: "Short full-screen moments with a tap-through. Good for one clear offer and a fast path to the form." },
@@ -1157,6 +1157,7 @@ export const roofingMarketing: LandingDoc = {
     },
   ],
   faqs: [
+    { q: "Should I use a roofing manufacturer marketing program?", a: "If you are certified with a shingle manufacturer, ask your rep what their contractor program includes. Many offer co-branded materials, warranty upgrades you can advertise and, in some cases, co-op funds toward ads. Those perks help, but they do not generate leads on their own: you still need campaigns, a landing page and fast follow-up to turn them into booked inspections." },
     { q: "How do you market a roofing company?", a: "Combine a strong Google Business Profile, reviews, a fast website and paid ads to homeowners in your area. Then follow up with every lead within minutes and track which campaigns produce signed roofs, not just leads." },
     { q: "What does a roofing marketing agency do?", a: "It plans and runs your ads, builds landing pages, creates video and image creatives, sets up follow-up and reports on results. The best agencies are measured on booked inspections and closed jobs." },
     { q: "How much does roofing marketing cost?", a: "It depends on your area and goals. Most roofers budget for ad spend plus a management fee. The useful number is your cost per signed job, which should be a small share of your average roof value." },
@@ -1253,6 +1254,24 @@ export const googleAds: LandingDoc = {
       body: [
         "Cost depends on your city, season and competition. Clicks for roofing searches are among the more expensive in home services, and a lead often takes several clicks. Track cost per booked inspection, not cost per click, to see if the campaign really pays.",
         "Semrush data from November 2026 puts the average cost per click for \"roofing leads\" at **$22.36** and for \"google ads for roofers\" at **$18.77**. Judge Google next to every other channel in your [roofing marketing](/roofing-marketing) on cost per signed job.",
+      ],
+    },
+    {
+      id: "keywords",
+      title: "Which keywords should roofers bid on?",
+      body: [
+        "Bid on searches where the homeowner has a roof problem and wants a company now: \"roof repair near me\", \"roof replacement [your city]\", \"roof leak repair\", \"storm damage roof repair\" and \"roofing company near me\". These carry the most buying intent and are worth the higher click cost.",
+        "Add negative keywords before launch, not after the budget is spent. Common ones for roofing are \"jobs\", \"salary\", \"hiring\", \"DIY\", \"how to\", \"materials\", \"supply\", \"Home Depot\", \"Lowes\" and \"free\". Review the search terms report every week and add anything that is not a homeowner looking to hire.",
+        "Split repair, replacement and storm searches into separate ad groups so each ad and [landing page](/roofing-landing-pages) matches what the person typed. If storm work is your focus, see [storm damage leads](/storm-damage-leads).",
+      ],
+    },
+    {
+      id: "local-services-ads",
+      title: "Google Local Services Ads for roofers",
+      body: [
+        "Local Services Ads (LSA) sit above the normal search ads and show your business name, reviews and the Google Guaranteed or Google Screened badge. You pay per lead (a call or message), not per click, and you can dispute leads that are not real roofing jobs.",
+        "To qualify, your business has to pass Google's background, license and insurance checks for your area. Once approved, your ranking inside LSA depends mostly on your reviews, how fast you answer and how close you are to the searcher, so a strong [Google Business Profile and review flow](/roofing-marketing) matters as much as the budget.",
+        "LSA and search ads work well together: LSA captures \"near me\" calls, while search ads cover replacement and storm searches with your own landing page and form.",
       ],
     },
     {

@@ -92,7 +92,7 @@ export function MastermindVideo() {
             ) : (
               <button type="button" onClick={() => setPlaying(true)} aria-label="Play the mastermind video" className="group absolute inset-0">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/reels/mastermind-yt.jpg" alt="AI Client Acquisition Mastermind session" className="absolute inset-0 h-full w-full object-cover" />
+                <img src="/reels/mastermind-yt.jpg" alt="AI Client Acquisition Mastermind session" loading="lazy" decoding="async" width={1280} height={720} className="absolute inset-0 h-full w-full object-cover" />
                 <span className="absolute inset-0 bg-black/30 transition-colors duration-300 group-hover:bg-black/15" />
                 <span className="absolute left-1/2 top-1/2 grid h-16 w-16 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-[#ed1c24] text-white shadow-[0_0_0_10px_rgba(237,28,36,0.3),0_20px_40px_-10px_rgba(0,0,0,0.6)] transition-transform duration-300 group-hover:scale-110 sm:h-24 sm:w-24">
                   <Play className="ml-1 h-7 w-7 fill-current sm:h-10 sm:w-10" />
