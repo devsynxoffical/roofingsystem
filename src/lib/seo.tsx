@@ -15,6 +15,26 @@ const realSocials = site.socials
   .filter((s) => s.sameAs && new URL(s.href).pathname.replace(/\/$/, "") !== "")
   .map((s) => s.href);
 
+// Third-party company profiles, added only after each one is verified live with a link to the site.
+const directoryProfiles = ["https://agencyvista.com/agency/roofing-systems-co/marketing-agency"];
+
+// Parent company (owner supplied): Vaishali Media Productions LLC, with its Google Business Profile.
+const PARENT_ID = `${site.url}/#parent-organization`;
+const parentOrganization = {
+  "@type": "Organization",
+  "@id": PARENT_ID,
+  name: "Vaishali Media Productions LLC",
+  alternateName: "VMPL",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Rajouri Garden, New Delhi",
+    addressRegion: "Delhi",
+    addressCountry: "IN",
+  },
+  hasMap: "https://share.google/mzNtE3dN27B7hNJGo",
+  sameAs: ["https://share.google/mzNtE3dN27B7hNJGo"],
+};
+
 export const organizationSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -71,8 +91,10 @@ export const organizationSchema = {
         url: `${site.url}${site.bookCallUrl}`,
         availableLanguage: ["English"],
       },
-      ...(realSocials.length ? { sameAs: realSocials } : {}),
+      parentOrganization: { "@id": PARENT_ID },
+      sameAs: [...realSocials, ...directoryProfiles],
     },
+    parentOrganization,
     {
       "@type": "WebSite",
       "@id": SITE_ID,
