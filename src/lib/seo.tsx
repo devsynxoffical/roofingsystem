@@ -28,6 +28,7 @@ export const organizationSchema = {
       image: `${site.url}/opengraph-image`,
       description: site.description,
       foundingDate: String(site.founded),
+      numberOfEmployees: { "@type": "QuantitativeValue", minValue: 15, maxValue: 50 },
       email: site.email,
       telephone: site.phone,
       address: {
