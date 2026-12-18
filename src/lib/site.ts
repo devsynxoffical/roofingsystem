@@ -8,6 +8,12 @@ export const site = {
   /** WhatsApp number in international format, digits only (wa.me links) */
   whatsapp: "918287782334",
   founded: 2015,
+  /** Founder (owner supplied): used for article bylines and Person schema. Facts only, no invented bio. */
+  founder: {
+    name: "Vaishali Joshi",
+    jobTitle: "Founder",
+    linkedin: "https://www.linkedin.com/in/vaishali-joshi-milliondollarmedia/",
+  },
   location: {
     addressLocality: "Phoenix",
     addressRegion: "AZ",

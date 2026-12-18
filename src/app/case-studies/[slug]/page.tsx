@@ -7,7 +7,7 @@ import { contextPoints, faqsFor, lessonsFor, overviewFor } from "@/lib/caseInsig
 import { Footer } from "@/components/Footer";
 import { NOINDEX_CASES, caseMedia, caseStudies, getCaseStudy, type CaseStudy } from "@/lib/caseStudies";
 import { site } from "@/lib/site";
-import { JsonLd, breadcrumbSchema, pageMeta } from "@/lib/seo";
+import { JsonLd, authorRef, breadcrumbSchema, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -94,7 +94,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
     articleSection: c.category,
     about: c.category === "Masterminds" ? "Roofing marketing training" : "Roofing lead generation with Meta ads",
     image: `${site.url}${m.poster}`,
-    author: { "@type": "Organization", "@id": `${site.url}/#organization`, name: site.name },
+    author: authorRef,
     publisher: { "@id": `${site.url}/#organization` },
     isBasedOn: c.sourceUrl,
   };

@@ -7,7 +7,7 @@ import { ArrowRight, ArrowUpRight, BookOpen, CalendarCheck, CheckCircle2, Clock,
 import { Footer } from "@/components/Footer";
 import { ShowcaseCard } from "@/components/sections/ShowcaseCard";
 import { site } from "@/lib/site";
-import { JsonLd, breadcrumbSchema } from "@/lib/seo";
+import { JsonLd, authorRef, breadcrumbSchema } from "@/lib/seo";
 import { articles, services, type Block, type ContentDoc } from "@/lib/content";
 import { caseStudies, getCaseStudy } from "@/lib/caseStudies";
 
@@ -180,7 +180,7 @@ export function ContentPage({ doc, children }: { doc: ContentDoc; children?: Rea
         inLanguage: "en-US",
         wordCount: words,
         ...(doc.shortAnswer ? { abstract: doc.shortAnswer } : {}),
-        author: { "@type": "Organization", "@id": `${site.url}/#organization`, name: site.name, url: site.url },
+        author: authorRef,
         publisher: { "@id": `${site.url}/#organization` },
       }
     : {
@@ -244,7 +244,7 @@ export function ContentPage({ doc, children }: { doc: ContentDoc; children?: Rea
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-600">{doc.intro}</p>
               {(isArticle || doc.updated) && (
                 <p className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-zinc-500">
-                  {isArticle && <span>By <strong className="font-semibold text-zinc-700">{site.name}</strong></span>}
+                  {isArticle && <span>By <Link href="/about#founder" rel="author" className="font-semibold text-zinc-700 hover:text-[#ed1c24]">{site.founder.name}</Link>, {site.founder.jobTitle} of {site.name}</span>}
                   {isArticle && <span className="inline-flex items-center gap-1.5"><Clock className="h-4 w-4" /> {minutes} min read</span>}
                   <span>
                     Updated{" "}

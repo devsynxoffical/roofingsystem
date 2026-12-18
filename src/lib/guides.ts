@@ -23,7 +23,7 @@ export const aboutPage: ContentDoc = {
   intro:
     "This page lists the plain facts about Roofing Systems Co.: what the company is, who it works with, what it builds, how the agreement works and the results it has published. Every result links to its case study.",
   published: UPDATED,
-  updated: "2026-12-06",
+  updated: "2026-12-18",
   breadcrumbs: [{ name: "About", path: "/about" }],
   ctaTitle: "Want to see what this system would look like for your roofing company?",
   shortAnswer:
@@ -37,6 +37,7 @@ export const aboutPage: ContentDoc = {
       rows: [
         ["Business name", "Roofing Systems Co."],
         ["Legal name", "Vaishali Media Productions LLC"],
+        ["Founder", "Vaishali Joshi ([LinkedIn](https://www.linkedin.com/in/vaishali-joshi-milliondollarmedia/))"],
         ["Founded", "2015"],
         ["Based in", "Phoenix, Arizona, United States"],
         ["Who we serve", "US roofing companies doing $1M+ a year, and agencies that serve roofers"],
@@ -45,6 +46,12 @@ export const aboutPage: ContentDoc = {
         ["Contact", "[Book a free strategy call](/book)"],
         ["Official profiles", "[Facebook](https://www.facebook.com/profile.php?id=61587947944980), [Instagram](https://www.instagram.com/roofingsystemsco/), [LinkedIn](https://www.linkedin.com/company/roofing-systems-co/), [YouTube](https://www.youtube.com/@RoofingSystemsCo)"],
       ],
+    },
+
+    { type: "h2", id: "founder", text: "Who founded Roofing Systems Co.?" },
+    {
+      type: "p",
+      text: "Roofing Systems Co. was founded by **Vaishali Joshi**, who leads the company as its founder. The guides and articles on this site are published under her name. You can find her on [LinkedIn](https://www.linkedin.com/in/vaishali-joshi-milliondollarmedia/).",
     },
 
     { type: "h2", id: "who", text: "Who does Roofing Systems Co. work with?" },

@@ -29,7 +29,7 @@ import { LeadForm } from "@/components/landing/LeadForm";
 import { ProofGallery, type ProofItem } from "@/components/landing/ProofGallery";
 import { caseMedia, getCaseStudy, type CaseStudy } from "@/lib/caseStudies";
 import type { IconName, LandingDoc } from "@/lib/landings";
-import { JsonLd, breadcrumbSchema } from "@/lib/seo";
+import { JsonLd, authorRef, breadcrumbSchema } from "@/lib/seo";
 import { withExtras } from "@/lib/landingExtras";
 import { site } from "@/lib/site";
 
@@ -97,7 +97,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
     dateModified: doc.updated,
     url,
     mainEntityOfPage: url,
-    author: { "@type": "Organization", "@id": `${site.url}/#organization`, name: site.name },
+    author: authorRef,
     publisher: { "@id": `${site.url}/#organization` },
     about: doc.serviceType,
   } : {
@@ -159,6 +159,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
               </span>
               <h1 className="mt-5 text-balance text-[clamp(2.1rem,4.6vw,3.6rem)] font-extrabold leading-[1.05] tracking-tight">{doc.h1}</h1>
               <p className="mt-3 text-sm text-zinc-500">
+                {doc.schema === "Article" && <>By <Link href="/about#founder" rel="author" className="font-semibold text-zinc-700 hover:text-[#ed1c24]">{site.founder.name}</Link> · </>}
                 {t.updated} <time dateTime={doc.updated}>{new Date(doc.updated + "T12:00:00Z").toLocaleDateString(t.dateLocale, { month: "long", day: "numeric", year: "numeric" })}</time>
               </p>
               <p className="mt-5 max-w-2xl text-lg leading-relaxed text-zinc-600">{doc.intro}</p>

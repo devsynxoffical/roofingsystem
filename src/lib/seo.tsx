@@ -35,6 +35,26 @@ const parentOrganization = {
   sameAs: ["https://share.google/mzNtE3dN27B7hNJGo"],
 };
 
+// Founder (owner supplied): the named author of the site's guides and articles.
+export const FOUNDER_ID = `${site.url}/#founder`;
+const founderPerson = {
+  "@type": "Person",
+  "@id": FOUNDER_ID,
+  name: site.founder.name,
+  jobTitle: site.founder.jobTitle,
+  url: `${site.url}/about#founder`,
+  worksFor: { "@id": ORG_ID },
+  sameAs: [site.founder.linkedin],
+};
+
+/** Author reference for Article and BlogPosting schema. */
+export const authorRef = {
+  "@type": "Person",
+  "@id": FOUNDER_ID,
+  name: site.founder.name,
+  url: `${site.url}/about#founder`,
+};
+
 export const organizationSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -92,9 +112,11 @@ export const organizationSchema = {
         availableLanguage: ["English"],
       },
       parentOrganization: { "@id": PARENT_ID },
+      founder: { "@id": FOUNDER_ID },
       sameAs: [...realSocials, ...directoryProfiles],
     },
     parentOrganization,
+    founderPerson,
     {
       "@type": "WebSite",
       "@id": SITE_ID,
