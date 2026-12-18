@@ -1296,6 +1296,8 @@ export const digitalMarketingRoofing: ContentDoc = {
     { q: "How much does digital marketing cost for a roofing company?", a: "It depends on your market and budget. In our 18 published roofing campaigns on Facebook and Instagram, cost per lead ranged from $3.75 to $24, with a median of $13.40. Google Ads clicks for roofing searches cost around $18 to $42." },
     { q: "Is Facebook or Google better for roofing companies?", a: "Google catches people already searching, while Facebook reaches homeowners earlier and often at a lower cost per lead. Many roofing companies use both: Facebook for volume and Google for urgent repairs." },
     { q: "How do I know if my roofing marketing is working?", a: "Track cost per booked inspection and cost per signed job, not just cost per lead, and tag every lead with its source in your CRM so you can see which channel produced the revenue." },
+    { q: "What does a digital marketing agency for roofers do?", a: "It runs the parts of your marketing that bring in and convert leads: paid ads on Facebook, Instagram or Google, landing pages, SEO, review requests and follow-up through a CRM. Ask who owns the ad account and data, and which real roofing results the agency can show with numbers." },
+    { q: "Is SEO or paid ads better for a roofing company?", a: "Paid ads bring leads within days but stop when you stop paying. SEO takes months but keeps bringing traffic once your pages rank. Most growing roofing companies use paid ads for leads now and build SEO for the long run." },
   ],
   related: [
     { href: "/facebook-ads-vs-google-ads-for-roofers", label: "Facebook ads vs Google Ads for roofers" },

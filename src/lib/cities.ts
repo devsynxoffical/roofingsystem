@@ -467,6 +467,7 @@ export const miami: LandingDoc = {
     { q: "How do you avoid renter leads in Miami?", a: "With targeting and qualifying questions that focus on homeowners, since only about 30.7% of occupied homes in the city are owner-occupied." },
     { q: "When is storm season in Miami?", a: "The Atlantic hurricane season runs from 1 June to 30 November. NOAA records also show thunderstorm wind and spring hail in Miami-Dade County." },
     { q: "Can you run Spanish-language roofing ads in Miami?", a: "Yes, with follow-up in Spanish when your team serves Spanish-speaking homeowners." },
+    { q: "How much do roofing leads cost in Miami?", a: "In our published campaign with separate funnels for Miami, Tampa and Orlando, verified leads cost $22.58 each: 295 leads from $6,662 of ad spend between 1 and 13 February 2026. Your cost depends on the offer, season and targeting." },
   ],
   related: [
     { href: "/roofing-leads-florida", label: "Roofing leads in Florida", text: "The Florida hub, Tampa and Orlando" },

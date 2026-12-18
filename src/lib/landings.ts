@@ -1289,6 +1289,9 @@ export const googleAds: LandingDoc = {
     { q: "Is Google Ads or Facebook better for roofing leads?", a: "Google catches people already searching, while Facebook reaches homeowners earlier and often at a lower cost per lead. Many roofers get the best results using both." },
     { q: "How do I lower my roofing cost per click?", a: "Improve Quality Score with relevant ads and landing pages, use negative keywords, narrow the location and schedule ads for hours when you can answer." },
     { q: "Why are my roofing Google Ads not getting leads?", a: "Common causes are missing conversion tracking, broad keywords, slow or generic landing pages and slow follow-up." },
+    { q: "Are Google Ads worth it for roofers?", a: "They are worth it when the cost per signed job is below what a job earns you. Google catches homeowners who are already searching, so lead quality is often high, but clicks are expensive. Track every call and form to a booked inspection and a signed contract before you raise the budget." },
+    { q: "What is the difference between Google Ads and Local Services Ads for roofers?", a: "Search ads charge per click and send people to your own landing page. Local Services Ads charge per lead, show the Google Guaranteed or Screened badge above the normal ads and rank mostly on reviews, responsiveness and distance. Many roofers run both." },
+    { q: "How fast do Google Ads produce roofing leads?", a: "Search ads can bring calls within days of launch, because they show to people searching now. Local Services Ads take longer to start, because Google must first complete its background, license and insurance checks." },
   ],
   related: [
     { href: "/facebook-ads-vs-google-ads-for-roofers", label: "Facebook ads vs Google Ads", text: "Which to run first, with costs" },
