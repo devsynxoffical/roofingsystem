@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "name": "co.roofingsystems/site",
+  "title": "Roofing Systems Co.",
+  "description": "Read-only access to roofingsystems.co, the website of Roofing Systems Co., a roofing marketing agency for US roofing companies doing $1M+ a year: search pages, read any page as Markdown and get company facts. No sign-in needed.",
+  "websiteUrl": "https://www.roofingsystems.co",
+  "documentationUrl": "https://www.roofingsystems.co/llms.txt",
+  "iconUrl": "https://www.roofingsystems.co/icon-512.png",
+  "icons": [{ "src": "https://www.roofingsystems.co/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "protocolVersion": "2025-11-25",
+  "supportedProtocolVersions": ["2025-11-25", "2025-06-18", "2025-03-26"],
+  "serverInfo": { "name": "roofingsystems-co", "title": "Roofing Systems Co.", "version": "1.0.0" },
+  "transport": { "type": "streamable-http", "endpoint": "https://www.roofingsystems.co/mcp" },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.roofingsystems.co/mcp",
+      "supportedProtocolVersions": ["2025-11-25", "2025-06-18", "2025-03-26"]
+    }
+  ],
+  "authentication": { "required": false, "schemes": [] },
+  "capabilities": {
+    "tools": { "listChanged": false },
+    "resources": { "subscribe": false, "listChanged": false }
+  },
+  "tools": [
+    { "name": "search_pages", "description": "Search the pages of roofingsystems.co by keyword. Returns matching pages with URL, title and description." },
+    { "name": "get_page", "description": "Return one roofingsystems.co page as Markdown, by path or URL." },
+    { "name": "get_company_facts", "description": "Return the site summary (llms.txt): services, published results and contact details." }
+  ],
+  "resources": "dynamic",
+  "prompts": []
+}
