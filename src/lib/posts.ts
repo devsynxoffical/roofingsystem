@@ -194,7 +194,7 @@ const socialMediaMarketing: ContentDoc = {
   intro:
     "Social media does two different jobs for a roofing company. Free posts build trust with people who already know you. Paid ads reach homeowners who have never heard of you. This guide covers both, with post ideas you can use this week and real numbers from roofing ad campaigns.",
   published: "2026-11-29",
-  updated: "2026-11-29",
+  updated: "2026-12-18",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Social Media Marketing for Roofers", path: "/blog/social-media-marketing-for-roofers" },
@@ -273,6 +273,23 @@ const socialMediaMarketing: ContentDoc = {
       ],
     },
 
+    { type: "h2", id: "management", text: "Roofing social media management: do it yourself or hire it out?" },
+    {
+      type: "p",
+      text: "Organic posting is easy to keep in-house: a crew member or office manager can post job photos, reviews and short videos with the weekly plan above. Paid social ads are different. They need offers, creative testing, targeting, a landing page and fast follow-up, and mistakes cost money every day.",
+    },
+    {
+      type: "ul",
+      items: [
+        "**Keep in-house:** daily job photos, reviews, replies to comments and messages, team and community posts.",
+        "**Hire out:** paid campaigns on Facebook and Instagram, creative testing, landing pages, lead verification and CRM follow-up.",
+        "**Ask any agency:** who owns the ad account and the data, whether leads are exclusive, and which real roofing results they can show with numbers.",
+      ],
+    },
+    {
+      type: "p",
+      text: "For social media ads for roofers run as one system, see [Facebook ads for roofers](/facebook-ads-for-roofers) and [Instagram ads for roofers](/instagram-ads-for-roofers).",
+    },
     { type: "h2", id: "paid", text: "What paid social media costs for roofers" },
     {
       type: "p",

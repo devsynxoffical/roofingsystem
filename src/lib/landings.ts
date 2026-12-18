@@ -1390,7 +1390,7 @@ export const stormLeads: LandingDoc = {
   description:
     "Exclusive storm damage roofing leads from campaigns that scale up after hail and wind and pause when crews are full. Verified, with instant follow-up.",
   eyebrow: "Storm damage roofing leads",
-  h1: "Storm Damage Roofing Leads, Ready When the Weather Hits",
+  h1: "Storm Damage Leads for Roofers, Ready When the Weather Hits",
   intro:
     "After hail and wind, every roofer and storm chaser in town floods the same feeds. We build storm campaigns that launch fast, target the affected areas, verify every lead and follow up within minutes, so homeowners talk to you first.",
   heroPoints: ["Campaigns that scale up after storms and pause when crews are full", "Targeting by affected ZIP codes and neighborhoods", "Verified leads with instant follow-up"],
@@ -1900,7 +1900,7 @@ export const repairLeads: LandingDoc = {
 export const payPerLead: LandingDoc = {
   slug: "pay-per-lead-roofing",
   path: "/pay-per-lead-roofing",
-  title: "Pay Per Lead Roofing: Prices and Alternatives",
+  title: "Pay Per Lead Roofing: Prices, Pay Per Close and Alternatives",
   description:
     "How pay per lead roofing works, what roofing leads cost per lead, the hidden costs to check, and how it compares with running your own lead system.",
   eyebrow: "Pay per lead roofing",

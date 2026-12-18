@@ -51,7 +51,7 @@ export const facebookAdsForRoofers: ContentDoc = {
   description:
     "Facebook and Instagram ads for roofing companies, built into a full system: offer, creatives, landing page, CRM and AI follow-up that book inspections.",
   eyebrow: "Roofing Facebook ads",
-  h1: "Roofing Facebook Ads That Book Inspections, Not Just Clicks",
+  h1: "Facebook Ads for Roofers That Book Inspections, Not Just Clicks",
   intro:
     "Most roofers who say Facebook ads \"don't work\" ran ads without the rest of the system behind them. We build and run Meta (Facebook and Instagram) ads for $1M+ roofing companies as one part of a complete client acquisition system, so every click has an offer, a page, a follow-up sequence and a qualification step waiting for it.",
   published: "2026-11-16",
@@ -885,7 +885,7 @@ export const roofingAdvertisingIdeas: ContentDoc = {
   intro:
     "Most roofing ads look the same: a stock photo and \"free inspection\". These ideas are built to stand out, and several come straight from campaigns we've run, with the numbers linked.",
   published: "2026-11-20",
-  updated: "2026-11-29",
+  updated: "2026-12-18",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Roofing Advertising Ideas", path: "/blog/roofing-advertising-ideas" },
@@ -946,6 +946,21 @@ export const roofingAdvertisingIdeas: ContentDoc = {
         "**Storm-response campaigns.** Prepared creative that launches within hours after hail or wind in your service area: [storm damage leads](/storm-damage-leads).",
         "**Retargeting.** Show follow-up ads to homeowners who watched your video or visited your page but didn't book.",
         "**Neighborhood targeting around jobs.** Advertise to the streets around a current job while the crew is there.",
+      ],
+    },
+    { type: "h2", id: "retargeting", text: "Roofing retargeting ads: the second chance most roofers skip" },
+    {
+      type: "p",
+      text: "Most homeowners do not book on their first visit. Retargeting shows a follow-up ad to people who already watched your video, visited your page or opened your form but did not finish. Because they already know your name, these ads usually need a smaller budget than your main campaign.",
+    },
+    {
+      type: "ol",
+      items: [
+        "**Install the Meta pixel and conversion tracking** on your website and landing pages before you launch anything.",
+        "**Build audiences** from video viewers, page visitors and people who opened the form but did not submit it, limited to your service area.",
+        "**Change the message.** Show reviews, a before and after or your financing offer, not the same ad again.",
+        "**Cap the window** to recent visitors so the ad reaches people who are still deciding.",
+        "**Exclude people who already booked** so you do not pay to reach your own customers.",
       ],
     },
     { type: "h2", id: "cost", text: "How much does roofing advertising cost?" },
@@ -1168,11 +1183,11 @@ export const digitalMarketingRoofing: ContentDoc = {
   description:
     "Digital marketing for roofing companies in 2026: which channels bring roofing leads, what each costs, and how to measure it, with real campaign numbers.",
   eyebrow: "Digital marketing for roofers",
-  h1: "Digital Marketing for Roofing Companies: What Works in 2026",
+  h1: "Digital Marketing for Roofers and Roofing Companies: What Works in 2026",
   intro:
     "Roofers hear a lot of advice about digital marketing. This guide compares the channels that actually bring roofing leads, what each one costs, and how to tell whether it is working, using numbers from roofing campaigns we have run.",
   published: "2026-11-24",
-  updated: "2026-11-30",
+  updated: "2026-12-18",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Digital Marketing for Roofing Companies", path: "/blog/digital-marketing-for-roofing-companies" },
@@ -1240,6 +1255,23 @@ export const digitalMarketingRoofing: ContentDoc = {
       text: "Most roofing leads are lost after they come in. An instant reply, reminders and a CRM that tracks each lead to a signed job turn the same ad spend into more revenue. For a Florida roofing company, the CRM showed [$111,200 in won revenue in 31 days](/case-studies/florida-roofer-111k-31-days). See [roofing CRM automation](/roofing-crm-automation).",
     },
 
+    { type: "h2", id: "options", text: "Digital marketing options for roofers: where to start" },
+    {
+      type: "table",
+      caption: "Where to start depends on what you already have, not on which channel is popular.",
+      head: ["Your situation", "Start with", "Then add"],
+      rows: [
+        ["No reviews, thin Google Business Profile", "Reviews after every job and a complete profile", "A simple website with one page per service"],
+        ["Website but few leads", "Paid social with one clear offer and a matching [landing page](/roofing-landing-pages)", "Retargeting and follow-up on old estimates"],
+        ["Leads come in but few close", "Faster follow-up and a CRM that tracks each lead to a signed job", "Phone verification to cut fake numbers"],
+        ["Steady leads, want more volume", "More creative and new offers on [Facebook ads for roofers](/facebook-ads-for-roofers)", "[Google Ads for roofers](/google-ads-for-roofers) for urgent repair searches"],
+        ["Want organic traffic for the long run", "[Roofing SEO](/roofing-seo): service and city pages, reviews, links", "Content that answers homeowners' questions"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Budgets in our published roofing campaigns ranged from **$93 for a single day** to **$24,902** for a pay-per-lead agency, so a test does not need a large budget. If you would rather have it done for you, see our [digital marketing services for roofers](/digital-marketing-for-roofers).",
+    },
     { type: "h2", id: "measure", text: "How to measure roofing digital marketing" },
     {
       type: "ol",

@@ -364,7 +364,7 @@ export const miami: LandingDoc = {
   description:
     "Exclusive, verified roofing leads for Miami roofers, from city-specific funnels that produced 295 verified leads across Miami, Tampa and Orlando.",
   eyebrow: "Roofing leads · Miami, FL",
-  h1: "Exclusive Roofing Leads for Miami Roofers",
+  h1: "Roofing Leads in Miami: Exclusive, Verified Leads for Roofers",
   intro:
     "Miami roofers get exclusive, phone-verified homeowner leads from a city-specific funnel under their own brand. A Florida campaign with separate funnels for Miami, Tampa and Orlando produced 295 verified leads at $22.58 each, and our verified Florida campaigns ran between $19.50 and $22.58 per lead.",
   heroPoints: ["Miami-specific funnel, proven in Florida", "Every lead verified with a one-time code", "Targeted to owner-occupied neighborhoods"],
@@ -485,7 +485,7 @@ export const nashville: LandingDoc = {
   description:
     "Exclusive roofing leads for Nashville roofers: Davidson County storm and housing data, national campaign results and how we would run a Nashville campaign.",
   eyebrow: "Roofing leads · Nashville, TN",
-  h1: "Exclusive Roofing Leads for Nashville Roofers",
+  h1: "Roofing Leads in Nashville: Exclusive Leads for Nashville Roofers",
   intro:
     "Nashville roofers can get exclusive homeowner leads from campaigns under their own brand, targeted to the parts of Davidson County and nearby cities they serve. We have not published a Nashville campaign yet, so this page uses our national results, where cost per lead ranged from $3.75 to $24, plus local storm and housing data.",
   heroPoints: ["Exclusive leads under your company name", "Built around wind and spring storm risk", "Honest proof: national results, clearly labeled"],
