@@ -7,6 +7,7 @@ import { contextPoints, faqsFor, lessonsFor, overviewFor } from "@/lib/caseInsig
 import { Footer } from "@/components/Footer";
 import { NOINDEX_CASES, caseMedia, caseStudies, getCaseStudy, type CaseStudy } from "@/lib/caseStudies";
 import { site } from "@/lib/site";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { JsonLd, authorRef, breadcrumbSchema, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -352,6 +353,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
                 <Link href={site.bookCallUrl} className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#d4151c] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#b3111a]">
                   Book a strategy call <ArrowUpRight className="h-4 w-4" />
                 </Link>
+                <WhatsAppButton placement="sidebar" pageName={c.title} className="mt-3 w-full !px-5 !py-3" />
               </div>
               </div>
             </aside>

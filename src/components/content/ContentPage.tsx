@@ -7,6 +7,7 @@ import { ArrowRight, ArrowUpRight, BookOpen, CalendarCheck, CheckCircle2, Clock,
 import { Footer } from "@/components/Footer";
 import { ShowcaseCard } from "@/components/sections/ShowcaseCard";
 import { site } from "@/lib/site";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { JsonLd, authorRef, breadcrumbSchema } from "@/lib/seo";
 import { articles, services, type Block, type ContentDoc } from "@/lib/content";
 import { caseStudies, getCaseStudy } from "@/lib/caseStudies";
@@ -263,6 +264,7 @@ export function ContentPage({ doc, children }: { doc: ContentDoc; children?: Rea
                 <Link href="/case-studies" className="inline-flex items-center justify-center gap-2 rounded-full border border-zinc-300 px-7 py-4 text-sm font-bold uppercase tracking-wide text-zinc-900 transition hover:border-zinc-400 hover:bg-zinc-100">
                   <TrendingUp className="h-4 w-4" /> See case studies
                 </Link>
+                <WhatsAppButton placement="hero" pageName={doc.h1} className="!py-4 uppercase tracking-wide" />
               </div>
             </div>
 
@@ -376,6 +378,7 @@ export function ContentPage({ doc, children }: { doc: ContentDoc; children?: Rea
                   <Link href={site.bookCallUrl} className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#d4151c] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#b3111a]">
                     Book a strategy call <ArrowUpRight className="h-4 w-4" />
                   </Link>
+                  <WhatsAppButton placement="sidebar" pageName={doc.h1} className="mt-3 w-full !px-5 !py-3" />
                 </div>
                 <div className="rounded-2xl border border-zinc-200 bg-white p-5">
                   <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-zinc-500">{isArticle ? "Our services" : "Related"}</p>
@@ -478,6 +481,9 @@ export function ContentPage({ doc, children }: { doc: ContentDoc; children?: Rea
               <Link href={site.bookCallUrl} className="group mt-8 inline-flex items-center gap-2 rounded-full bg-[#d4151c] px-8 py-4 text-sm font-extrabold uppercase tracking-wide text-white shadow-[0_0_35px_-8px_rgba(237,28,36,0.8)] transition hover:bg-[#b3111a]">
                 Book your free strategy call <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </Link>
+              <div>
+                <WhatsAppButton placement="final" pageName={doc.h1} className="mt-4" label="Prefer chat? Message us on WhatsApp" />
+              </div>
             </div>
           </div>
         </section>

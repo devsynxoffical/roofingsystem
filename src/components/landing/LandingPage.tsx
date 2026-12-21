@@ -32,6 +32,7 @@ import type { IconName, LandingDoc } from "@/lib/landings";
 import { JsonLd, authorRef, breadcrumbSchema } from "@/lib/seo";
 import { withExtras } from "@/lib/landingExtras";
 import { site } from "@/lib/site";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 export const ICONS: Record<IconName, LucideIcon> = {
   megaphone: Megaphone,
@@ -177,6 +178,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
                 <a href="#results" className="inline-flex items-center gap-2 rounded-full border border-zinc-300 px-7 py-3.5 text-sm font-bold text-zinc-900 transition hover:border-zinc-400">
                   {t.seeResults}
                 </a>
+                <WhatsAppButton placement="hero" pageName={doc.h1} locale={locale} />
               </div>
             </div>
             <LeadForm id="get-started" form={`${doc.slug}-hero`} title={doc.formTitle} market={doc.market} locale={locale} />
@@ -410,6 +412,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
                 <a href="#final-form" className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#d4151c] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#b3111a]">
                   {t.getStarted} <ArrowRight className="h-4 w-4" />
                 </a>
+                <WhatsAppButton placement="sidebar" pageName={doc.h1} locale={locale} className="mt-3 w-full !px-5 !py-3" />
                 <ul className="mt-6 space-y-2 border-t border-zinc-200 pt-5 text-sm">
                   {doc.guide.map((g) => (
                     <li key={g.id}><a href={`#${g.id}`} className="text-zinc-600 hover:text-[#d4151c]">{g.title}</a></li>
@@ -469,6 +472,7 @@ export function LandingPage({ doc: raw }: { doc: LandingDoc }) {
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-white/80">{t.finalEyebrow}</p>
               <h2 className="mt-3 text-balance text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">{t.finalTitle}</h2>
               <p className="mt-5 max-w-lg text-lg text-white/85">{t.finalText}</p>
+              <WhatsAppButton placement="final" pageName={doc.h1} locale={locale} className="mt-7" label={locale === "de" ? "Lieber per WhatsApp schreiben" : "Prefer chat? Message us on WhatsApp"} />
             </div>
             <LeadForm id="final-form" form={`${doc.slug}-final`} title={t.finalForm} market={doc.market} locale={locale} />
           </div>
