@@ -558,6 +558,10 @@ export const verifiedLeads: LandingDoc = {
   heroPoints: ["OTP phone verification on every lead", "Multi-step qualification before the lead reaches you", "Synced to your CRM with instant follow-up"],
   serviceType: "Verified roofing lead generation",
   breadcrumb: "Verified Roofing Leads",
+  answer: {
+    q: "What are verified roofing leads?",
+    a: "Verified roofing leads are homeowner enquiries whose phone number was confirmed with a one-time passcode sent by text before the lead reached the roofer. In our published campaigns, verified leads cost $4.95 to $24 each, and fake numbers, typos and accidental submits never reach the sales team.",
+  },
   stats: [
     { value: "365", label: "OTP-verified leads, 4 Florida locations", slug: "florida-365-otp-verified-leads-4-locations" },
     { value: "261", label: "OTP-verified leads in 7 days, new account", slug: "261-otp-verified-leads-7-days-new-account" },
@@ -595,6 +599,36 @@ export const verifiedLeads: LandingDoc = {
     good: { title: "Verified leads", points: ["Phone confirmed with a one-time passcode", "Qualified before they reach your team", "Synced to your CRM with instant follow-up", "Your team calls real homeowners"] },
   },
   guide: [
+    {
+      id: "how-it-works",
+      title: "How verified roofing leads work, from ad to your CRM",
+      body: ["Every verified lead passes the same five steps before your team sees it. Each step removes a different kind of bad lead."],
+      steps: [
+        "**The ad.** A Facebook or Instagram ad under your company name, with a specific offer for homeowners in your service area.",
+        "**The form.** A short form with two or three qualifying questions: do they own the home, what is wrong with the roof, and when do they need it done.",
+        "**The passcode.** The homeowner receives a one-time code by text and types it in. No code, no lead.",
+        "**The CRM.** The verified lead lands in your CRM, is checked for duplicates and gets an instant text and email within minutes.",
+        "**The call.** Your team calls a real, reachable homeowner who has already asked for an inspection.",
+      ],
+    },
+    {
+      id: "results",
+      title: "Verified roofing lead results: cost per lead by campaign",
+      body: ["These are published campaigns that used phone verification or multi-step validation. Each one links to its case study. For every figure in one place, see our [roofing marketing statistics](/roofing-marketing-statistics), and for all 15 Meta campaigns, the [roofing Facebook ads cost per lead study](/blog/roofing-facebook-ads-cost-per-lead)."],
+      table: {
+        caption: "Published verified-lead campaigns. Cost per lead as reported in each case study.",
+        head: ["Campaign", "Verified leads", "Cost per lead"],
+        rows: [
+          ["[US roofer, 25 Oct to 27 Nov](/case-studies/825-verified-roofing-leads-4-95-cpl)", "825", "$4.95"],
+          ["[Roofing client, 28 days, multi-step validation](/case-studies/215-validated-roofing-leads-12-79-cpl)", "215", "$12.79"],
+          ["[Brand-new ad account, first 7 days](/case-studies/261-otp-verified-leads-7-days-new-account)", "261", "$14.80"],
+          ["[Florida, 4 locations](/case-studies/florida-365-otp-verified-leads-4-locations)", "365", "$19.50"],
+          ["[OTP-verified, 14 days](/case-studies/448-otp-verified-roofing-leads-20-10-cpl)", "448", "$20.10"],
+          ["[Miami, Tampa and Orlando](/case-studies/florida-295-verified-roofing-leads-miami-tampa-orlando)", "295", "$22.58"],
+          ["[Pay-per-lead agency](/case-studies/ppl-agency-1024-otp-verified-roofing-leads)", "1,024", "$24.00"],
+        ],
+      },
+    },
     {
       id: "what-is-otp",
       title: "What is an OTP-verified roofing lead?",
@@ -645,6 +679,8 @@ export const verifiedLeads: LandingDoc = {
     { q: "How do you verify roofing leads?", a: "In three steps: the homeowner confirms their phone number with a one-time passcode, answers short qualifying questions on ownership, roof and timeline, and the lead is checked and followed up in your CRM within minutes." },
     { q: "What is the difference between verified and qualified roofing leads?", a: "A verified lead has real, confirmed contact details. A qualified lead also matches what you sell: a homeowner who needs roofing work and has a timeline. The best leads are both, and exclusive to your company." },
     { q: "Are verified roofing leads exclusive?", a: "With our system, yes. Campaigns run under your company name, so every verified homeowner is contacting your company and the lead is never shared or resold." },
+    { q: "How much do verified roofing leads cost?", a: "In our published verified-lead campaigns, cost per lead ranged from $4.95 (825 leads for a US roofer) to $24 (1,024 OTP-verified leads for a pay-per-lead agency). Florida campaigns with city funnels came in at $19.50 to $22.58. Market, offer and verification depth decide where you land." },
+    { q: "How fast can a verified lead campaign start?", a: "Quickly, even on a new ad account. One campaign on a brand-new account with no pixel history produced 261 OTP-verified leads in its first 7 days at $14.80 each." },
   ],
   related: [
     { href: "/exclusive-roofing-leads", label: "Exclusive roofing leads", text: "Leads that go to your company only" },
@@ -653,7 +689,7 @@ export const verifiedLeads: LandingDoc = {
     { href: "/blog/shared-vs-exclusive-roofing-leads", label: "Shared vs exclusive leads", text: "What you are really paying for" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation", text: "The full system you own" },
   ],
-  updated: "2026-11-23",
+  updated: "2026-12-23",
   formTitle: "Get verified leads in your market",
 };
 

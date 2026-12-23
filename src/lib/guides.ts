@@ -480,7 +480,7 @@ export const marketingStatistics: ContentDoc = {
   intro:
     "Most roofing marketing statistics online are broad industry estimates. Every figure on this page comes from a roofing campaign run by Roofing Systems Co. and published as a case study, with the date and a link, so you can check it and cite it.",
   published: UPDATED,
-  updated: UPDATED,
+  updated: "2026-12-23",
   breadcrumbs: [{ name: "Roofing Marketing Statistics", path: "/roofing-marketing-statistics" }],
   ctaTitle: "Want to know what these numbers would look like in your market?",
   shortAnswer:
@@ -566,6 +566,26 @@ export const marketingStatistics: ContentDoc = {
       text: "Semrush data from November 2026 shows an average cost per click of $22.36 for \"roofing leads\", $42.46 for \"roofing leads texas\" and $18.77 for \"google ads for roofers\". These are click prices, not lead prices. See [Facebook ads vs Google Ads for roofers](/facebook-ads-vs-google-ads-for-roofers).",
     },
 
+    { type: "h2", id: "storm", text: "Roofing demand statistics: hail and storm data" },
+    {
+      type: "p",
+      text: "Roofing demand follows the weather. NOAA Storm Events records for 2021 to 2025 show the most hail reports in Tarrant County, Texas (Fort Worth, 304 reports) and Oklahoma County, Oklahoma (270), with 15 tornadoes in the Oklahoma City county and 416 wind reports in the Phoenix county. May is the peak hail month in most Texas and Oklahoma markets. The full table for 16 US markets is in [hail and storm season by city](/blog/roofing-storm-season-by-city), and what it means for lead buying is in [storm damage leads](/storm-damage-leads).",
+    },
+
+    { type: "h2", id: "sources", text: "Sources for these roofing marketing statistics" },
+    {
+      type: "table",
+      caption: "Where each group of figures on this page comes from.",
+      head: ["Source", "What it covers", "Period", "Link"],
+      rows: [
+        ["Roofing Systems Co. case studies", "Cost per lead, lead volume, click-through rate and revenue for each campaign", "August 2025 to October 2026", "[All case studies](/case-studies)"],
+        ["Roofing Lead Cost Report 2026", "Median and range of cost per lead across 18 campaigns and 11,190 leads", "Published November 2026", "[Cost report](/roofing-lead-cost-report-2026)"],
+        ["Roofing Facebook ads cost per lead study", "15 Meta campaigns, 7,765 leads, cost per lead by region", "September 2025 to October 2026", "[Study](/blog/roofing-facebook-ads-cost-per-lead)"],
+        ["NOAA Storm Events Database", "Hail, wind and tornado reports by county", "2021 to 2025", "[NOAA](https://www.ncei.noaa.gov/stormevents/)"],
+        ["Semrush", "Average Google Ads cost per click for roofing keywords", "November 2026", "[Google Ads click prices](#google)"],
+      ],
+    },
+
     { type: "h2", id: "method", text: "Method, limits and how to cite" },
     {
       type: "p",
@@ -588,6 +608,10 @@ export const marketingStatistics: ContentDoc = {
     {
       q: "Do roofing leads from Facebook ads turn into revenue?",
       a: "In published case studies, yes. A Dallas roofer closed $127,500 and 34 installs in about 60 days, a Florida roofing company won $111,200 in 31 days, and a Texas roofing company won $77,100 in 30 days. Results depend on follow-up speed and the sales process.",
+    },
+    {
+      q: "When is the busiest season for roofing marketing?",
+      a: "Demand follows storms. NOAA records for 2021 to 2025 show May as the peak hail month in most Texas and Oklahoma markets, with Fort Worth's county logging 304 hail reports. Florida, Georgia, North Carolina and Arizona see less hail but more wind, tropical storm and monsoon damage.",
     },
     {
       q: "Can I cite these roofing marketing statistics?",

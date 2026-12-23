@@ -656,7 +656,7 @@ export const costPerLeadStudy: ContentDoc = {
   intro:
     "Most published numbers on roofing Facebook ad costs are broad industry benchmarks. Here are the actual cost-per-lead results from 15 roofing campaigns we ran on Meta (Facebook and Instagram) between September 2025 and October 2026, with each campaign linked to its case study so you can check the numbers.",
   published: "2026-11-18",
-  updated: "2026-11-18",
+  updated: "2026-12-23",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Roofing Facebook Ads Cost Per Lead", path: "/blog/roofing-facebook-ads-cost-per-lead" },
@@ -706,6 +706,23 @@ export const costPerLeadStudy: ContentDoc = {
     {
       type: "p",
       text: "*Calculated from the campaign's reported spend ($3,196) divided by leads (280). For the 45-day campaign reported as $4–$6, the median uses the $5 midpoint.",
+    },
+
+    { type: "h2", id: "by-region", text: "Roofing Facebook ads cost per lead by region" },
+    {
+      type: "table",
+      caption: "Cost per lead by market, from published case studies where the region is stated. Each row links to its sources.",
+      head: ["Region", "Campaigns", "Leads", "Cost per lead", "Sources"],
+      rows: [
+        ["Texas", "2", "1,536", "$5.31 to $7.60", `${CS("texas-roofer-686-leads-8-days-0-down-offer", "686 leads, $0-down offer")}; ${CS("texas-850-roofing-leads-8-days-7-60", "850 website leads")}`],
+        ["Florida", "3", "940", "$11.41 to $22.58", `${CS("florida-home-services-280-leads-15-days", "280 leads, 15 days")}; ${CS("florida-365-otp-verified-leads-4-locations", "365 OTP-verified, 4 locations")}; ${CS("florida-295-verified-roofing-leads-miami-tampa-orlando", "295 verified, Miami, Tampa, Orlando")}`],
+        ["Texas, Florida and Georgia", "1", "537", "$4.27", CS("537-qualified-leads-13-days-andromeda-update", "537 qualified leads, 13 days")],
+        ["Florida and Bay Area", "1", "25", "$3.75", CS("roofing-25-leads-one-day-3-75", "25 leads on day one")],
+      ],
+    },
+    {
+      type: "p",
+      text: "In these campaigns, Texas leads came in cheaper than Florida leads, but the Florida campaigns were the ones with OTP phone verification and city-by-city funnels, which add cost per lead and cut wasted calls. The 295-lead Miami, Tampa and Orlando campaign is a separate published case study, not one of the 15 above. The sample per region is small, so read it as examples, not regional averages. For city-level detail see [roofing leads in Miami](/roofing-leads/miami-fl) and [roofing leads in Texas](/roofing-leads-texas); for every figure in one place, see our [roofing marketing statistics](/roofing-marketing-statistics).",
     },
 
     { type: "h2", id: "what-drove-it", text: "What the lowest-CPL campaigns had in common" },
@@ -771,12 +788,17 @@ export const costPerLeadStudy: ContentDoc = {
       q: "Is cost per lead the best way to measure roofing ads?",
       a: "No. Cost per lead is a starting point; cost per booked inspection and cost per signed job show whether the ads are profitable.",
     },
+    {
+      q: "Do roofing Facebook leads cost more in Florida than in Texas?",
+      a: "In our published campaigns, yes: two Texas campaigns came in at $5.31 and $7.60 per lead, while three Florida campaigns ranged from $11.41 to $22.58. The Florida campaigns used phone verification and city funnels, which raise cost per lead but cut wasted calls. The sample is small.",
+    },
   ],
   related: [
     { href: "/facebook-ads-for-roofers", label: "Facebook ads for roofers" },
     { href: "/blog/roofing-lead-follow-up", label: "How to follow up on roofing leads" },
     { href: "/case-studies", label: "All case studies" },
     { href: "/blog/shared-vs-exclusive-roofing-leads", label: "Shared vs exclusive roofing leads" },
+    { href: "/verified-roofing-leads", label: "Verified roofing leads" },
   ],
 };
 

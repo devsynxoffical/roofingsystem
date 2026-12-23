@@ -5,8 +5,9 @@ import { ArrowUpRight, BookOpen, Play } from "lucide-react";
 import { Reveal } from "./Reveal";
 
 const YOUTUBE_ID = "jjq9-FSD4iA";
-const APPLY_URL = "https://www.qualifiedleadsx.com/book-your-call#book";
-const CURRICULUM_URL = "https://www.qualifiedleadsx.com/mastermind/hidden-facebook-interest#curriculum";
+// On-site mastermind page (no links to other websites).
+const APPLY_URL = "/privatemastermind#book";
+const CURRICULUM_URL = "/privatemastermind";
 
 const STATS = [
   { value: "6", label: "Weeks" },
@@ -58,8 +59,6 @@ export function MastermindVideo() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 href={APPLY_URL}
-                target="_blank"
-                rel="noopener noreferrer"
                 className="group inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#ed1c24] to-[#c4181e] px-7 py-4 text-sm font-extrabold uppercase tracking-wide text-white shadow-[0_0_35px_-8px_rgba(237,28,36,0.8)] transition hover:shadow-[0_0_45px_-5px_rgba(237,28,36,1)]"
               >
                 Apply for the Mastermind
@@ -67,8 +66,6 @@ export function MastermindVideo() {
               </a>
               <a
                 href={CURRICULUM_URL}
-                target="_blank"
-                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 px-7 py-4 text-sm font-bold uppercase tracking-wide text-white transition hover:border-white/40 hover:bg-white/5"
               >
                 <BookOpen className="h-4 w-4" />
