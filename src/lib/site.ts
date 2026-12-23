@@ -4,6 +4,9 @@ export const site = {
   url: "https://www.roofingsystems.co",
   bookCallUrl: "/book",
   email: "hello@roofingsystems.co",
+  /** US phone (owner supplied), the main number for US roofers: Call buttons, footer and schema. */
+  usPhone: "+1 331-284-3670",
+  /** International / India office phone (also the WhatsApp number). */
   phone: "+91 82877 82334",
   /** WhatsApp number in international format, digits only (wa.me links) */
   whatsapp: "918287782334",

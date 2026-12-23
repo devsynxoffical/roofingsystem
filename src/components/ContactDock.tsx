@@ -23,7 +23,7 @@ const items = [
   {
     key: "call",
     label: "Call us",
-    href: `tel:${site.phone.replace(/\s/g, "")}`,
+    href: `tel:${site.usPhone.replace(/[^+\d]/g, "")}`,
     external: false,
     className: "bg-[#d4151c] hover:bg-[#b3111a]",
     icon: <Phone className="h-5 w-5" aria-hidden />,

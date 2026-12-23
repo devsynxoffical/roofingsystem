@@ -184,10 +184,16 @@ export function Footer() {
                 {site.location.addressRegion}
               </p>
               <a
-                href={`tel:${site.phone.replace(/[^+\d]/g, "")}`}
+                href={`tel:${site.usPhone.replace(/[^+\d]/g, "")}`}
                 className="mt-3 block text-3xl font-bold tracking-tight text-white transition-colors hover:text-[#ed1c24]"
               >
-                {site.phone}
+                {site.usPhone}
+              </a>
+              <a
+                href={`tel:${site.phone.replace(/[^+\d]/g, "")}`}
+                className="mt-1 block text-sm font-semibold text-zinc-400 transition-colors hover:text-[#ed1c24]"
+              >
+                International: {site.phone}
               </a>
               <a
                 href={`mailto:${site.email}`}

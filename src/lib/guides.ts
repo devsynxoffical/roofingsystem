@@ -732,7 +732,7 @@ export const contactPage: ContentDoc = {
   breadcrumbs: [{ name: "Contact", path: "/contact" }],
   ctaTitle: "Ready to talk about your roofing company's growth?",
   shortAnswer:
-    "To contact Roofing Systems Co., book a free strategy call at roofingsystems.co/book, send a message with the form on this page, email hello@roofingsystems.co or call +91 82877 82334. The company is based in Phoenix, Arizona, and works with US roofing companies doing $1M or more a year.",
+    "To contact Roofing Systems Co., book a free strategy call at roofingsystems.co/book, send a message with the form on this page, email hello@roofingsystems.co or call +1 331-284-3670 (US) or +91 82877 82334 (international). The company is based in Phoenix, Arizona, and works with US roofing companies doing $1M or more a year.",
   blocks: [
     { type: "h2", id: "ways", text: "How to contact Roofing Systems Co." },
     {
@@ -743,7 +743,8 @@ export const contactPage: ContentDoc = {
         ["Strategy call", "[Book a free strategy call](/book)", "Roofing companies ready to discuss a campaign"],
         ["Contact form", "[Send a message](#contact-form) (goes to hello@roofingsystems.co)", "Questions of any kind"],
         ["Email", "[hello@roofingsystems.co](mailto:hello@roofingsystems.co)", "Questions, documents and follow-up"],
-        ["Phone", "[+91 82877 82334](tel:+918287782334)", "Quick questions"],
+        ["Phone (US)", "[+1 331-284-3670](tel:+13312843670)", "Quick questions"],
+        ["Phone (international)", "[+91 82877 82334](tel:+918287782334)", "Quick questions"],
         ["Location", "Phoenix, Arizona, United States", "Campaigns run across the US"],
         ["Facebook", "[Roofing Systems Co. on Facebook](https://www.facebook.com/profile.php?id=61587947944980)", "Updates and results"],
         ["Facebook Community", "[Roofing Systems Co. community group](https://www.facebook.com/groups/roofingsystemsco)", "Roofing business owners talking growth"],
@@ -771,7 +772,7 @@ export const contactPage: ContentDoc = {
   faqs: [
     {
       q: "How do I contact Roofing Systems Co.?",
-      a: "Book a free strategy call on the booking page, email hello@roofingsystems.co or call +91 82877 82334. Strategy calls are the fastest route, because they go straight to the team that plans and runs roofing campaigns and they cover your market, lead sources and goals.",
+      a: "Book a free strategy call on the booking page, email hello@roofingsystems.co or call +1 331-284-3670 (US) or +91 82877 82334 (international). Strategy calls are the fastest route, because they go straight to the team that plans and runs roofing campaigns and they cover your market, lead sources and goals.",
     },
     {
       q: "Who should book a strategy call?",
@@ -850,7 +851,8 @@ export const mediaKitPage: ContentDoc = {
         ["Serves", "US roofing companies doing $1M+ a year, and agencies that serve roofers"],
         ["Services", "Facebook and Instagram ads, Google Ads, roofing SEO, landing pages, verified leads, CRM follow-up"],
         ["Email", "[hello@roofingsystems.co](mailto:hello@roofingsystems.co)"],
-        ["Phone", "[+91 82877 82334](tel:+918287782334)"],
+        ["Phone (US)", "[+1 331-284-3670](tel:+13312843670)"],
+        ["Phone (international)", "[+91 82877 82334](tel:+918287782334)"],
         ["Official profiles", "[Facebook](https://www.facebook.com/profile.php?id=61587947944980), [Instagram](https://www.instagram.com/roofingsystemsco/), [LinkedIn](https://www.linkedin.com/company/roofing-systems-co/), [YouTube](https://www.youtube.com/@RoofingSystemsCo)"],
       ],
     },
