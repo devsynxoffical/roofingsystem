@@ -84,7 +84,7 @@ Daily SEO runs at 10:15 Asia/Karachi from 24 Dec (scheduled task "Daily SEO roof
 | /roofing-marketing-statistics | roofing marketing statistics | 13.2 | Improved 23 Dec: storm data, sources table, FAQ |
 | /verified-roofing-leads | verified roofing leads | 15.9 | Improved 23 Dec: quick answer, how it works, results table, 2 FAQs |
 | /blog/roofing-facebook-ads-cost-per-lead | roofing facebook ads cost per lead | 16.2 | Improved 23 Dec: cost by region table, FAQ |
-| /blog/digital-marketing-for-roofing-companies | digital marketing for roofers | 30.6 (1,014 impressions) | **25 Dec**: make it the money page (services, process, results, CTA, FAQ, links from related posts). Last edited 18 Dec, so the 7-day rule holds it until 25 Dec |
+| /blog/digital-marketing-for-roofing-companies | digital marketing for roofers | 30.6 (1,014 impressions) | **25 Dec (owner confirmed 23 Dec)**: make it the money page (services, process, results, CTA, FAQ, links from related posts). Last edited 18 Dec, so the 7-day rule holds it until 25 Dec |
 | /digital-marketing-for-roofers | digital marketing agency for roofers | 82 | Service page; keep, link both ways with the guide |
 | /blog/roofing-marketing-off-season | winter roofing marketing | 12.2 | Next in queue |
 | /roofing-lead-cost-calculator, /roofing-lead-cost-report-2026 | roofing lead cost | 14.5, 19.0 | Next in queue |
