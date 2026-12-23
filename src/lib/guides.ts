@@ -281,12 +281,17 @@ export const facebookVsGoogle: ContentDoc = {
   intro:
     "Both platforms can fill a roofing calendar, but they reach homeowners at different moments. Facebook and Instagram put your offer in front of people who are not searching yet. Google shows your ad to people searching for a roofer right now. This page compares them on cost, speed and fit.",
   published: UPDATED,
-  updated: UPDATED,
+  updated: "2026-12-23",
   breadcrumbs: [{ name: "Facebook Ads vs Google Ads for Roofers", path: "/facebook-ads-vs-google-ads-for-roofers" }],
   ctaTitle: "Not sure which channel fits your roofing company?",
   shortAnswer:
     "For most roofing companies, Facebook ads are the better first channel for steady replacement and storm leads, because the audience is larger and leads cost less: $3.75 to $24 each in our 18 published campaigns. Google Ads suits urgent repair searches, but roofing clicks alone cost about $18 to $42.",
   blocks: [
+    {
+      type: "callout",
+      title: "Comparing the two? This page is for you.",
+      text: "If you have already picked one platform, go straight to its guide: [Google Ads for roofers](/google-ads-for-roofers) covers keywords, budgets and Local Services Ads, and [Facebook ads for roofers](/facebook-ads-for-roofers) covers offers, creatives and campaign results.",
+    },
     { type: "h2", id: "table", text: "Facebook ads vs Google Ads for roofers at a glance" },
     {
       type: "table",
@@ -319,6 +324,24 @@ export const facebookVsGoogle: ContentDoc = {
     {
       type: "p",
       text: "In published data, Facebook and Instagram. Across our 18 published campaigns and 11,190 leads, the median cost per lead was $13.40, which is less than one average roofing click on Google. Cheap leads only pay if they are real and followed up, which is why we verify phone numbers and automate the first response. See the [roofing lead cost report](/roofing-lead-cost-report-2026) and [how much roofing leads cost](/blog/how-much-do-roofing-leads-cost).",
+    },
+
+    { type: "h2", id: "lead-quality", text: "How do Facebook and Google roofing leads differ?" },
+    {
+      type: "table",
+      caption: "How the two lead types behave after the form is filled, and what each needs from your team.",
+      head: ["", "Facebook and Instagram leads", "Google Ads leads"],
+      rows: [
+        ["Where the homeowner is", "Planning or thinking about a roof, not yet searching", "Searching for a roofer now"],
+        ["How they reach you", "Instant forms and landing pages", "Calls and landing page forms"],
+        ["Main risk", "Fake or mistyped details on instant forms", "High click cost before any lead arrives"],
+        ["What fixes it", "Phone (OTP) verification and a call within minutes", "Tight keywords, negative keywords and a service area limit"],
+        ["Published result", "Verified campaigns from $4.95 to $24 per lead: [verified roofing leads](/verified-roofing-leads)", "Clicks about $18 to $42 each (Semrush, November 2026)"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Facebook leads close when the follow-up is fast. A Dallas roofer [closed $127,500 across 34 installs](/case-studies/dallas-roofer-127500-closed-34-installs) in about 60 days from Facebook and Instagram campaigns. Google leads arrive with more urgency, so the cost sits in the click, not in the follow-up. Whichever you run, judge it on cost per signed job, not cost per lead.",
     },
 
     { type: "h2", id: "first", text: "Which should a roofing company run first?" },
