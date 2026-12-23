@@ -14,7 +14,7 @@ const datasets: Record<string, Record<string, unknown>> = {
     description:
       "Hail reports, hail 1 inch or larger, largest hail, top hail months, thunderstorm wind reports and tornadoes from 2021 to 2025 for the main county of 16 US roofing markets, counted from the NOAA Storm Events Database.",
     temporalCoverage: "2021-01-01/2025-12-31",
-    spatialCoverage: { "@type": "Country", name: "United States" },
+    spatialCoverage: { "@type": "Place", name: "United States" },
     variableMeasured: ["Hail reports", "Hail reports 1 inch or larger", "Largest hail (inches)", "Thunderstorm wind reports", "Tornadoes"],
     keywords: ["hail season by city", "storm season", "roofing", "NOAA storm data", "hail reports"],
     isBasedOn: "https://www.ncei.noaa.gov/stormevents/",

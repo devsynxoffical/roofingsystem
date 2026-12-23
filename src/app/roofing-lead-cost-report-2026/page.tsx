@@ -18,7 +18,7 @@ const dataset = {
   url: `${site.url}${doc.path}`,
   creator: { "@type": "Organization", "@id": `${site.url}/#organization`, name: site.name },
   temporalCoverage: "2025-08/2026-10",
-  spatialCoverage: { "@type": "Country", name: "United States" },
+  spatialCoverage: { "@type": "Place", name: "United States" },
   variableMeasured: ["Cost per lead (USD)", "Leads per campaign"],
   keywords: ["roofing leads", "cost per lead", "roofing lead generation", "Facebook ads for roofers"],
   isAccessibleForFree: true,
