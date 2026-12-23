@@ -1,6 +1,6 @@
 # SEO plan: roofingsystems.co
 
-Daily SEO runs at 10:15 Asia/Karachi from 24 Dec (scheduled task "Daily SEO roofingsystems.co"). Each run first writes seo-ops/daily/YYYY-MM-DD-prompt.md, ships only after all checks pass, then opens every changed page and the homepage live with `node seo/tools/live_check.js <paths>`. Rules: white hat only, no page edited twice in 7 days (except bug fixes and internal links), one main keyword per page, real facts only, no em or en dashes, no links to or from other clients' sites, no templated location pages, no Google Indexing API. Ask before any redirect, noindex, deletion, URL change, robots.txt, theme, DNS or Search Console setting.
+SEO runs twice a day, 10:15 and 22:15 Asia/Karachi (evening run from 23 Dec, scheduled task "SEO roofingsystems.co"). Daily and 7-day limits count for both runs together. Each run first writes seo-ops/daily/YYYY-MM-DD-prompt.md (evening: YYYY-MM-DD-evening-prompt.md), logs as its own row, ships only after all checks pass, then opens every changed page and the homepage live with `node seo/tools/live_check.js <paths>`. Rules: white hat only, no page edited twice in 7 days (except bug fixes and internal links), one main keyword per page, real facts only, no em or en dashes, no links to or from other clients' sites, no templated location pages, no Google Indexing API. Ask before any redirect, noindex, deletion, URL change, robots.txt, theme, DNS or Search Console setting.
 
 ## Index status (checked 23 Dec 2026, Search Console URL Inspection)
 
