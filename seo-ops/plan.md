@@ -86,7 +86,7 @@ SEO runs twice a day, 10:15 and 22:15 Asia/Karachi (evening run from 23 Dec, sch
 | /blog/roofing-facebook-ads-cost-per-lead | roofing facebook ads cost per lead | 16.2 | Improved 23 Dec: cost by region table, FAQ |
 | /blog/digital-marketing-for-roofing-companies | digital marketing for roofers | 30.6 (1,014 impressions) | **25 Dec (owner confirmed 23 Dec)**: make it the money page (services, process, results, CTA, FAQ, links from related posts). Last edited 18 Dec, so the 7-day rule holds it until 25 Dec |
 | /digital-marketing-for-roofers | digital marketing agency for roofers | 82 | Service page; keep, link both ways with the guide |
-| /blog/roofing-marketing-off-season | winter roofing marketing | 12.2 | Next in queue |
+| /blog/roofing-marketing-off-season | winter roofing marketing | 12.1 | Improved 24 Dec: selling roofs in winter, FAQ |
 | /roofing-lead-cost-calculator, /roofing-lead-cost-report-2026 | roofing lead cost | 14.5, 19.0 | Next in queue |
 | /roofing-leads/nashville-tn | roofing leads nashville | 29.3 (127 impressions) | Edited 18 Dec, eligible from 25 Dec |
 
