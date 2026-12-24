@@ -196,6 +196,14 @@ export function Footer() {
                 International: {site.phone}
               </a>
               <a
+                href={`https://wa.me/${site.whatsapp}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-1 block text-sm font-semibold text-zinc-400 transition-colors hover:text-[#25D366]"
+              >
+                WhatsApp: {site.whatsappDisplay}
+              </a>
+              <a
                 href={`mailto:${site.email}`}
                 className="mt-2 block text-lg font-semibold text-zinc-200 transition-colors hover:text-[#ed1c24]"
               >

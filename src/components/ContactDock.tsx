@@ -3,15 +3,14 @@
 import { Mail, Phone } from "lucide-react";
 import { site } from "@/lib/site";
 import { track } from "@/lib/track";
-import { trackWhatsApp } from "./WhatsAppButton";
+import { trackWhatsApp, whatsappHref } from "./WhatsAppButton";
 
-const WA_TEXT = "Hi Roofing Systems Co., I'd like to talk about getting more roofing leads.";
 
 const items = [
   {
     key: "whatsapp",
     label: "WhatsApp us",
-    href: `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(WA_TEXT)}`,
+    href: whatsappHref(),
     external: true,
     className: "bg-[#25D366] hover:bg-[#1ebe5b]",
     icon: (

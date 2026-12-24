@@ -6,10 +6,12 @@ export const site = {
   email: "hello@roofingsystems.co",
   /** US phone (owner supplied), the main number for US roofers: Call buttons, footer and schema. */
   usPhone: "+1 331-284-3670",
-  /** International / India office phone (also the WhatsApp number). */
+  /** International / India office phone. */
   phone: "+91 82877 82334",
-  /** WhatsApp number in international format, digits only (wa.me links) */
-  whatsapp: "918287782334",
+  /** WhatsApp number (US) in international format, digits only (wa.me links) */
+  whatsapp: "13312843670",
+  /** WhatsApp number as shown on the page */
+  whatsappDisplay: "+1 (331) 284-3670",
   founded: 2015,
   /** Founder (owner supplied): used for article bylines and Person schema. Facts only, no invented bio. */
   founder: {
