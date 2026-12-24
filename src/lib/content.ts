@@ -1344,7 +1344,7 @@ export const offSeasonRoofing: ContentDoc = {
   intro:
     "When the weather is quiet, many roofing calendars go quiet too. It does not have to happen: some of our strongest roofing campaigns ran between October and February. Here is what works when there is no storm to ride.",
   published: "2026-11-24",
-  updated: "2026-11-24",
+  updated: "2026-12-24",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Roofing Marketing in the Off-Season", path: "/blog/roofing-marketing-off-season" },
@@ -1385,6 +1385,22 @@ export const offSeasonRoofing: ContentDoc = {
       ],
     },
 
+    { type: "h2", id: "sell-winter", text: "How to sell roofs in the winter" },
+    {
+      type: "p",
+      text: "Winter buyers are planners, not emergencies, so the sale is about timing and cost rather than urgency. What helps them say yes:",
+    },
+    {
+      type: "ul",
+      items: [
+        "**Inspect now, schedule the install.** Book the inspection and estimate while the homeowner is thinking about it, then agree an install date that suits your crews and the weather in your area.",
+        "**Answer the cold weather question.** Homeowners often ask whether a roof can go on in winter. Explain how your crews handle cold days and what the shingle maker's instructions say, so the question does not stall the deal.",
+        "**Make the payment easy.** Financing, where your lender allows it, turns a large winter bill into a monthly figure.",
+        "**Give a reason to sign before spring.** Real reasons only: open dates on your calendar before the spring rush, or a seasonal offer you actually run.",
+        "**Follow up for longer.** Winter leads take more touches. Keep text and email follow-up running for weeks, not days.",
+      ],
+    },
+
     { type: "h2", id: "budget", text: "Should you cut your ad budget in winter?" },
     {
       type: "p",
@@ -1402,6 +1418,7 @@ export const offSeasonRoofing: ContentDoc = {
     { q: "Do roofing ads work in winter?", a: "Yes. Some of our strongest roofing campaigns ran in the off-season: 1,865 leads at $5.24 from October to January, and 1,480 leads at $4.77 from October to February." },
     { q: "Should roofers stop advertising when it is slow?", a: "Not automatically. Fewer competitors advertise in quiet months, so a strong replacement offer can keep costs low. Pause only when your crews are fully booked." },
     { q: "What is the best offer for off-season roofing leads?", a: "A replacement offer that answers the cost objection, such as financing. A $0-down, 0%-for-12-months offer produced 686 leads in 8 days for a Texas roofer. Financing offers need the lender's terms and disclosures." },
+    { q: "How do you sell roofs in the winter?", a: "Book the inspection and estimate now and agree an install date that suits the weather, answer the cold weather question openly, offer financing where your lender allows it, give a real reason to sign before the spring rush and keep following up for weeks." },
     { q: "Can a roofer close jobs in December and January?", a: "Yes. A Dallas roofer in our case studies closed $18,000 in the last two weeks of December and $75,600 in January, part of $127,500 and 34 installs in about 60 days." },
   ],
   related: [
@@ -1542,6 +1559,7 @@ export const startRoofingCompany: ContentDoc = {
     { q: "Should I start with residential or commercial roofing?", a: "Most new roofing companies start with residential repair and replacement, which needs less equipment and has shorter sales cycles. Commercial work usually comes later." },
   ],
   related: [
+    { href: "/blog/roofing-marketing-plan", label: "Roofing marketing plan: 12-month template" },
     { href: "/blog/how-to-grow-a-roofing-business", label: "How to grow a roofing business" },
     { href: "/blog/how-to-get-roofing-leads", label: "How to get roofing leads" },
     { href: "/blog/free-roofing-leads", label: "Free roofing leads" },

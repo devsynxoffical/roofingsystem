@@ -191,6 +191,7 @@ export const tampa = city({
     { q: "Can you target only part of Tampa Bay?", a: "Yes. We target by ZIP code, city or radius, so you can run Tampa and Brandon only, or add Pinellas and Pasco County areas if your crews cover them." },
   ],
   related: [
+    { href: "/roofing-leads/fort-lauderdale-fl", label: "Roofing leads in Fort Lauderdale", text: "Broward County" },
     { href: "/roofing-leads-florida", label: "Roofing leads in Florida", text: "The Florida hub" },
     { href: "/roofing-leads/orlando-fl", label: "Roofing leads in Orlando", text: "Central Florida" },
     { href: "/verified-roofing-leads", label: "Verified roofing leads", text: "How verification works" },
@@ -302,6 +303,7 @@ export const orlando = city({
     { q: "Are Orlando roofing leads exclusive?", a: "Yes. The ads run under your company name, so every lead is a homeowner contacting your company only." },
   ],
   related: [
+    { href: "/roofing-leads/fort-lauderdale-fl", label: "Roofing leads in Fort Lauderdale", text: "Broward County" },
     { href: "/roofing-leads-florida", label: "Roofing leads in Florida", text: "The Florida hub" },
     { href: "/roofing-leads/tampa-fl", label: "Roofing leads in Tampa", text: "Tampa Bay" },
     { href: "/roof-repair-leads", label: "Roof repair leads", text: "Repair offers" },
@@ -317,9 +319,9 @@ export const fortLauderdale = city({
   stateHub: FL,
   county: "Broward",
   geo: "1224000",
-  title: "Roofing Leads in Fort Lauderdale, FL: Exclusive Leads",
+  title: "Roofing Leads in Fort Lauderdale and Broward County, FL",
   description:
-    "Exclusive roofing leads for Fort Lauderdale roofers: Broward County storm and flood data, older homes, hurricane code rules and Florida campaign results.",
+    "Roofing lead generation for Fort Lauderdale and Broward County roofers: exclusive verified leads, hurricane season timing, storm data and Florida results.",
   intro:
     "Fort Lauderdale roofers get exclusive homeowner leads from ads under their own brand, verified by a one-time code and followed up within minutes. We have not published a Fort Lauderdale-only campaign yet, so this page uses our Florida results, including 295 verified leads across Miami, Tampa and Orlando, plus Broward County storm and housing data.",
   heroPoints: ["Two in three homes built before 1980", "Built for the High Velocity Hurricane Zone", "Honest proof: Florida results, clearly labeled"],
@@ -362,8 +364,8 @@ export const fortLauderdale = city({
     { title: "Report every week", text: "Cost per lead, inspections booked and signed jobs, reviewed weekly." },
   ],
   answer: {
-    q: "How do roofers get exclusive roofing leads in Fort Lauderdale?",
-    a: "Fort Lauderdale roofers get exclusive roofing leads by running ads under their own company name to homeowners in the Broward ZIP codes they serve, verifying each number and calling within minutes. We have no Fort Lauderdale-only case study yet. A published Florida campaign produced 295 verified leads across Miami, Tampa and Orlando.",
+    q: "How does roofing lead generation work in Fort Lauderdale?",
+    a: "Roofing lead generation in Fort Lauderdale means running Facebook and Instagram ads under your own company name to homeowners in the Broward ZIP codes you serve, verifying each phone number with a one-time code and calling within minutes. Every lead is yours alone. Our closest published proof is 295 verified Florida leads across Miami, Tampa and Orlando.",
   },
   guide: [
     {
@@ -391,6 +393,14 @@ export const fortLauderdale = city({
       ],
     },
     {
+      id: "season",
+      title: "When to run roofing ads in Fort Lauderdale",
+      body: [
+        "Demand in Broward follows the weather. The Atlantic hurricane season runs from 1 June to 30 November, and NOAA records show tropical storm conditions in coastal Broward County in 2022 and 2024. That gives three windows for a campaign:",
+        "**Before the season (spring).** Pre-season inspection and replacement offers for homeowners who want an older roof sorted before June. **After a storm.** Inspection offers launched within a day of a named storm or severe wind, while homeowners are checking for damage: [storm damage leads](/storm-damage-leads). **The rest of the year.** Replacement and financing offers for the many homes built before 1980, which do not depend on a storm at all: [winter and off-season roofing marketing](/blog/roofing-marketing-off-season).",
+      ],
+    },
+    {
       id: "nearby",
       title: "Areas near Fort Lauderdale we target",
       body: [
@@ -404,6 +414,7 @@ export const fortLauderdale = city({
     { q: "Why do so many Fort Lauderdale homes need new roofs?", a: "About 66.3% of homes in Fort Lauderdale were built before 1980, according to the Census Bureau's 2019 to 2023 American Community Survey, so many roofs are old or have already been replaced once." },
     { q: "What is the High Velocity Hurricane Zone?", a: "It is the part of the Florida Building Code that covers Broward and Miami-Dade counties, with stricter requirements for roofing products and installation than the rest of Florida." },
     { q: "How much do roofing leads cost in Fort Lauderdale?", a: "We have no Fort Lauderdale figure yet. Our published Florida campaigns produced verified leads at $19.50 and $22.58 each." },
+    { q: "When is the best time to run roofing ads in Fort Lauderdale?", a: "Spring, before the hurricane season starts on 1 June, suits inspection and replacement offers. Right after a storm suits inspection offers. Replacement and financing offers work all year because so many Fort Lauderdale homes were built before 1980." },
     { q: "Are Fort Lauderdale roofing leads exclusive?", a: "Yes. The campaign runs under your company name, so every lead is contacting your company only." },
   ],
   related: [
@@ -511,6 +522,7 @@ export const jacksonville = city({
     { q: "Are Jacksonville roofing leads exclusive?", a: "Yes. Campaigns run under your company name, so every lead is contacting your company only." },
   ],
   related: [
+    { href: "/roofing-leads/fort-lauderdale-fl", label: "Roofing leads in Fort Lauderdale", text: "Broward County" },
     { href: "/roofing-leads-florida", label: "Roofing leads in Florida", text: "The Florida hub" },
     { href: "/roofing-leads/orlando-fl", label: "Roofing leads in Orlando", text: "Central Florida" },
     { href: "/roof-replacement-leads", label: "Roof replacement leads", text: "Offers for owners" },

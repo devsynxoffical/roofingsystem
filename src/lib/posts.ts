@@ -13,15 +13,15 @@ const roofingMarketingPlan: ContentDoc = {
   slug: "roofing-marketing-plan",
   path: "/blog/roofing-marketing-plan",
   kind: "article",
-  title: "Roofing Marketing Plan: A Simple 12-Month Template",
+  title: "Roofing Marketing Plan: A 12-Month Template for 2026",
   description:
-    "A roofing marketing plan you can copy: goals, budget maths, channels and a 12-month calendar by season, with real numbers from published roofing campaigns.",
+    "A roofing marketing plan template for 2026: goals, budget maths, channels, a 12-month calendar and a commercial version, with real campaign numbers.",
   eyebrow: "Roofing marketing plan",
   h1: "Roofing Marketing Plan: A Simple 12-Month Template for a Roofing Company",
   intro:
     "Most roofing companies market in bursts: a push after a storm, then nothing until the phone goes quiet. A written marketing plan fixes that. This template fits on one page, works backwards from the jobs you want, and uses real numbers from published roofing campaigns where a number is needed.",
   published: "2026-11-30",
-  updated: "2026-11-30",
+  updated: "2026-12-24",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Roofing Marketing Plan", path: "/blog/roofing-marketing-plan" },
@@ -149,6 +149,28 @@ const roofingMarketingPlan: ContentDoc = {
         ["Owner", "One named person responsible for each line"],
       ],
     },
+
+    { type: "h2", id: "commercial", text: "Commercial roofing marketing plan: what changes" },
+    {
+      type: "p",
+      text: "The same one-page template works for commercial roofing, but four lines change because the buyer is a business, not a homeowner.",
+    },
+    {
+      type: "table",
+      caption: "How to fill in the template for a commercial roofing company.",
+      head: ["Section", "Residential plan", "Commercial plan"],
+      rows: [
+        ["Customer", "Homeowners in your ZIP codes", "Property managers, facility managers, building owners and associations"],
+        ["Goal", "Jobs and revenue per quarter", "Jobs plus maintenance agreements, which bring repeat work"],
+        ["Channels", "Facebook and Instagram ads, Google Ads, Google Business Profile", "Direct outreach and email to named buyers, Google search, LinkedIn, referrals from general contractors"],
+        ["Calendar", "Seasonal offers and storms", "Buyers' budget cycles and planned maintenance, plus storm response"],
+        ["Tracking", "Leads, inspections, signed jobs", "Bids sent, bids won, contract value and renewals"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Commercial sales cycles are longer and involve more people, so plan for follow-up over months and keep a list of every building you have quoted. See [commercial roofing leads](/commercial-roofing-leads) for how we approach that market.",
+    },
   ],
   faqs: [
     {
@@ -166,6 +188,10 @@ const roofingMarketingPlan: ContentDoc = {
     {
       q: "What are the best roofing marketing strategies?",
       a: "The ones you run consistently and can measure. For most roofing companies that means one paid channel such as Facebook and Instagram ads or Google Ads, a complete Google Business Profile, a steady flow of reviews, and fast follow-up on every lead.",
+    },
+    {
+      q: "Is there a commercial roofing marketing plan template?",
+      a: "Yes. Use the same one-page template, but write property managers, facility managers and building owners as the customer, add maintenance agreements to the goal, use direct outreach, email, Google search and contractor referrals as channels, and track bids sent, bids won and contract value.",
     },
     {
       q: "Should roofers keep marketing in the off-season?",
@@ -481,6 +507,7 @@ const stormSeasonByCity: ContentDoc = {
     },
   ],
   related: [
+    { href: "/blog/roofing-marketing-off-season", label: "Winter and off-season roofing marketing" },
     { href: "/storm-damage-leads", label: "Storm damage roofing leads" },
     { href: "/roofing-leads", label: "Roofing leads by market" },
     { href: "/exclusive-roofing-leads", label: "Exclusive roofing leads" },

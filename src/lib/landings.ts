@@ -886,6 +886,7 @@ export const replacementLeads: LandingDoc = {
     { q: "Who is this for?", a: "Roofing companies doing $1M+ a year that want more high-value replacement projects." },
   ],
   related: [
+    { href: "/blog/roofing-marketing-off-season", label: "Off-season roofing marketing", text: "Replacement leads in winter" },
     { href: "/roofing-leads-texas", label: "Roofing leads in Texas", text: "Texas campaigns and results" },
     { href: "/roofing-ad-creatives", label: "Roofing ad creatives", text: "Offers and creative that convert" },
     { href: "/roofing-crm-automation", label: "Roofing CRM automation", text: "Follow-up for long decisions" },
@@ -1413,6 +1414,7 @@ export const commercialLeads: LandingDoc = {
     { q: "How long does it take to close a commercial roofing lead?", a: "Often several weeks or months, because budgets, approvals and site visits are involved. A structured follow-up process keeps you in the running." },
   ],
   related: [
+    { href: "/blog/roofing-marketing-plan", label: "Roofing marketing plan", text: "Includes a commercial version" },
     { href: "/roofing-marketing", label: "Roofing marketing", text: "The full system" },
     { href: "/verified-roofing-leads", label: "Verified roofing leads", text: "Qualification before the call" },
     { href: "/roofing-crm-automation", label: "Roofing CRM", text: "Follow-up for long decisions" },
