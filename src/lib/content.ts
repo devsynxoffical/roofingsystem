@@ -888,6 +888,7 @@ export const howToGetRoofingLeads: ContentDoc = {
     { q: "How fast can I get roofing leads?", a: "Paid ads can produce leads within days; one of our campaigns produced 25 leads on its first day. Free methods take weeks to months." },
   ],
   related: [
+    { href: "/blog/digital-marketing-for-roofing-companies", label: "Digital marketing for roofing companies" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation system" },
     { href: "/blog/roofing-advertising-ideas", label: "Roofing advertising ideas" },
     { href: "/blog/roofing-facebook-ads-cost-per-lead", label: "Roofing Facebook ads cost per lead" },
@@ -1031,6 +1032,7 @@ export const roofingAdvertisingIdeas: ContentDoc = {
     { q: "How do I know if a roofing ad is working?", a: "Track click-through rate, cost per lead and, most importantly, cost per booked inspection and signed job." },
   ],
   related: [
+    { href: "/blog/digital-marketing-for-roofing-companies", label: "Digital marketing for roofing companies" },
     { href: "/roofing-ad-creatives", label: "Roofing ads and creatives" },
     { href: "/blog/how-to-get-roofing-leads", label: "How to get roofing leads" },
     { href: "/instagram-ads-for-roofers", label: "Instagram ads for roofers" },
@@ -1422,6 +1424,7 @@ export const offSeasonRoofing: ContentDoc = {
     { q: "Can a roofer close jobs in December and January?", a: "Yes. A Dallas roofer in our case studies closed $18,000 in the last two weeks of December and $75,600 in January, part of $127,500 and 34 installs in about 60 days." },
   ],
   related: [
+    { href: "/blog/digital-marketing-for-roofing-companies", label: "Digital marketing for roofing companies" },
     { href: "/roof-replacement-leads", label: "Roof replacement leads" },
     { href: "/storm-damage-leads", label: "Storm damage leads" },
     { href: "/roofing-crm-automation", label: "Roofing CRM automation" },
