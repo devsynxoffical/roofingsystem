@@ -212,7 +212,7 @@ const socialMediaMarketing: ContentDoc = {
   slug: "social-media-marketing-for-roofers",
   path: "/blog/social-media-marketing-for-roofers",
   kind: "article",
-  title: "Social Media Marketing for Roofers: What to Post and Run",
+  title: "Social Media Marketing for Roofers and Roofing Companies",
   description:
     "Social media marketing for roofers: which platforms matter, 10 post ideas, a weekly plan and what paid social costs, with real roofing campaign numbers.",
   eyebrow: "Social media marketing for roofers",
@@ -220,14 +220,14 @@ const socialMediaMarketing: ContentDoc = {
   intro:
     "Social media does two different jobs for a roofing company. Free posts build trust with people who already know you. Paid ads reach homeowners who have never heard of you. This guide covers both, with post ideas you can use this week and real numbers from roofing ad campaigns.",
   published: "2026-11-29",
-  updated: "2026-12-18",
+  updated: "2026-12-25",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Social Media Marketing for Roofers", path: "/blog/social-media-marketing-for-roofers" },
   ],
   ctaTitle: "Want social media to bring booked inspections, not just likes?",
   shortAnswer:
-    "Social media marketing for roofers works best as two tracks: regular posts of real jobs, reviews and crews to build trust, and paid Facebook and Instagram ads to reach new homeowners. Across our 18 published roofing campaigns, paid social leads cost between $3.75 and $24 each, with a median of $13.40.",
+    "Social media marketing for roofers and roofing companies works best as two tracks: regular posts of real jobs, reviews and crews to build trust, and paid Facebook and Instagram ads to reach new homeowners. Across our 18 published roofing campaigns, paid social leads cost $3.75 to $24 each, with a median of $13.40.",
   blocks: [
     { type: "h2", id: "organic-vs-paid", text: "Organic posts vs paid social ads for roofers" },
     {
@@ -353,6 +353,10 @@ const socialMediaMarketing: ContentDoc = {
     },
   ],
   faqs: [
+    {
+      q: "What is social media marketing for roofing companies?",
+      a: "It is using Facebook, Instagram and other platforms to win roofing jobs: posting real jobs, crews and reviews so homeowners trust you, and running paid ads that reach homeowners in your service area who have never heard of you. Both should lead to booked inspections, not just likes.",
+    },
     {
       q: "Does social media marketing work for roofers?",
       a: "Yes, in two ways. Regular posts of real jobs and reviews build trust with people who already know your company. Paid Facebook and Instagram ads reach new homeowners in your service area and produce leads within days.",

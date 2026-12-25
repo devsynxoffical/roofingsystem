@@ -908,14 +908,14 @@ export const roofingAdvertisingIdeas: ContentDoc = {
   intro:
     "Most roofing ads look the same: a stock photo and \"free inspection\". These ideas are built to stand out, and several come straight from campaigns we've run, with the numbers linked.",
   published: "2026-11-20",
-  updated: "2026-12-18",
+  updated: "2026-12-25",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Roofing Advertising Ideas", path: "/blog/roofing-advertising-ideas" },
   ],
   ctaTitle: "Want these ideas built and run for you?",
   shortAnswer:
-    "The roofing advertising ideas that work best lead with a specific offer (such as financing), use real job footage instead of stock photos, build on your reviews, and send every click to a matching landing page with fast follow-up.",
+    "The roofing advertising ideas that work best lead with a specific offer such as financing, use real job footage instead of stock photos, build on your reviews, retarget people who visited, and send every click to a matching landing page with follow-up within minutes. Judge each roofing ad by cost per signed job.",
   blocks: [
     {
       type: "p",
@@ -986,6 +986,18 @@ export const roofingAdvertisingIdeas: ContentDoc = {
         "**Exclude people who already booked** so you do not pay to reach your own customers.",
       ],
     },
+    { type: "h2", id: "examples", text: "Roofing ad examples from real campaigns" },
+    {
+      type: "table",
+      caption: "Ads from published roofing campaigns. Each links to the case study with its full numbers.",
+      head: ["Ad", "What it offered", "Result"],
+      rows: [
+        ["[Texas financing ad](/case-studies/texas-roofer-686-leads-8-days-0-down-offer)", "$0 down and 0% interest on a new roof", "686 homeowner leads in 8 days at $5.31 each"],
+        ["[Texas landing page campaign](/case-studies/texas-850-roofing-leads-8-days-7-60)", "One offer sent to a matching landing page", "850 leads in 8 days at $7.60 each, 3.79% click-through rate"],
+        ["[Dallas authority ads](/case-studies/dallas-roofer-127500-closed-34-installs)", "Ads built on the company's strong Google reviews", "$127,500 closed and 34 installs in about 60 days"],
+      ],
+    },
+
     { type: "h2", id: "cost", text: "How much does roofing advertising cost?" },
     {
       type: "p",
@@ -1029,6 +1041,7 @@ export const roofingAdvertisingIdeas: ContentDoc = {
     { q: "Should roofing ads use video?", a: "Yes, short vertical video works well on Instagram Reels, Facebook and TikTok. Real crews, before-and-after footage and owner-to-camera clips perform better than stock imagery." },
     { q: "How much does roofing advertising cost?", a: "You set the budget. Across 18 published roofing campaigns on Facebook and Instagram, our cost per lead ranged from $3.75 to $24, with a median of $13.40, depending on the market, the offer and whether phone numbers are verified." },
     { q: "What should a roofing ad say?", a: "One clear offer, who it is for and what happens next. Speak to what homeowners worry about, such as cost, mess or being upsold, and show a real crew, roof or review instead of stock images." },
+    { q: "What are good roofing ad examples?", a: "A financing offer such as $0 down and 0% interest, which brought a Texas roofer 686 leads in 8 days; a single offer sent to a matching landing page, which brought 850 leads in 8 days; and ads built on strong local reviews, which helped a Dallas roofer close $127,500." },
     { q: "How do I know if a roofing ad is working?", a: "Track click-through rate, cost per lead and, most importantly, cost per booked inspection and signed job." },
   ],
   related: [
@@ -1700,22 +1713,22 @@ export const marketingIdeas: ContentDoc = {
   slug: "roofing-marketing-ideas",
   path: "/blog/roofing-marketing-ideas",
   kind: "article",
-  title: "Roofing Marketing Ideas: How to Market a Roofing Company",
+  title: "Roofing Marketing Ideas: 15 Ways to Market a Roofing Company",
   description:
-    "Roofing marketing ideas and strategies for 2026: reviews, referrals, Google Business Profile, partnerships, retargeting, old estimates and paid ads.",
+    "15 roofing marketing ideas for 2026 and how to market a roofing company step by step: reviews, referrals, content, commercial work, paid ads and follow-up.",
   eyebrow: "Roofing marketing ideas",
   h1: "15 Roofing Marketing Ideas and Strategies That Bring In Jobs",
   intro:
     "Good roofing marketing is not one big campaign. It is a set of habits and channels that keep homeowners finding and choosing you all year. These ideas go beyond ads; for ad-specific ideas, see our roofing advertising ideas.",
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: "2026-12-25",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Roofing Marketing Ideas", path: "/blog/roofing-marketing-ideas" },
   ],
   ctaTitle: "Want these ideas turned into a system?",
   shortAnswer:
-    "The roofing marketing strategies that work best combine a strong Google Business Profile and reviews, referrals and local partners, a fast website with a page for every service, paid ads with a specific offer, and fast follow-up on every lead, including old estimates. Measure each by cost per signed job.",
+    "The best roofing marketing ideas are reviews after every job, referrals and local partners, a complete Google Business Profile, a page for every service, paid ads with a specific offer, and follow-up within minutes, including old estimates. Pick a few you can run every week and measure each by cost per signed job.",
   blocks: [
     {
       type: "p",
@@ -1764,6 +1777,40 @@ export const marketingIdeas: ContentDoc = {
       ],
     },
 
+    { type: "h2", id: "how-to-market", text: "How to market a roofing company, step by step" },
+    {
+      type: "ol",
+      items: [
+        "**Set the goal in jobs.** Decide how many signed jobs you want each month and which job types. The [roofing marketing plan](/blog/roofing-marketing-plan) template works it back to leads and budget.",
+        "**Fix the basics first.** A complete Google Business Profile, a review request after every job and a website with a page for each service.",
+        "**Add one paid channel.** Facebook and Instagram ads with one clear offer, or Google Ads if most of your work is urgent repairs. See [Facebook ads vs Google Ads for roofers](/facebook-ads-vs-google-ads-for-roofers).",
+        "**Send ads to a matching page.** One offer per [landing page](/roofing-landing-pages), with proof near the form.",
+        "**Answer every lead in minutes.** Text and email follow-up and a CRM that tracks each lead to a signed job.",
+        "**Measure and repeat.** Every month, compare channels on cost per booked inspection and per signed job, and move budget to what works.",
+      ],
+    },
+
+    { type: "h2", id: "content", text: "Content and social media marketing for roofing companies" },
+    {
+      type: "p",
+      text: "Content gives homeowners a reason to trust you before they call: answers to cost and insurance questions, before and after videos and reviews from your own jobs. Posting real work regularly on Facebook and Instagram keeps you in front of past customers and their neighbors. Our guide to [social media marketing for roofers](/blog/social-media-marketing-for-roofers) has 10 post ideas and a weekly plan, and [hail and storm season by city](/blog/roofing-storm-season-by-city) shows when to time storm content.",
+    },
+
+    { type: "h2", id: "commercial", text: "Commercial roofing marketing ideas" },
+    {
+      type: "ul",
+      items: [
+        "**Build a list of buildings and buyers.** Property managers, facility managers, associations and owners in your area.",
+        "**Offer maintenance agreements.** Planned inspections bring repeat work and put you first in line for replacements.",
+        "**Work with general contractors.** Many commercial jobs come through them.",
+        "**Follow up for months.** Commercial decisions involve several people and budget cycles.",
+      ],
+    },
+    {
+      type: "p",
+      text: "See [commercial roofing leads](/commercial-roofing-leads) and the commercial version of the [roofing marketing plan](/blog/roofing-marketing-plan#commercial).",
+    },
+
     { type: "h2", id: "strategy", text: "Turning ideas into a roofing marketing strategy" },
     {
       type: "p",
@@ -1774,6 +1821,9 @@ export const marketingIdeas: ContentDoc = {
     { q: "What are the best roofing marketing ideas?", a: "Reviews after every job, a referral program, a complete Google Business Profile, a page for every service, local partners, paid ads with a specific offer, retargeting and follow-up on old estimates." },
     { q: "What is a good roofing marketing strategy?", a: "Combine a few channels you can run every week, respond to leads in minutes, and measure each channel by cost per signed job." },
     { q: "How do roofers get more reviews?", a: "Ask every happy customer the same day the job is finished and send a direct link to your Google review page." },
+    { q: "How do you market a roofing company?", a: "Set a goal in signed jobs, fix the basics (Google Business Profile, reviews, a page for each service), add one paid channel with a clear offer, send ads to a matching landing page, answer every lead within minutes and compare channels each month by cost per signed job." },
+    { q: "What is content marketing for roofing companies?", a: "Publishing useful material homeowners look for before they hire a roofer: answers about cost, materials and insurance, before and after videos of real jobs, and reviews. It builds trust and supports SEO and social media." },
+    { q: "How is commercial roofing marketing different?", a: "The buyer is a business. Commercial roofers build lists of property and facility managers, offer maintenance agreements, work with general contractors and follow up over months, rather than running homeowner offers." },
     { q: "What is the fastest roofing marketing?", a: "Paid ads with a clear offer usually bring leads fastest. Reviews, referrals and SEO build more slowly but lower costs over time." },
   ],
   related: [

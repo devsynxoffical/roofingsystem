@@ -169,6 +169,7 @@ export const instagramAds: LandingDoc = {
     { q: "What targeting works for roofing ads on Instagram?", a: "Target the ZIP codes, counties or radius you serve, then let a clear offer and real-job video find the right homeowners inside that area. Your past customer and estimate lists can also seed audiences of similar homeowners." },
     { q: "Should I use Instagram lead forms or a landing page?", a: "Instant forms usually bring more leads at a lower cost, while a landing page with qualifying questions and phone verification usually brings stronger leads. Many roofers test both and judge them on booked inspections." },
     { q: "Do Instagram Reels ads work for roofers?", a: "Yes. Reels give vertical video the full screen, which suits crew footage, drone shots, before and after reveals and the owner explaining the offer. They run in the same Meta campaign as Facebook and Stories placements." },
+    { q: "Are Instagram ads the same as social media marketing for roofers?", a: "No. Instagram ads are paid placements that reach homeowners who do not follow you, and this page covers them. Social media marketing also includes free posts, reviews and a weekly posting routine, which our guide to social media marketing for roofers covers." },
     { q: "How fast do Instagram ads produce roofing leads?", a: "Campaigns usually produce leads in the first days. In our case studies: 25 leads on day one, and 686 leads in the first 8 days. Results vary by market, offer and follow-up." },
   ],
   related: [
