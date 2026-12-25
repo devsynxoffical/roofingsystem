@@ -1205,25 +1205,69 @@ export const digitalMarketingRoofing: ContentDoc = {
   kind: "article",
   title: "Digital Marketing for Roofers and Roofing Companies (2026)",
   description:
-    "Digital marketing for roofing companies in 2026: which channels bring roofing leads, what each costs, and how to measure it, with real campaign numbers.",
+    "Digital marketing for roofers and roofing companies: the services we run, our 90-day process, real campaign results and costs, and where to start.",
   eyebrow: "Digital marketing for roofers",
   h1: "Digital Marketing for Roofers and Roofing Companies: What Works in 2026",
   intro:
     "Roofers hear a lot of advice about digital marketing. This guide compares the channels that actually bring roofing leads, what each one costs, and how to tell whether it is working, using numbers from roofing campaigns we have run.",
   published: "2026-11-24",
-  updated: "2026-12-18",
+  updated: "2026-12-25",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Digital Marketing for Roofing Companies", path: "/blog/digital-marketing-for-roofing-companies" },
   ],
   ctaTitle: "Want a digital marketing plan for your roofing company?",
   shortAnswer:
-    "Digital marketing for roofing companies works best as one system: paid social or search ads that reach homeowners in your area, a landing page that matches the ad, phone verification, instant follow-up and a CRM that tracks every lead to a signed job. Reviews and a strong Google Business Profile support it.",
+    "Digital marketing for roofers works best as one system: Facebook, Instagram or Google ads that reach homeowners in your area, a landing page that matches the ad, phone verification, follow-up within minutes and a CRM that tracks every lead to a signed job. Our published campaigns produced roofing leads at $3.75 to $24 each.",
   blocks: [
+    { type: "h2", id: "services", text: "Our digital marketing services for roofers" },
     {
-      type: "p",
-      text: "Want it done for you? See our [digital marketing services for roofers](/digital-marketing-for-roofers): the channels, real costs and the 90-day launch plan.",
+      type: "table",
+      caption: "What we run for roofing companies. Each part is explained on its own page.",
+      head: ["Service", "What you get", "Details"],
+      rows: [
+        ["Facebook and Instagram ads", "Campaigns under your company name with offers and video from your real jobs", "[Facebook ads for roofers](/facebook-ads-for-roofers)"],
+        ["Google Ads", "Search campaigns on urgent repair and replacement searches in your area", "[Google Ads for roofers](/google-ads-for-roofers)"],
+        ["Landing pages", "One page per offer with proof near the form and tap-to-call", "[Roofing landing pages](/roofing-landing-pages)"],
+        ["Lead verification", "Phone numbers checked with a one-time code before they reach your team", "[Verified roofing leads](/verified-roofing-leads)"],
+        ["Follow-up and CRM", "Text and email within minutes and a pipeline to the signed job", "[Roofing CRM automation](/roofing-crm-automation)"],
+        ["SEO and Google Business Profile", "Service and city pages, reviews and a complete profile", "[Roofing SEO](/roofing-seo)"],
+      ],
     },
+
+    { type: "h2", id: "results", text: "Digital marketing results for roofing companies" },
+    {
+      type: "table",
+      caption: "Published roofing campaigns. Each line links to the full case study with its numbers.",
+      head: ["Campaign", "Result"],
+      rows: [
+        ["[Texas roofer, $0-down financing offer](/case-studies/texas-roofer-686-leads-8-days-0-down-offer)", "686 homeowner leads in 8 days at $5.31 each"],
+        ["[Texas roofer, landing page campaign](/case-studies/texas-850-roofing-leads-8-days-7-60)", "850 leads in 8 days at $7.60 each"],
+        ["[Off-season campaign](/case-studies/1480-roofing-leads-4-77-cpl)", "1,480 roofing leads at $4.77 each"],
+        ["[Florida, Miami, Tampa and Orlando](/case-studies/florida-295-verified-roofing-leads-miami-tampa-orlando)", "295 phone-verified leads"],
+        ["[Dallas roofer](/case-studies/dallas-roofer-127500-closed-34-installs)", "$127,500 closed and 34 installs in about 60 days"],
+        ["[Florida roofing company](/case-studies/florida-roofer-111k-31-days)", "$111,200 in won revenue in 31 days, tracked in the CRM"],
+      ],
+    },
+
+    { type: "h2", id: "process", text: "How we run digital marketing for a roofing company" },
+    {
+      type: "ol",
+      items: [
+        "**Days 1 to 7: market and offer.** Your service area, current lead sources and the jobs you want more of, then one offer homeowners act on.",
+        "**Days 8 to 14: build.** Ad creative from your real jobs, a landing page for the offer, phone verification and follow-up texts and emails.",
+        "**Days 15 to 30: launch.** Facebook and Instagram first, Google Ads on urgent searches if they fit. Every lead gets a reply within minutes.",
+        "**Days 31 to 60: improve.** Weekly reviews of cost per lead, booked inspections and close rate; budget moves to what books.",
+        "**Days 31 to 90: free channels.** Google Business Profile, review requests and SEO pages for your main services and cities.",
+        "**Day 90: review.** Signed jobs and revenue against the goal, then the plan for the next quarter. The full plan is on [digital marketing services for roofers](/digital-marketing-for-roofers).",
+      ],
+    },
+    {
+      type: "callout",
+      title: "Want this run for your roofing company?",
+      text: "Tell us your service area and the jobs you want more of, and we will show you the plan, the offer and the budget we would start with. [Book a call](/contact) or message us on WhatsApp.",
+    },
+
     { type: "h2", id: "what-it-includes", text: "What digital marketing for roofers includes" },
     {
       type: "ul",
@@ -1321,6 +1365,8 @@ export const digitalMarketingRoofing: ContentDoc = {
     { q: "Is Facebook or Google better for roofing companies?", a: "Google catches people already searching, while Facebook reaches homeowners earlier and often at a lower cost per lead. Many roofing companies use both: Facebook for volume and Google for urgent repairs." },
     { q: "How do I know if my roofing marketing is working?", a: "Track cost per booked inspection and cost per signed job, not just cost per lead, and tag every lead with its source in your CRM so you can see which channel produced the revenue." },
     { q: "What does a digital marketing agency for roofers do?", a: "It runs the parts of your marketing that bring in and convert leads: paid ads on Facebook, Instagram or Google, landing pages, SEO, review requests and follow-up through a CRM. Ask who owns the ad account and data, and which real roofing results the agency can show with numbers." },
+    { q: "How long does digital marketing take to work for roofers?", a: "Paid ads can bring leads within days of launch: one Texas campaign produced 686 leads in its first 8 days. SEO and Google Business Profile work take months to build, which is why our plan launches ads in the first 30 days and builds the free channels over 90 days." },
+    { q: "What results can a roofing company expect from digital marketing?", a: "It depends on the market, offer and follow-up. Our published roofing campaigns produced leads at $3.75 to $24 each, and one Dallas roofer closed $127,500 across 34 installs in about 60 days. We judge every campaign on cost per signed job." },
     { q: "Is SEO or paid ads better for a roofing company?", a: "Paid ads bring leads within days but stop when you stop paying. SEO takes months but keeps bringing traffic once your pages rank. Most growing roofing companies use paid ads for leads now and build SEO for the long run." },
   ],
   related: [
