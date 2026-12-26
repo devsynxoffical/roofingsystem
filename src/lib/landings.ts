@@ -686,6 +686,7 @@ export const verifiedLeads: LandingDoc = {
   related: [
     { href: "/exclusive-roofing-leads", label: "Exclusive roofing leads", text: "Leads that go to your company only" },
     { href: "/roofing-crm-automation", label: "Roofing CRM automation", text: "What happens after verification" },
+    { href: "/blog/roofing-lead-follow-up", label: "Roofing lead follow-up", text: "Best practices after the lead arrives" },
     { href: "/roofing-leads-florida", label: "Roofing leads in Florida", text: "OTP-verified campaigns in Florida" },
     { href: "/blog/shared-vs-exclusive-roofing-leads", label: "Shared vs exclusive leads", text: "What you are really paying for" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation", text: "The full system you own" },
@@ -1519,6 +1520,7 @@ export const stormLeads: LandingDoc = {
   ],
   related: [
     { href: "/roofing-leads-texas", label: "Roofing leads in Texas", text: "Texas campaigns and results" },
+    { href: "/roofing-leads/miami-fl", label: "Roofing leads in Miami", text: "Hurricane season and spring storms" },
     { href: "/roofing-leads-florida", label: "Roofing leads in Florida", text: "Florida campaigns and results" },
     { href: "/blog/roofing-storm-season-by-city", label: "Storm season by city", text: "NOAA data for 16 markets" },
     { href: "/verified-roofing-leads", label: "Verified roofing leads", text: "OTP verification" },

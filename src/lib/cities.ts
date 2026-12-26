@@ -360,9 +360,9 @@ export const houston: LandingDoc = {
 export const miami: LandingDoc = {
   slug: "miami-fl",
   path: "/roofing-leads/miami-fl",
-  title: "Roofing Leads in Miami, FL: Exclusive Leads for Roofers",
+  title: "Roofing Leads in Miami, FL: Exclusive, Verified Leads",
   description:
-    "Exclusive, verified roofing leads for Miami roofers, from city-specific funnels that produced 295 verified leads across Miami, Tampa and Orlando.",
+    "Roofing leads in Miami for roofers: exclusive, phone-verified homeowner leads from a Miami funnel. Our Florida campaign produced 295 at $22.58 each.",
   eyebrow: "Roofing leads · Miami, FL",
   h1: "Roofing Leads in Miami: Exclusive, Verified Leads for Roofers",
   intro:
@@ -378,6 +378,10 @@ export const miami: LandingDoc = {
     { name: "Florida", path: "/roofing-leads-florida" },
     { name: "Miami", path: "/roofing-leads/miami-fl" },
   ],
+  answer: {
+    q: "How do Miami roofers get exclusive roofing leads?",
+    a: "Run a Miami-only campaign under your own company name, aimed at homeowners rather than renters, and verify every phone number with a one-time code. Our Florida campaign with separate funnels for Miami, Tampa and Orlando produced 295 verified leads at $22.58 each in 13 days.",
+  },
   stats: [
     { value: "295", label: "Verified leads across Miami, Tampa and Orlando", slug: "florida-295-verified-roofing-leads-miami-tampa-orlando" },
     { value: "30.7%", label: "Owner-occupied homes in the city of Miami (Census ACS)", href: "#market", source: "See data" },
@@ -440,6 +444,15 @@ export const miami: LandingDoc = {
       ],
     },
     {
+      id: "season",
+      title: "When to run roofing ads in Miami",
+      body: [
+        "**Before and during hurricane season.** The Atlantic hurricane season runs from 1 June to 30 November, so inspection and replacement offers do well in late spring, and storm inspection offers are ready to launch after a named storm.",
+        "**Spring storms.** In NOAA's 2021 to 2025 records for Miami-Dade County, hail was most common in April and May, alongside 43 thunderstorm wind reports ([NOAA Storm Events Database](" + NOAA + ")).",
+        "**The rest of the year.** Replacement and financing offers for older homes run year-round. Our [295 verified leads](/case-studies/florida-295-verified-roofing-leads-miami-tampa-orlando) came in February, outside storm season. See [roofing marketing in the off-season](/blog/roofing-marketing-off-season).",
+      ],
+    },
+    {
       id: "condo",
       title: "Condo and association roofing in Miami",
       body: [
@@ -466,6 +479,7 @@ export const miami: LandingDoc = {
     { q: "Do you have Miami results?", a: "Yes. A Florida campaign with separate funnels for Miami, Tampa and Orlando produced 295 verified leads at $22.58 each." },
     { q: "How do you avoid renter leads in Miami?", a: "With targeting and qualifying questions that focus on homeowners, since only about 30.7% of occupied homes in the city are owner-occupied." },
     { q: "When is storm season in Miami?", a: "The Atlantic hurricane season runs from 1 June to 30 November. NOAA records also show thunderstorm wind and spring hail in Miami-Dade County." },
+    { q: "When is the best time to run roofing ads in Miami?", a: "Late spring, before the 1 June start of hurricane season, and right after storms. Replacement and financing offers also work outside storm season: our 295 verified Florida leads came in February." },
     { q: "Can you run Spanish-language roofing ads in Miami?", a: "Yes, with follow-up in Spanish when your team serves Spanish-speaking homeowners." },
     { q: "How much do roofing leads cost in Miami?", a: "In our published campaign with separate funnels for Miami, Tampa and Orlando, verified leads cost $22.58 each: 295 leads from $6,662 of ad spend between 1 and 13 February 2026. Your cost depends on the offer, season and targeting." },
   ],
@@ -473,18 +487,19 @@ export const miami: LandingDoc = {
     { href: "/roofing-leads-florida", label: "Roofing leads in Florida", text: "The Florida hub, Tampa and Orlando" },
     { href: "/verified-roofing-leads", label: "Verified roofing leads", text: "How OTP verification works" },
     { href: "/commercial-roofing-leads", label: "Commercial roofing leads", text: "Associations and managers" },
+    { href: "/roofing-leads/fort-lauderdale-fl", label: "Roofing leads in Fort Lauderdale", text: "Broward County" },
     { href: "/roofing-leads", label: "All markets", text: "Roofing leads by market" },
   ],
-  updated: "2026-11-25",
+  updated: "2026-12-26",
   formTitle: "Get your free Miami market breakdown",
 };
 
 export const nashville: LandingDoc = {
   slug: "nashville-tn",
   path: "/roofing-leads/nashville-tn",
-  title: "Roofing Leads in Nashville, TN: Exclusive Leads for Roofers",
+  title: "Roofing Leads and Marketing in Nashville, TN for Roofers",
   description:
-    "Exclusive roofing leads for Nashville roofers: Davidson County storm and housing data, national campaign results and how we would run a Nashville campaign.",
+    "Roofing leads and marketing for Nashville roofing companies: exclusive leads, the ads and follow-up we run, Davidson County storm data and real costs.",
   eyebrow: "Roofing leads · Nashville, TN",
   h1: "Roofing Leads in Nashville: Exclusive Leads for Nashville Roofers",
   intro:
@@ -497,6 +512,10 @@ export const nashville: LandingDoc = {
     { name: "Roofing Leads", path: "/roofing-leads" },
     { name: "Nashville", path: "/roofing-leads/nashville-tn" },
   ],
+  answer: {
+    q: "How do Nashville roofers get more roofing leads?",
+    a: "Run Facebook and Instagram ads under your own company name, targeted to the Nashville areas your crews serve, with a wind or replacement offer, a matching landing page and follow-up within minutes. Every lead stays exclusive to you. Across our published campaigns, leads cost $3.75 to $24 each.",
+  },
   stats: [
     { value: "181", label: "Thunderstorm wind reports, Davidson County 2021 to 2025 (NOAA)", href: "#market", source: "See data" },
     { value: "53.0%", label: "Owner-occupied homes in Nashville (Census ACS)", href: "#market", source: "See data" },
@@ -559,6 +578,18 @@ export const nashville: LandingDoc = {
       ],
     },
     {
+      id: "marketing",
+      title: "Roofing marketing for Nashville roofing companies",
+      body: [
+        "If you are looking for a roofing marketing agency in Nashville, this is what we run for roofers in Middle Tennessee:",
+        "**Paid ads.** Facebook and Instagram campaigns under your company name, with offers built for Davidson County: wind damage inspections after storms and replacement with financing for owners. See [Facebook ads for roofers](/facebook-ads-for-roofers).",
+        "**Landing page and verification.** A Nashville page with your reviews and jobs, and phone verification so your team calls real homeowners. See [roofing landing pages](/roofing-landing-pages).",
+        "**Follow-up.** An instant text and email on every lead and a CRM pipeline to the signed job. See [roofing CRM automation](/roofing-crm-automation).",
+        "**Search.** Your Google Business Profile and pages for each service, so homeowners find you without ads. See [roofing SEO](/roofing-seo) and the full [roofing marketing](/roofing-marketing) service.",
+        "We have not published a Nashville campaign yet, so the results on this page are national and labeled that way.",
+      ],
+    },
+    {
       id: "offers",
       title: "Offers that fit Nashville",
       body: [
@@ -591,10 +622,11 @@ export const nashville: LandingDoc = {
   related: [
     { href: "/roofing-leads", label: "All markets", text: "Roofing leads by market" },
     { href: "/roofing-leads/dallas-tx", label: "Roofing leads in Dallas", text: "Our strongest city proof" },
+    { href: "/roofing-marketing", label: "Roofing marketing", text: "The full service for roofers" },
     { href: "/roof-replacement-leads", label: "Roof replacement leads", text: "Offers for owners" },
     { href: "/roofing-lead-cost-report-2026", label: "Cost report 2026", text: "What leads cost" },
   ],
-  updated: "2026-11-25",
+  updated: "2026-12-26",
   formTitle: "Get your free Nashville market breakdown",
 };
 

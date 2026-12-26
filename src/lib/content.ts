@@ -523,23 +523,36 @@ export const leadFollowUp: ContentDoc = {
   slug: "roofing-lead-follow-up",
   path: "/blog/roofing-lead-follow-up",
   kind: "article",
-  title: "How to Follow Up on Roofing Leads: A Speed-to-Lead System",
+  title: "Roofing Lead Follow-Up: Best Practices to Book More Jobs",
   description:
-    "A practical roofing lead follow-up process: respond instantly, qualify, book the inspection and keep following up by call, text and email until they book.",
+    "Roofing lead follow-up best practices: reply in minutes, qualify, book the inspection, text and email examples, and following up on commercial proposals.",
   eyebrow: "Roofing sales follow-up",
   h1: "How to Follow Up on Roofing Leads (and Book More Inspections)",
   intro:
     "Most roofing leads are not lost to a competitor's better price. They are lost to silence. The homeowner fills in a form, waits, gets busy, and books with whoever reached them first. Here is a follow-up process you can run on every lead, whatever the source.",
   published: "2026-11-16",
-  updated: "2026-11-16",
+  updated: "2026-12-26",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Roofing Lead Follow-Up", path: "/blog/roofing-lead-follow-up" },
   ],
   ctaTitle: "Want this follow-up running automatically on every lead?",
   shortAnswer:
-    "Respond to every roofing lead within minutes with an automatic text and email, call as soon as possible, qualify before driving out, book the inspection on the first conversation, and keep following up by call, text and email until the homeowner books or says no.",
+    "Good roofing lead follow-up means answering every lead within minutes with an automatic text and email, calling right away, qualifying before you drive out and booking the inspection on the first call. Then keep following up by call, text and email, after the estimate too, until the homeowner books or says no.",
   blocks: [
+    { type: "h2", id: "best-practices", text: "Roofing lead follow-up best practices" },
+    {
+      type: "ul",
+      items: [
+        "**Answer first.** The roofer who reaches the homeowner first usually gets the inspection, so the first reply should be automatic and the first call should follow within minutes.",
+        "**Use every channel.** Call, text and email. Many homeowners will not answer an unknown number but will reply to a text.",
+        "**Give each message a purpose.** A time slot, a photo of a similar job, how insurance inspections work. Not just \"checking in\".",
+        "**Follow up after the estimate.** Homeowners often compare several quotes. Clear answers after the estimate win jobs.",
+        "**Verify phone numbers.** Leads that confirm their number with a one-time code save your team calls to fake numbers. See [verified roofing leads](/verified-roofing-leads).",
+        "**Track it in a CRM.** Every lead, every contact and the next step, so nothing depends on memory in a busy week.",
+      ],
+    },
+
     { type: "h2", id: "speed", text: "1. Respond immediately, every time" },
     {
       type: "p",
@@ -585,7 +598,7 @@ export const leadFollowUp: ContentDoc = {
       type: "ol",
       items: [
         "**Day 1:** instant text and email, first call, voicemail and follow-up text if unanswered.",
-        "**Days 2–3:** another call at a different time of day, plus a short helpful text (for example, what to expect at an inspection).",
+        "**Days 2 and 3:** another call at a different time of day, plus a short helpful text (for example, what to expect at an inspection).",
         "**First week:** an email with useful information: photos of common roof issues, how insurance inspections work in your area, your warranty.",
         "**Following weeks:** a lighter-touch check-in by text or email until the homeowner responds.",
       ],
@@ -594,6 +607,18 @@ export const leadFollowUp: ContentDoc = {
       type: "callout",
       title: "Keep it helpful",
       text: "Follow-up works when each message gives the homeowner something useful or makes the next step easier. Ten messages of \"just checking in\" will be ignored; a reminder about a storm-damage inspection window will not.",
+    },
+
+    { type: "h2", id: "examples", text: "Roofing follow-up text and email examples" },
+    {
+      type: "ul",
+      items: [
+        "**Instant text:** \"Hi [name], this is [your name] from [company]. Thanks for your roof request. I will call you in the next few minutes. Is now a good time?\"",
+        "**After a missed call:** \"Sorry I missed you, [name]. I have inspection times on [day] at [time] or [time]. Which works better?\"",
+        "**Appointment reminder:** \"Reminder: [inspector] will be at [address] tomorrow at [time]. Reply here if you need to change the time.\"",
+        "**After the estimate (email):** a short note that sums up the scope, the warranty and the next step, and invites questions.",
+        "**Quiet lead, a week later:** \"Still thinking about your roof, [name]? If it helps, I can send photos of a similar job we finished nearby.\"",
+      ],
     },
 
     { type: "h2", id: "estimate", text: "5. Follow up after the estimate, too" },
@@ -613,6 +638,12 @@ export const leadFollowUp: ContentDoc = {
       text: "In a 16-day Florida campaign across 4 locations, every one of [365 OTP-verified leads](/case-studies/florida-365-otp-verified-leads-4-locations) was synced instantly to the CRM, nurtured by SMS and email, and routed to sales: follow-up running automatically, not from memory.",
     },
 
+    { type: "h2", id: "commercial", text: "Following up on commercial roofing proposals" },
+    {
+      type: "p",
+      text: "Commercial jobs take longer. Several people often decide, such as an owner, a property manager and a board, and budgets follow their own calendar. Ask who decides and when during the first meeting, send the proposal with a clear summary, follow up a few days later to answer questions, and then keep in touch on a set schedule until the decision date. See [commercial roofing leads](/commercial-roofing-leads).",
+    },
+
     { type: "h2", id: "automate", text: "Automating the process" },
     {
       type: "p",
@@ -629,6 +660,18 @@ export const leadFollowUp: ContentDoc = {
       a: "Keep following up with a mix of calls, texts and emails until the homeowner books, says no, or asks you to stop. Many leads go quiet rather than decline, so a single unanswered call is not a decision.",
     },
     {
+      q: "What are the best practices for following up with roofing leads?",
+      a: "Respond within minutes with an automatic text and email, call right away, use calls, texts and emails together, give every message a purpose, follow up after the estimate and track every lead in a CRM.",
+    },
+    {
+      q: "What is the fastest way to respond to roofing leads before competitors do?",
+      a: "Automate the first reply. A text and email go out the moment the lead arrives, the lead is routed to whoever is free, and that person calls within minutes.",
+    },
+    {
+      q: "How do you follow up on a commercial roofing proposal?",
+      a: "Find out who decides and when, send a clear summary with the proposal, follow up a few days later to answer questions, and keep in touch on a set schedule until the decision date.",
+    },
+    {
       q: "Should roofers use a CRM for follow-up?",
       a: "Yes. A CRM keeps every lead's status and history in one place, makes sure nothing is missed in busy weeks, and shows which lead sources turn into booked jobs.",
     },
@@ -637,6 +680,8 @@ export const leadFollowUp: ContentDoc = {
     { href: "/roofing-lead-generation", label: "Roofing lead generation system" },
     { href: "/blog/shared-vs-exclusive-roofing-leads", label: "Shared vs exclusive roofing leads" },
     { href: "/facebook-ads-for-roofers", label: "Facebook ads for roofers" },
+    { href: "/roofing-crm-automation", label: "Roofing CRM automation" },
+    { href: "/verified-roofing-leads", label: "Verified roofing leads" },
     { href: "/blog", label: "All articles" },
   ],
 };
@@ -890,6 +935,7 @@ export const howToGetRoofingLeads: ContentDoc = {
   related: [
     { href: "/blog/digital-marketing-for-roofing-companies", label: "Digital marketing for roofing companies" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation system" },
+    { href: "/blog/roofing-lead-follow-up", label: "Roofing lead follow-up best practices" },
     { href: "/blog/roofing-advertising-ideas", label: "Roofing advertising ideas" },
     { href: "/blog/roofing-facebook-ads-cost-per-lead", label: "Roofing Facebook ads cost per lead" },
     { href: "/google-ads-for-roofers", label: "Google Ads for roofers" },
