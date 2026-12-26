@@ -179,7 +179,7 @@ export const instagramAds: LandingDoc = {
     { href: "/roofing-lead-generation", label: "Roofing lead generation", text: "Offer, funnel, CRM and qualification" },
     { href: "/blog/roofing-lead-follow-up", label: "Lead follow-up guide", text: "Turn leads into booked inspections" },
   ],
-  updated: "2026-11-24",
+  updated: "2026-12-25",
   formTitle: "Get your free Instagram ads breakdown",
 };
 
@@ -1340,7 +1340,7 @@ export const googleAds: LandingDoc = {
     { href: "/roofing-marketing", label: "Roofing marketing", text: "The full system" },
   ],
   schema: "Article",
-  updated: "2026-11-23",
+  updated: "2026-12-18",
   formTitle: "Compare Google and Meta for your market",
 };
 
@@ -1526,7 +1526,7 @@ export const stormLeads: LandingDoc = {
     { href: "/verified-roofing-leads", label: "Verified roofing leads", text: "OTP verification" },
     { href: "/commercial-roofing-leads", label: "Commercial roofing leads", text: "Leads for commercial work" },
   ],
-  updated: "2026-11-24",
+  updated: "2026-12-18",
   formTitle: "Get ready for storm season",
 };
 
@@ -2060,7 +2060,7 @@ export const payPerLead: LandingDoc = {
     { href: "/blog/shared-vs-exclusive-roofing-leads", label: "Shared vs exclusive leads", text: "What you really pay for" },
     { href: "/case-studies", label: "Case studies", text: "Real campaign numbers" },
   ],
-  updated: "2026-11-25",
+  updated: "2026-12-18",
   formTitle: "Compare pay per lead with your own system",
 };
 

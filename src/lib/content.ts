@@ -55,7 +55,7 @@ export const facebookAdsForRoofers: ContentDoc = {
   intro:
     "Most roofers who say Facebook ads \"don't work\" ran ads without the rest of the system behind them. We build and run Meta (Facebook and Instagram) ads for $1M+ roofing companies as one part of a complete client acquisition system, so every click has an offer, a page, a follow-up sequence and a qualification step waiting for it.",
   published: "2026-11-16",
-  updated: "2026-11-30",
+  updated: "2026-12-18",
   breadcrumbs: [{ name: "Facebook Ads for Roofers", path: "/facebook-ads-for-roofers" }],
   ctaTitle: "See what a Meta ads system would look like for your roofing company",
   shortAnswer:
