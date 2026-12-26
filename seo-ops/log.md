@@ -9,3 +9,4 @@
 | 2026-12-25 morning | Money page for "digital marketing for roofers" (/blog/digital-marketing-for-roofing-companies): services, results, 90-day process, CTA, FAQs; also the day's intent fix; live and checked | [daily/2026-12-25.md](daily/2026-12-25.md) |
 | 2026-12-25 owner request | Dropped pages: social media cannibalization fix (social guide made owner, Instagram FAQ), advertising ideas examples, marketing ideas steps and sections; 4 pages over the daily limit at owner request; live and checked | [daily/2026-12-25.md](daily/2026-12-25.md) |
 | 2026-12-25 evening | No changes: daily limit already exceeded at owner request, internal links already in place, other candidates held by the 7-day rule | [daily/2026-12-25.md](daily/2026-12-25.md) |
+| 2026-12-26 morning | Miami (timing section), Nashville (marketing intent fix), lead follow-up (best practices); 3 links in; live and checked | [daily/2026-12-26.md](daily/2026-12-26.md) |
