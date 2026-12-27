@@ -186,9 +186,9 @@ export const instagramAds: LandingDoc = {
 export const texasLeads: LandingDoc = {
   slug: "roofing-leads-texas",
   path: "/roofing-leads-texas",
-  title: "Roofing Leads in Texas: Exclusive Leads for Roofers",
+  title: "Texas Roofing Leads: Exclusive Roofing Leads in Texas",
   description:
-    "Exclusive roofing leads for Texas roofers from ads you own: 686 leads in 8 days at $5.31, $127,500 closed in Dallas and $77,100 won in 30 days.",
+    "Texas roofing leads that go to your company only: 850 leads at $7.60, 686 at $5.31, $127,500 closed in Dallas and $77,100 won in 30 days.",
   eyebrow: "Roofing leads · Texas",
   h1: "Exclusive Roofing Leads for Texas Roofers, From Ads You Own",
   intro:
@@ -198,6 +198,10 @@ export const texasLeads: LandingDoc = {
   areaServed: "Texas",
   serviceType: "Roofing lead generation in Texas",
   breadcrumb: "Roofing Leads in Texas",
+  answer: {
+    q: "Where can Texas roofers get exclusive roofing leads?",
+    a: "From Facebook and Instagram ads run under your own company name, targeted to the Texas metros your crews serve, with a matching landing page and fast follow-up. Every lead is yours alone. Our Texas campaigns produced 850 leads at $7.60 each and 686 leads at $5.31 each, both in 8 days.",
+  },
   stats: [
     { value: "686", label: "Homeowner leads in 8 days at $5.31", slug: "texas-roofer-686-leads-8-days-0-down-offer" },
     { value: "850", label: "Website leads in 8 days at $7.60", slug: "texas-850-roofing-leads-8-days-7-60" },
@@ -222,7 +226,7 @@ export const texasLeads: LandingDoc = {
       { icon: "wallet", title: "Financing offers", text: "A $0-down, 0%-for-12-months offer took a Texas roofer from zero leads to 686 in 8 days. Lender terms and disclosures required.", slug: "texas-roofer-686-leads-8-days-0-down-offer" },
       { icon: "building", title: "Local authority", text: "In Dallas, ads were built around the company's existing Google reviews instead of a generic \"free inspection\": $127,500 closed and 34 installs.", slug: "dallas-roofer-127500-closed-34-installs" },
       { icon: "zap", title: "Creative that cuts through", text: "In one of the noisiest markets, a 3.79% click-through rate produced 850 leads in 8 days at $7.60 each.", slug: "texas-850-roofing-leads-8-days-7-60" },
-      { icon: "map", title: "Metro-by-metro targeting", text: "Target Dallas–Fort Worth, Houston, Austin or San Antonio separately, so budget follows the jobs and crews you have." },
+      { icon: "map", title: "Metro-by-metro targeting", text: "Target Dallas-Fort Worth, Houston, Austin or San Antonio separately, so budget follows the jobs and crews you have." },
     ],
   },
   proofTitle: "Texas roofing results",
@@ -247,6 +251,21 @@ export const texasLeads: LandingDoc = {
   },
   guide: [
     {
+      id: "results",
+      title: "Texas roofing lead results",
+      body: ["Every Texas campaign we have published, with links to the full case studies:"],
+      table: {
+        caption: "Published Texas roofing campaigns",
+        head: ["Campaign", "Result", "Cost or revenue"],
+        rows: [
+          ["[Texas roofer, landing page funnel](/case-studies/texas-850-roofing-leads-8-days-7-60)", "850 leads in 8 days, 3.79% click-through rate", "$7.60 per lead"],
+          ["[Texas roofer, $0-down offer](/case-studies/texas-roofer-686-leads-8-days-0-down-offer)", "686 homeowner leads in 8 days", "$5.31 per lead"],
+          ["[Dallas roofer, review-based ads](/case-studies/dallas-roofer-127500-closed-34-installs)", "34 installs in about 60 days", "$127,500 closed"],
+          ["[Texas roofing company, Meta ads and funnel](/case-studies/texas-roofer-77k-closed-30-days)", "164 opportunities, 19 won", "$77,100 won in 30 days"],
+        ],
+      },
+    },
+    {
       id: "cost",
       title: "How much do roofing leads cost in Texas?",
       body: [
@@ -267,7 +286,7 @@ export const texasLeads: LandingDoc = {
       id: "metros",
       title: "Roofing leads in Dallas, Houston, Austin and San Antonio",
       body: [
-        "Texas is not one market. Dallas–Fort Worth, Houston, Austin and San Antonio each have their own competitors, home values and storm history, so we build a separate campaign, audience and landing page for each metro you serve. Budget then follows the areas where you have crews and the best close rate, instead of spreading thin across the whole state.",
+        "Texas is not one market. Dallas-Fort Worth, Houston, Austin and San Antonio each have their own competitors, home values and storm history, so we build a separate campaign, audience and landing page for each metro you serve. Budget then follows the areas where you have crews and the best close rate, instead of spreading thin across the whole state.",
         "Each metro page leads with local proof: your reviews, your finished roofs in that area and an offer that fits local demand. That is the approach behind [the Dallas campaign that closed $127,500](/case-studies/dallas-roofer-127500-closed-34-installs). Campaigns can also target individual counties, ZIP codes or a radius around your office.",
       ],
     },
@@ -290,7 +309,7 @@ export const texasLeads: LandingDoc = {
   faqs: [
     { q: "Are the Texas roofing leads exclusive?", a: "Yes. The ads run under your company name, so every homeowner who responds is contacting your company. Leads are never shared or resold." },
     { q: "How much do roofing leads cost in Texas?", a: "Pay-per-lead vendors list exclusive Texas roofing leads at around $55 each. Our own Texas campaigns produced leads at $5.31 and $7.60 each. Costs depend on your market, offer and season." },
-    { q: "Which parts of Texas do you work in?", a: "Anywhere in Texas. Campaigns can target a metro such as Dallas–Fort Worth or Houston, specific counties or ZIP codes, or a radius around your office." },
+    { q: "Which parts of Texas do you work in?", a: "Anywhere in Texas. Campaigns can target a metro such as Dallas-Fort Worth or Houston, specific counties or ZIP codes, or a radius around your office." },
     { q: "How quickly can a Texas campaign produce leads?", a: "In our Texas case studies, campaigns produced 686 and 850 leads in their first 8 days. Results vary by market, offer and budget." },
     { q: "Can you run separate campaigns for Dallas, Houston, Austin and San Antonio?", a: "Yes. Each metro gets its own campaign, audience and landing page, so you can put budget where you have crews and see the cost per lead and booked inspections for each area." },
     { q: "When is the best time to run roofing ads in Texas?", a: "Year-round, with extra budget after hail or wind events. Spring hail season and the Gulf hurricane season bring spikes, while replacement and financing offers keep leads coming between storms." },
@@ -303,7 +322,7 @@ export const texasLeads: LandingDoc = {
     { href: "/blog/shared-vs-exclusive-roofing-leads", label: "Shared vs exclusive leads", text: "What you are really paying for" },
     { href: "/case-studies", label: "All case studies", text: "Every campaign, with the numbers" },
   ],
-  updated: "2026-11-23",
+  updated: "2026-12-27",
   formTitle: "Get your free Texas market breakdown",
 };
 
@@ -698,9 +717,9 @@ export const verifiedLeads: LandingDoc = {
 export const crmAutomation: LandingDoc = {
   slug: "roofing-crm-automation",
   path: "/roofing-crm-automation",
-  title: "Roofing CRM and Follow-Up Automation",
+  title: "Roofing CRM and Follow-Up Automation for Roofers",
   description:
-    "CRM setup and automated follow-up for roofers: instant SMS and email, AI follow-up, appointment reminders and lead routing in GoHighLevel, with results.",
+    "Roofing CRM setup for roofers: connect your website and ads, automate follow-up by text and email, book inspections and track marketing ROI to signed jobs.",
   eyebrow: "Roofing CRM, AI follow-up and reminders",
   h1: "A Roofing CRM With Follow-Up Automation That Turns Leads Into Booked Inspections",
   intro:
@@ -751,6 +770,10 @@ export const crmAutomation: LandingDoc = {
     bad: { title: "Manual", points: ["Callbacks when someone has time", "One or two attempts", "Leads scattered across inboxes", "No reminders, more no-shows"] },
     good: { title: "Automated", points: ["Text and email within minutes", "Persistent follow-up until they book or opt out", "Every lead in one pipeline", "Reminders before every inspection"] },
   },
+  answer: {
+    q: "What does a roofing CRM with follow-up automation do?",
+    a: "It puts every lead from your website and ads into one pipeline, sends an instant text and email, reminds homeowners before inspections, follows up after estimates and shows which marketing produces signed jobs. Your team spends its time on inspections and closing instead of chasing leads.",
+  },
   guide: [
     {
       id: "why",
@@ -766,6 +789,27 @@ export const crmAutomation: LandingDoc = {
       body: [
         "A roofing CRM should show every lead as a stage in one pipeline: new lead, contacted, inspection booked, estimate sent, won or lost. Each lead should also carry its source (which ad, page or referral it came from), so you can see cost per inspection and cost per signed job, not just cost per lead.",
         "That is what the dashboards in our case studies show. For a Texas roofing company, the CRM tracked [164 opportunities, a $582,600 pipeline and $77,100 in won revenue in 30 days](/case-studies/texas-roofer-77k-closed-30-days). For a Florida roofing company, it showed [142 opportunities, 26 won and $111,200 in won revenue in 31 days](/case-studies/florida-roofer-111k-31-days), with a $511,200 pipeline.",
+      ],
+    },
+    {
+      id: "setup",
+      title: "How we set up a roofing CRM",
+      body: ["The setup we use for roofing companies, in order:"],
+      steps: [
+        "**Connect every lead source.** Website forms, landing pages, Facebook and Instagram lead forms and calls go straight into the CRM, each tagged with its source.",
+        "**Build the pipeline.** New lead, contacted, inspection booked, estimate sent, won or lost.",
+        "**Turn on the first reply.** An instant text and email with a link to book.",
+        "**Add reminders and follow-up.** Inspection reminders, estimate follow-up and a sequence for leads that go quiet.",
+        "**Route and alert.** Each lead goes to the right salesperson with an alert.",
+        "**Report weekly.** Leads, booked inspections, estimates and won jobs by source.",
+      ],
+    },
+    {
+      id: "roi",
+      title: "Track roofing marketing ROI in your CRM",
+      body: [
+        "A CRM can show your marketing return when every lead carries its source and moves to won or lost. Then you can compare each ad, page or referral by cost per booked inspection and by revenue won, not just by lead count.",
+        "That is how the dashboard for a Texas roofing company showed [$77,100 in won revenue in 30 days](/case-studies/texas-roofer-77k-closed-30-days) from its Meta ads. See also [roofing lead follow-up best practices](/blog/roofing-lead-follow-up).",
       ],
     },
     {
@@ -788,6 +832,8 @@ export const crmAutomation: LandingDoc = {
     { q: "What should a roofing CRM track?", a: "Every lead as a stage in one pipeline (new, contacted, inspection booked, estimate sent, won or lost) plus the source of each lead, so you can see cost per inspection and cost per signed job." },
     { q: "Can a CRM follow up on old roofing estimates?", a: "Yes. An automated sequence can reach past estimates that never signed with a seasonal message or offer, which can bring back jobs without extra ad spend." },
     { q: "How do I see which ads produce signed roofing jobs?", a: "Tag every lead with its source when it enters the CRM and move it through the pipeline to won or lost. Our case study dashboards track opportunities, pipeline value and won revenue this way." },
+    { q: "How do you connect a roofing website to a CRM?", a: "Each website form and landing page sends its leads straight into the CRM, tagged with the page and ad they came from, and that triggers the first text and email. Facebook and Instagram lead forms and calls are connected the same way." },
+    { q: "Can a CRM help me track my roofing marketing ROI?", a: "Yes, if every lead carries its source and moves through the pipeline to won or lost. You can then compare each channel by cost per booked inspection and by revenue won." },
     { q: "Will this replace my sales team?", a: "No. It makes sure every lead is contacted fast and reminded, so your team spends its time on inspections and closing." },
   ],
   related: [
@@ -796,7 +842,7 @@ export const crmAutomation: LandingDoc = {
     { href: "/roofing-landing-pages", label: "Roofing landing pages", text: "Where the leads come from" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation", text: "The full system you own" },
   ],
-  updated: "2026-11-24",
+  updated: "2026-12-27",
   formTitle: "Get a free follow-up audit",
 };
 
