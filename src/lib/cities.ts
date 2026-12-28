@@ -241,7 +241,7 @@ export const houston: LandingDoc = {
   path: "/roofing-leads/houston-tx",
   title: "Roofing Leads in Houston, TX: Exclusive Leads for Roofers",
   description:
-    "Exclusive roofing leads for Houston roofers: Harris County storm data, Texas costs per lead, Gulf season timing and campaigns targeted by ZIP code.",
+    "Roofing leads in Houston for roofers: exclusive leads under your brand, Harris County storm data, Texas costs of $5.31 and $7.60 per lead, Gulf timing.",
   eyebrow: "Roofing leads · Houston, TX",
   h1: "Exclusive Roofing Leads for Houston Roofers",
   intro:
@@ -257,6 +257,10 @@ export const houston: LandingDoc = {
     { name: "Texas", path: "/roofing-leads-texas" },
     { name: "Houston", path: "/roofing-leads/houston-tx" },
   ],
+  answer: {
+    q: "How do Houston roofers get exclusive roofing leads?",
+    a: "Run Facebook and Instagram ads under your own company name, targeted by ZIP code across Harris County, with a wind damage or replacement offer, a matching landing page and follow-up within minutes. Every lead is yours alone. Our Texas campaigns produced leads at $5.31 and $7.60 each.",
+  },
   stats: [
     { value: "110", label: "Thunderstorm wind reports, Harris County 2021 to 2025 (NOAA)", href: "#market", source: "See data" },
     { value: "1M+", label: "Housing units in the city of Houston (Census ACS)", href: "#market", source: "See data" },
@@ -326,6 +330,14 @@ export const houston: LandingDoc = {
       ],
     },
     {
+      id: "marketing",
+      title: "Roofing marketing for Houston roofing companies",
+      body: [
+        "We run marketing for Houston roofers as one system: Facebook and Instagram ads under your company name, a Houston landing page with your reviews and jobs, phone verification, and instant text and email follow-up into your CRM. See [Facebook ads for roofers](/facebook-ads-for-roofers), [roofing CRM automation](/roofing-crm-automation) and the full [roofing marketing](/roofing-marketing) service.",
+        "After a storm, many homeowners also file an insurance claim. Our guide to [roofing leads from insurance companies](/blog/roofing-leads-from-insurance-companies) covers how that work comes in and the rules to follow.",
+      ],
+    },
+    {
       id: "lead-types",
       title: "Roofing lead types for Houston roofers",
       body: [
@@ -345,15 +357,17 @@ export const houston: LandingDoc = {
     { q: "Do you have Houston case studies?", a: "Not yet. Our Texas campaigns, including Dallas, show the results; we will publish Houston results when a Houston campaign completes reporting." },
     { q: "What storms cause roof damage in Houston?", a: "In NOAA's 2021 to 2025 records for Harris County, thunderstorm wind reports were most common, followed by hail, with tornadoes and the Gulf hurricane season adding risk." },
     { q: "How much do roofing leads cost in Houston?", a: "Our Texas campaigns produced leads at $5.31 and $7.60 each. Houston costs depend on offer, season and verification." },
+    { q: "When should Houston roofers run roofing ads?", a: "Before and after spring storms, when Harris County hail reports peak in March, May and June, and through the Atlantic hurricane season from 1 June to 30 November. Replacement and financing offers work year-round." },
     { q: "Can you run Spanish-language roofing ads in Houston?", a: "Yes, when your team can serve Spanish-speaking homeowners, with follow-up in the same language." },
   ],
   related: [
     { href: "/roofing-leads-texas", label: "Roofing leads in Texas", text: "The Texas hub" },
     { href: "/roofing-leads/dallas-tx", label: "Roofing leads in Dallas", text: "North Texas" },
     { href: "/roof-repair-leads", label: "Roof repair leads", text: "Leaks and wind damage" },
+    { href: "/blog/roofing-leads-from-insurance-companies", label: "Roofing leads from insurance companies", text: "Claims work after storms" },
     { href: "/roofing-leads", label: "All markets", text: "Roofing leads by market" },
   ],
-  updated: "2026-11-25",
+  updated: "2026-12-28",
   formTitle: "Get your free Houston market breakdown",
 };
 

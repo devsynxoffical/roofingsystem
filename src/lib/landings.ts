@@ -447,6 +447,7 @@ export const floridaLeads: LandingDoc = {
     { q: "Where can Florida roofers get the best roofing leads?", a: "From campaigns run under their own brand with city-specific pages and phone verification. Roofing Systems Co. ran this for Florida roofers: 295 verified leads across Miami, Tampa and Orlando, 365 OTP-verified leads across 4 locations, and a Florida roofing company that won $111,200 in 31 days." },
   ],
   related: [
+    { href: "/blog/roofing-leads-from-insurance-companies", label: "Roofing leads from insurance companies", text: "How claims work comes in" },
     { href: "/roofing-leads-texas", label: "Roofing leads in Texas", text: "Our Texas campaigns and results" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation", text: "The full system you own" },
     { href: "/blog/roofing-lead-follow-up", label: "Lead follow-up guide", text: "Turn leads into booked inspections" },
@@ -1565,6 +1566,7 @@ export const stormLeads: LandingDoc = {
     { q: "Do you have storm-specific case studies?", a: "Not published yet. Our case studies show the system's speed, verification and follow-up, which are what storm campaigns rely on." },
   ],
   related: [
+    { href: "/blog/roofing-leads-from-insurance-companies", label: "Roofing leads from insurance companies", text: "How claims work comes in" },
     { href: "/roofing-leads-texas", label: "Roofing leads in Texas", text: "Texas campaigns and results" },
     { href: "/roofing-leads/miami-fl", label: "Roofing leads in Miami", text: "Hurricane season and spring storms" },
     { href: "/roofing-leads-florida", label: "Roofing leads in Florida", text: "Florida campaigns and results" },

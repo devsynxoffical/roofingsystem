@@ -2042,13 +2042,13 @@ export const insuranceLeads: ContentDoc = {
   kind: "article",
   title: "How to Get Roofing Leads From Insurance Companies",
   description:
-    "Can roofers get leads from insurance companies? How insurance-related roofing work really comes in, the relationships that help, and the rules to follow.",
+    "How to get roofing leads from insurance companies: how claims work comes in, building insurance agent relationships, contractor networks and the rules.",
   eyebrow: "Insurance roofing leads",
   h1: "How to Get Roofing Leads From Insurance Companies (and What Actually Works)",
   intro:
     "Insurance companies do not usually hand roofing leads to contractors. But a lot of roofing work involves an insurance claim, and there are honest ways to be the roofer homeowners call when it does. This guide explains how insurance-related roofing work comes in, the relationships that help and the rules to respect.",
   published: "2026-11-25",
-  updated: "2026-11-25",
+  updated: "2026-12-28",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Roofing Leads From Insurance Companies", path: "/blog/roofing-leads-from-insurance-companies" },
@@ -2076,6 +2076,35 @@ export const insuranceLeads: ContentDoc = {
       ],
     },
 
+    { type: "h2", id: "agents", text: "How to build relationships with insurance agents" },
+    {
+      type: "ol",
+      items: [
+        "**List the independent agents in your service area.** They sell policies from several carriers and their clients ask them who to call.",
+        "**Introduce yourself in person.** Bring your license, proof of insurance and photos of finished local jobs.",
+        "**Make it easy to refer you.** A short page or card they can pass on, with your phone number and service area.",
+        "**Keep them informed.** Tell the agent when you have inspected a referred client's roof, without sharing anything the homeowner has not agreed to.",
+        "**Stay in touch before storm season.** A short check-in in spring keeps you top of mind when the calls start.",
+      ],
+    },
+
+    { type: "h2", id: "networks", text: "Insurance contractor networks: what to know" },
+    {
+      type: "p",
+      text: "Some carriers and claims programs use approved or preferred contractor networks. Who runs them, how to apply and what they require (licensing, insurance, pricing rules and response times) vary by carrier and state, so ask the carriers active in your area directly and read the terms before you join. Network work is one source; most claim jobs still go to the roofer the homeowner chooses.",
+    },
+
+    { type: "h2", id: "documentation", text: "How to document roof damage for an insurance inspection" },
+    {
+      type: "ul",
+      items: [
+        "Photos of the whole roof first, then close-ups of each damaged area, with something in the shot for scale.",
+        "Photos of gutters, vents, siding and windows, which often show hail or wind damage too.",
+        "The date of the storm and the date of your inspection.",
+        "A short written summary of what you found, in plain words the homeowner can share with the adjuster.",
+      ],
+    },
+
     { type: "h2", id: "rules", text: "Rules to respect" },
     {
       type: "ul",
@@ -2096,6 +2125,8 @@ export const insuranceLeads: ContentDoc = {
     { q: "Do insurance companies give roofing leads?", a: "Rarely directly. Homeowners usually choose their own roofer after filing a claim, so roofers win this work through storm campaigns, local reputation and relationships with insurance agents." },
     { q: "How do roofers work with insurance agents?", a: "By building trust with local independent agents, whose clients often ask which roofer to call after a storm." },
     { q: "Can a roofer promise the insurance will pay?", a: "No. Only the insurer decides what is covered. Roofers can document damage and explain the inspection and claims steps." },
+    { q: "How do I get on an insurance company's preferred contractor list?", a: "Ask the carriers and claims programs active in your area whether they use a contractor network and what they require. Requirements such as licensing, insurance and pricing rules vary by carrier and state." },
+    { q: "What should a roofer document for an insurance claim?", a: "Photos of the whole roof and close-ups of each damaged area, damage to gutters, vents and siding, the storm and inspection dates, and a short plain summary the homeowner can share with the adjuster." },
     { q: "Are there rules for insurance roofing work?", a: "Yes, and they differ by state. Some states restrict what contractors can offer or say about deductibles and claims, so check your state's rules before advertising." },
   ],
   related: [
