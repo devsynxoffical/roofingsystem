@@ -14,3 +14,4 @@
 | 2026-12-26 evening | No changes: daily limit used in the morning, internal links in place, sitemap fix already live | [daily/2026-12-26.md](daily/2026-12-26.md) |
 | 2026-12-27 morning | Texas hub intent fix, roofing CRM setup and ROI; live and checked | [daily/2026-12-27.md](daily/2026-12-27.md) |
 | 2026-12-27 evening | No changes: last daily slot left unused (remaining pages have 4 to 11 impressions; Texas case study would compete with the hub) | [daily/2026-12-27.md](daily/2026-12-27.md) |
+| 2026-12-28 morning | Houston, insurance leads guide, 2 links in; Monday positions; live and checked | [daily/2026-12-28.md](daily/2026-12-28.md) |
