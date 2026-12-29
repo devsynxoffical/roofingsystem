@@ -149,15 +149,15 @@ export const exclusiveLeads: ContentDoc = {
   path: "/exclusive-roofing-leads",
   kind: "service",
   serviceType: "Exclusive roofing lead generation",
-  title: "Exclusive Roofing Leads: Yours Alone, Never Shared",
+  title: "Exclusive Roofing Leads for Roofers: Never Shared or Resold",
   description:
-    "Exclusive roofing leads from ads run under your own brand: each homeowner contacts only you. See published costs, how it works and what to ask a vendor.",
+    "Exclusive roofing leads for roofers: residential leads sent to you only, buying vs running your own ads, published costs of $3.75 to $24 per lead.",
   eyebrow: "Exclusive roofing leads",
   h1: "Exclusive Roofing Leads From Ads Run Under Your Own Brand",
   intro:
     "A shared lead is sold to several roofers, so the homeowner gets five calls and picks the cheapest. An exclusive lead goes to one company. We go one step further: the ads run under your brand, in your own ad account, so the lead was never anyone else's to sell.",
   published: UPDATED,
-  updated: UPDATED,
+  updated: "2026-12-29",
   breadcrumbs: [{ name: "Exclusive Roofing Leads", path: "/exclusive-roofing-leads" }],
   ctaTitle: "Want exclusive roofing leads from a system your company owns?",
   shortAnswer:
@@ -217,6 +217,29 @@ export const exclusiveLeads: ContentDoc = {
       ],
     },
 
+    { type: "h2", id: "residential", text: "Exclusive residential roofing leads" },
+    {
+      type: "p",
+      text: "Most exclusive roofing leads are residential: homeowners asking about a repair, a replacement or storm damage. Ads aimed at owner-occupied homes in your service area, with a clear offer and phone verification, keep renters and wrong numbers out. Our Texas $0-down campaign produced [686 homeowner leads in 8 days](/case-studies/texas-roofer-686-leads-8-days-0-down-offer). For each job type, see [roof replacement leads](/roof-replacement-leads), [roof repair leads](/roof-repair-leads) and [storm damage leads](/storm-damage-leads). For buildings and property managers, see [commercial roofing leads](/commercial-roofing-leads).",
+    },
+
+    { type: "h2", id: "buy", text: "Buying exclusive roofing leads vs running your own" },
+    {
+      type: "table",
+      caption: "The $55 figure is a published Texas vendor price. Own-ads figures are from our 18 published campaigns.",
+      head: ["", "Buy from a lead vendor", "Run ads under your own brand"],
+      rows: [
+        ["Who the homeowner contacted", "The vendor", "Your company"],
+        ["Price", "Per lead, around $55 for a Texas exclusive lead", "Ad spend; $3.75 to $24 per lead in our campaigns"],
+        ["What you keep when you stop", "Nothing", "Ads, pages, audiences and your customer list"],
+        ["Control over quality", "The vendor's filters", "Your offer, questions and phone verification"],
+      ],
+    },
+    {
+      type: "p",
+      text: "Buying leads can fill a gap quickly. Running your own ads costs less per lead in our data and builds something your company keeps. See [pay per lead roofing](/pay-per-lead-roofing) for vendor pricing models.",
+    },
+
     { type: "h2", id: "results", text: "Do exclusive roofing leads turn into jobs?" },
     {
       type: "p",
@@ -255,6 +278,14 @@ export const exclusiveLeads: ContentDoc = {
     {
       q: "Do you sell exclusive roofing leads per lead?",
       a: "No. We do not sell leads from a list. We build and run the campaigns in your own ad account, so every lead belongs to your company from the start. You pay the ad platform for the ad spend, and the ad account, pages and data stay with you.",
+    },
+    {
+      q: "Where can roofing contractors buy exclusive roofing leads?",
+      a: "From lead vendors that sell each lead to one company only, or by running ads under your own brand so homeowners contact you directly. A published Texas vendor price is around $55 per exclusive lead; our own campaigns ran $3.75 to $24 per lead.",
+    },
+    {
+      q: "Are exclusive residential roofing leads different from commercial leads?",
+      a: "Yes. Residential leads are homeowners asking about repair, replacement or storm damage, and they move quickly. Commercial leads come from property managers and business owners, with several decision makers and a longer sale.",
     },
     {
       q: "Can I get exclusive roofing leads in my city?",

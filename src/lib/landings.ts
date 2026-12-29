@@ -317,6 +317,7 @@ export const texasLeads: LandingDoc = {
     { q: "Who has the best roofing leads in Texas?", a: "The best Texas roofing leads are exclusive, phone-verified and from your own service area. Roofing Systems Co. runs this kind of campaign for Texas roofers: one produced 850 leads in 8 days at $7.60, another 686 leads at $5.31, and a Dallas roofer closed $127,500 and 34 installs in about 60 days." },
   ],
   related: [
+    { href: "/exclusive-roofing-leads", label: "Exclusive roofing leads", text: "Leads sent to your company only" },
     { href: "/roofing-leads-florida", label: "Roofing leads in Florida", text: "Our Florida campaigns and results" },
     { href: "/facebook-ads-for-roofers", label: "Facebook ads for roofers", text: "The Meta ads system behind these results" },
     { href: "/blog/shared-vs-exclusive-roofing-leads", label: "Shared vs exclusive leads", text: "What you are really paying for" },
@@ -447,6 +448,7 @@ export const floridaLeads: LandingDoc = {
     { q: "Where can Florida roofers get the best roofing leads?", a: "From campaigns run under their own brand with city-specific pages and phone verification. Roofing Systems Co. ran this for Florida roofers: 295 verified leads across Miami, Tampa and Orlando, 365 OTP-verified leads across 4 locations, and a Florida roofing company that won $111,200 in 31 days." },
   ],
   related: [
+    { href: "/exclusive-roofing-leads", label: "Exclusive roofing leads", text: "Leads sent to your company only" },
     { href: "/blog/roofing-leads-from-insurance-companies", label: "Roofing leads from insurance companies", text: "How claims work comes in" },
     { href: "/roofing-leads-texas", label: "Roofing leads in Texas", text: "Our Texas campaigns and results" },
     { href: "/roofing-lead-generation", label: "Roofing lead generation", text: "The full system you own" },
@@ -935,6 +937,7 @@ export const replacementLeads: LandingDoc = {
     { q: "Who is this for?", a: "Roofing companies doing $1M+ a year that want more high-value replacement projects." },
   ],
   related: [
+    { href: "/exclusive-roofing-leads", label: "Exclusive roofing leads", text: "Leads sent to your company only" },
     { href: "/blog/roofing-marketing-off-season", label: "Off-season roofing marketing", text: "Replacement leads in winter" },
     { href: "/roofing-leads-texas", label: "Roofing leads in Texas", text: "Texas campaigns and results" },
     { href: "/roofing-ad-creatives", label: "Roofing ad creatives", text: "Offers and creative that convert" },
