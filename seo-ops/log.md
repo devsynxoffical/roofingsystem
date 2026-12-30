@@ -18,3 +18,4 @@
 | 2026-12-28 evening | No changes: last daily slot left unused (no eligible page worth an edit) | [daily/2026-12-28.md](daily/2026-12-28.md) |
 | 2026-12-29 morning | Exclusive roofing leads page improved, 3 links in; live and checked | [daily/2026-12-29.md](daily/2026-12-29.md) |
 | 2026-12-29 evening | No changes: no eligible page worth an edit | [daily/2026-12-29.md](daily/2026-12-29.md) |
+| 2026-12-30 morning | FB cost per lead post: lead ads section and FAQ; live and checked | [daily/2026-12-30.md](daily/2026-12-30.md) |
