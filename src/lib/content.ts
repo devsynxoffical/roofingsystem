@@ -701,7 +701,7 @@ export const costPerLeadStudy: ContentDoc = {
   intro:
     "Most published numbers on roofing Facebook ad costs are broad industry benchmarks. Here are the actual cost-per-lead results from 15 roofing campaigns we ran on Meta (Facebook and Instagram) between September 2025 and October 2026, with each campaign linked to its case study so you can check the numbers.",
   published: "2026-11-18",
-  updated: "2026-12-23",
+  updated: "2026-12-30",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Roofing Facebook Ads Cost Per Lead", path: "/blog/roofing-facebook-ads-cost-per-lead" },
@@ -786,6 +786,27 @@ export const costPerLeadStudy: ContentDoc = {
       ],
     },
 
+    { type: "h2", id: "lead-ads", text: "Facebook lead ads for roofing: instant forms or a landing page?" },
+    {
+      type: "p",
+      text: "Facebook lead ads let a homeowner send their details through an instant form inside Facebook or Instagram, without leaving the app. The other option is to send the click to a landing page on your website. Both can produce roofing leads; they trade volume against quality.",
+    },
+    {
+      type: "table",
+      caption: "General trade-offs. Results depend on the offer, the questions asked and how fast you follow up.",
+      head: ["", "Instant form (lead ad)", "Landing page"],
+      rows: [
+        ["Effort for the homeowner", "Low: details are prefilled", "Higher: a page to read and a form to fill in"],
+        ["Cost per lead", "Usually lower", "Usually higher"],
+        ["Lead quality", "More people who were only curious", "Stronger intent, more room to qualify"],
+        ["What helps", "A qualifying question such as roof age or damage, and a higher-intent form type", "Reviews, local job photos, qualifying questions and phone verification"],
+      ],
+    },
+    {
+      type: "p",
+      text: "In this data, the Texas campaign that produced [850 website leads at $7.60](/case-studies/texas-850-roofing-leads-8-days-7-60) sent homeowners to a website, and several of the campaigns above used OTP phone verification, which adds a little cost per lead but removes fake and wrong numbers. Whichever you choose, call new leads within minutes: see [how to follow up on roofing leads](/blog/roofing-lead-follow-up) and [roofing landing pages](/roofing-landing-pages).",
+    },
+
     { type: "h2", id: "cpl-is-not-everything", text: "Why cost per lead is not the number to optimize" },
     {
       type: "p",
@@ -813,6 +834,10 @@ export const costPerLeadStudy: ContentDoc = {
     },
   ],
   faqs: [
+    {
+      q: "Should roofers use Facebook instant forms or a landing page?",
+      a: "Instant forms usually bring more leads at a lower cost, but with more people who were only curious. A landing page with qualifying questions and phone verification usually costs more per lead and brings stronger leads. Many roofers test both and compare cost per booked inspection.",
+    },
     {
       q: "Do Facebook lead ads work for roofing companies?",
       a: "They can. The 15 Facebook and Instagram campaigns in this report produced 7,765 roofing leads at a median of $11.41 per lead. Whether you use Facebook lead forms or a landing page, add a qualifying question such as roof age or damage, and verify phone numbers, so cheap leads do not waste sales time.",
