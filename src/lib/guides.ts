@@ -15,15 +15,15 @@ export const aboutPage: ContentDoc = {
   path: "/about",
   kind: "article",
   schema: "AboutPage",
-  title: "About Roofing Systems Co.: Roofing Marketing Agency Facts",
+  title: "About Roofing Systems Co.: Arizona Roofing Marketing Agency",
   description:
-    "About Roofing Systems Co.: who we are, who we serve, what we build for roofing companies, how the 90-day agreement works and our published results.",
+    "About Roofing Systems Co., a roofing marketing agency based in Phoenix, Arizona: who we serve, what we build, the 90-day agreement and our results.",
   eyebrow: "About us",
   h1: "About Roofing Systems Co., a Roofing Marketing Agency for $1M+ Roofers",
   intro:
     "This page lists the plain facts about Roofing Systems Co.: what the company is, who it works with, what it builds, how the agreement works and the results it has published. Every result links to its case study.",
   published: UPDATED,
-  updated: "2026-12-18",
+  updated: "2026-12-31",
   breadcrumbs: [{ name: "About", path: "/about" }],
   ctaTitle: "Want to see what this system would look like for your roofing company?",
   shortAnswer:
@@ -52,6 +52,12 @@ export const aboutPage: ContentDoc = {
     {
       type: "p",
       text: "Roofing Systems Co. was founded by **Vaishali Joshi**, who leads the company as its founder. The guides and articles on this site are published under her name. You can find her on [LinkedIn](https://www.linkedin.com/in/vaishali-joshi-milliondollarmedia/).",
+    },
+
+    { type: "h2", id: "arizona", text: "A roofing marketing agency in Phoenix, Arizona" },
+    {
+      type: "p",
+      text: "Roofing Systems Co. is based in Phoenix, Arizona, and works with roofing companies across the United States. For Arizona roofers, campaigns can cover Phoenix and the Valley, including Mesa, Chandler, Gilbert, Scottsdale, Glendale, Peoria and Tempe, set by ZIP code. Arizona roofing contractors are licensed by the Arizona Registrar of Contractors (ROC), so ads and landing pages can show your ROC license number. See [roofing leads in Phoenix](/roofing-leads/phoenix-az) for the Phoenix market data and campaign plan.",
     },
 
     { type: "h2", id: "who", text: "Who does Roofing Systems Co. work with?" },
@@ -124,6 +130,10 @@ export const aboutPage: ContentDoc = {
       a: "Roofing Systems Co. is operated by Vaishali Media Productions LLC. The company is based in Phoenix, Arizona, and was founded in 2015. You can reach the team through the booking page on this site, where a strategy call can be requested.",
     },
     {
+      q: "Does Roofing Systems Co. work with Arizona roofing companies?",
+      a: "Yes. The company is based in Phoenix, Arizona, and runs campaigns for roofers in Phoenix and across the Valley, including Mesa, Chandler, Gilbert and Scottsdale, as well as roofing companies in other US states. The same $1M+ a year fit applies.",
+    },
+    {
       q: "Does Roofing Systems Co. work with small or new roofing companies?",
       a: "The system is built for roofing companies already doing $1M or more a year, because it needs crews and a sales team that can handle a steady flow of leads. Newer companies can use the free guides on the blog, including how to start and how to grow a roofing business.",
     },
@@ -140,6 +150,7 @@ export const aboutPage: ContentDoc = {
     { href: "/services", label: "All services" },
     { href: "/case-studies", label: "Case studies" },
     { href: "/roofing-marketing", label: "Roofing marketing" },
+    { href: "/roofing-leads/phoenix-az", label: "Roofing leads in Phoenix" },
     { href: "/roofing-marketing-statistics", label: "Roofing marketing statistics" },
   ],
 };
