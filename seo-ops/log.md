@@ -21,3 +21,4 @@
 | 2026-12-30 morning | FB cost per lead post: lead ads section and FAQ; live and checked | [daily/2026-12-30.md](daily/2026-12-30.md) |
 | 2026-12-30 evening | No changes: no eligible page worth an edit | [daily/2026-12-30.md](daily/2026-12-30.md) |
 | 2026-12-31 morning | About page Arizona intent fix; live and checked | [daily/2026-12-31.md](daily/2026-12-31.md) |
+| 2026-12-31 evening | No changes: no eligible page worth an edit | [daily/2026-12-31.md](daily/2026-12-31.md) |
