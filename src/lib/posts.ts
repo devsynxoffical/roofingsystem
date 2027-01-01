@@ -13,15 +13,15 @@ const roofingMarketingPlan: ContentDoc = {
   slug: "roofing-marketing-plan",
   path: "/blog/roofing-marketing-plan",
   kind: "article",
-  title: "Roofing Marketing Plan: A 12-Month Template for 2026",
+  title: "Roofing Marketing Plan: A 12-Month Template for 2027",
   description:
-    "A roofing marketing plan template for 2026: goals, budget maths, channels, a 12-month calendar and a commercial version, with real campaign numbers.",
+    "A roofing marketing plan template for 2027: goals, budget maths, channels, a 12-month calendar and a commercial version, with real campaign numbers.",
   eyebrow: "Roofing marketing plan",
   h1: "Roofing Marketing Plan: A Simple 12-Month Template for a Roofing Company",
   intro:
     "Most roofing companies market in bursts: a push after a storm, then nothing until the phone goes quiet. A written marketing plan fixes that. This template fits on one page, works backwards from the jobs you want, and uses real numbers from published roofing campaigns where a number is needed.",
   published: "2026-11-30",
-  updated: "2026-12-24",
+  updated: "2027-01-01",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Roofing Marketing Plan", path: "/blog/roofing-marketing-plan" },
