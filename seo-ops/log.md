@@ -24,3 +24,4 @@
 | 2026-12-31 evening | No changes: no eligible page worth an edit | [daily/2026-12-31.md](daily/2026-12-31.md) |
 | 2027-01-01 morning | Digital marketing guide: email and content marketing sections, year 2027; marketing plan year 2027; live and checked | [daily/2027-01-01.md](daily/2027-01-01.md) |
 | 2027-01-01 tracking | email_click, phone_click, book_call_click, footer whatsapp_click; newsletter sign_up only; live and checked | [daily/2027-01-01.md](daily/2027-01-01.md) |
+| 2027-01-01 evening | No changes: social guide left to settle, nothing else eligible | [daily/2027-01-01.md](daily/2027-01-01.md) |
