@@ -56,7 +56,9 @@ export async function submitLead(lead: Lead, form: string, subject?: string): Pr
   const source = typeof window !== "undefined" ? window.location.pathname : "";
   const results = await Promise.all([viaEmail(lead, source, subject), viaWebhook({ ...lead, form }, source)]);
   const ok = results.some(Boolean);
-  track(ok ? "generate_lead" : "lead_delivery_failed", { form });
+  // The footer newsletter counts as sign_up (sent by the form itself), not as a lead.
+  if (!ok) track("lead_delivery_failed", { form });
+  else if (form !== "footer_newsletter") track("generate_lead", { form });
   return ok;
 }
 

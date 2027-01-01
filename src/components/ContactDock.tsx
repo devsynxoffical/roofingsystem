@@ -47,6 +47,7 @@ export function ContactDock() {
           href={it.href}
           {...(it.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
           aria-label={it.label}
+          {...(it.key === "whatsapp" ? { "data-wa-tracked": "" } : {})}
           onClick={() => (it.key === "whatsapp" ? trackWhatsApp("floating") : track("contact_click", { method: it.key }))}
           className={`group flex h-12 items-center rounded-full pl-3.5 pr-3.5 text-white shadow-[0_8px_24px_-6px_rgba(0,0,0,0.45)] transition-all duration-200 hover:scale-105 ${it.className}`}
         >

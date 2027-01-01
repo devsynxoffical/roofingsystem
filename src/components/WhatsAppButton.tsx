@@ -1,16 +1,9 @@
 "use client";
 
-import { site } from "@/lib/site";
 import { track } from "@/lib/track";
+import { whatsappHref } from "@/lib/whatsapp";
 
-/** WhatsApp chat link with a pre-filled message that names the page, so every chat shows where it started. */
-export function whatsappHref(pageName?: string, locale: "en" | "de" = "en") {
-  const text =
-    locale === "de"
-      ? `Hallo Roofing Systems Co.! Ich habe Sie auf roofingsystems.co gefunden und möchte mehr Dachdecker-Anfragen für meine Firma besprechen.${pageName ? ` (Seite: ${pageName})` : ""}`
-      : `Hello Roofing Systems Co.! I found you on roofingsystems.co and I'd like to talk about getting more roofing leads for my company.${pageName ? ` (Page: ${pageName})` : ""}`;
-  return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
-}
+export { whatsappHref } from "@/lib/whatsapp";
 
 /** Counts a WhatsApp click in GA4: whatsapp_click (with placement) plus the shared contact_click event. */
 export function trackWhatsApp(placement: string) {
@@ -42,6 +35,7 @@ export function WhatsAppButton({ placement, pageName, label, locale = "en", clas
       href={whatsappHref(pageName, locale)}
       target="_blank"
       rel="noopener noreferrer"
+      data-wa-tracked=""
       onClick={() => trackWhatsApp(placement)}
       className={`inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-7 py-3.5 text-sm font-bold text-white transition hover:bg-[#1ebe5b] ${className}`}
     >

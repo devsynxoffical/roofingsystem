@@ -5,6 +5,7 @@ import { PreferredSourceButton } from "./PreferredSource";
 import Image from "next/image";
 import { ChevronDown, ChevronRight, Globe } from "lucide-react";
 import { site, socialLinks } from "@/lib/site";
+import { whatsappHref } from "@/lib/whatsapp";
 import { landings } from "@/lib/landings";
 import { BackToTop } from "./BackToTop";
 import { OfficeClock, LoopForm } from "./FooterClient";
@@ -196,7 +197,7 @@ export function Footer() {
                 International: {site.phone}
               </a>
               <a
-                href={`https://wa.me/${site.whatsapp}`}
+                href={whatsappHref("Footer")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-1 block text-sm font-semibold text-zinc-400 transition-colors hover:text-[#25D366]"
