@@ -1287,11 +1287,11 @@ export const digitalMarketingRoofing: ContentDoc = {
   slug: "digital-marketing-for-roofing-companies",
   path: "/blog/digital-marketing-for-roofing-companies",
   kind: "article",
-  title: "Digital Marketing for Roofers and Roofing Companies (2026)",
+  title: "Digital Marketing for Roofers and Roofing Companies (2027)",
   description:
     "Digital marketing for roofers and roofing companies: the services we run, our 90-day process, real campaign results and costs, and where to start.",
   eyebrow: "Digital marketing for roofers",
-  h1: "Digital Marketing for Roofers and Roofing Companies: What Works in 2026",
+  h1: "Digital Marketing for Roofers and Roofing Companies: What Works in 2027",
   intro:
     "Roofers hear a lot of advice about digital marketing. This guide compares the channels that actually bring roofing leads, what each one costs, and how to tell whether it is working, using numbers from roofing campaigns we have run.",
   published: "2026-11-24",
