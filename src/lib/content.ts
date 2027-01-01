@@ -1295,7 +1295,7 @@ export const digitalMarketingRoofing: ContentDoc = {
   intro:
     "Roofers hear a lot of advice about digital marketing. This guide compares the channels that actually bring roofing leads, what each one costs, and how to tell whether it is working, using numbers from roofing campaigns we have run.",
   published: "2026-11-24",
-  updated: "2026-12-25",
+  updated: "2027-01-01",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "Digital Marketing for Roofing Companies", path: "/blog/digital-marketing-for-roofing-companies" },
@@ -1407,6 +1407,41 @@ export const digitalMarketingRoofing: ContentDoc = {
       text: "Most roofing leads are lost after they come in. An instant reply, reminders and a CRM that tracks each lead to a signed job turn the same ad spend into more revenue. For a Florida roofing company, the CRM showed [$111,200 in won revenue in 31 days](/case-studies/florida-roofer-111k-31-days). See [roofing CRM automation](/roofing-crm-automation).",
     },
 
+    { type: "h2", id: "email", text: "Email marketing for roofing companies" },
+    {
+      type: "p",
+      text: "Email is the cheapest channel a roofer has, because it goes to people who already know you: past customers, open estimates and leads who did not book. It will not replace ads for new homeowners, but it turns leads and jobs you already paid for into more work.",
+    },
+    {
+      type: "ol",
+      items: [
+        "**Estimate follow-up.** A short sequence after every quote: a thank-you with the estimate attached, a reminder a few days later, and a last check-in before the price or offer expires.",
+        "**Review request.** Sent the day the job is finished, with a direct link to your Google Business Profile.",
+        "**Referral ask.** A few weeks after the job, once the homeowner is happy: who else on the street might need a roof checked?",
+        "**Storm notice.** After hail or high winds in your area, a plain note offering an inspection to past customers and open leads.",
+        "**Seasonal check-in.** Once or twice a year: gutter cleaning, a roof check before storm season or a financing offer.",
+      ],
+    },
+    {
+      type: "p",
+      text: "Send only to people who gave you their email, and follow the US CAN-SPAM Act: an honest subject line, your business's physical address, and a working unsubscribe link in every marketing email. A [roofing CRM](/roofing-crm-automation) can send these automatically from each lead's stage, and [lead follow-up](/blog/roofing-lead-follow-up) covers the first minutes after a new lead arrives.",
+    },
+
+    { type: "h2", id: "content", text: "Content marketing for roofing companies" },
+    {
+      type: "ul",
+      items: [
+        "**Answer homeowners' questions.** Pages on roof replacement cost, repair or replace, insurance claims and financing match what homeowners search before they call.",
+        "**Show real jobs.** Before-and-after photos, short videos from the crew and written project stories with the town name build trust faster than stock images.",
+        "**Reuse one job many ways.** One finished roof can become a project page, a social post, an ad creative and a line in your next email.",
+        "**Keep it local.** Name the areas you serve and the storms that hit them, as our city pages do for [Nashville](/roofing-leads/nashville-tn) and [Miami](/roofing-leads/miami-fl).",
+      ],
+    },
+    {
+      type: "p",
+      text: "Content supports [roofing SEO](/roofing-seo) and gives your ads something worth clicking. For post ideas, see [social media marketing for roofers](/blog/social-media-marketing-for-roofers).",
+    },
+
     { type: "h2", id: "options", text: "Digital marketing options for roofers: where to start" },
     {
       type: "table",
@@ -1451,6 +1486,8 @@ export const digitalMarketingRoofing: ContentDoc = {
     { q: "What does a digital marketing agency for roofers do?", a: "It runs the parts of your marketing that bring in and convert leads: paid ads on Facebook, Instagram or Google, landing pages, SEO, review requests and follow-up through a CRM. Ask who owns the ad account and data, and which real roofing results the agency can show with numbers." },
     { q: "How long does digital marketing take to work for roofers?", a: "Paid ads can bring leads within days of launch: one Texas campaign produced 686 leads in its first 8 days. SEO and Google Business Profile work take months to build, which is why our plan launches ads in the first 30 days and builds the free channels over 90 days." },
     { q: "What results can a roofing company expect from digital marketing?", a: "It depends on the market, offer and follow-up. Our published roofing campaigns produced leads at $3.75 to $24 each, and one Dallas roofer closed $127,500 across 34 installs in about 60 days. We judge every campaign on cost per signed job." },
+    { q: "Does email marketing work for roofers?", a: "Yes, for people who already know you. Estimate follow-ups, review requests, referral asks and storm notices to past customers turn leads and jobs you already paid for into more work. Send only to people who gave you their email, with an unsubscribe link and your address." },
+    { q: "What is content marketing for roofing companies?", a: "Publishing useful pages, photos and videos that answer homeowners' questions and show your real jobs: replacement costs, repair or replace, insurance claims, project stories. It supports SEO and gives your ads and social posts something worth clicking." },
     { q: "Is SEO or paid ads better for a roofing company?", a: "Paid ads bring leads within days but stop when you stop paying. SEO takes months but keeps bringing traffic once your pages rank. Most growing roofing companies use paid ads for leads now and build SEO for the long run." },
   ],
   related: [
