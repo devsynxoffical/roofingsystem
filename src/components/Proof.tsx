@@ -19,7 +19,7 @@ const proofs = [
   },
   {
     tag: "CALL VOLUME",
-    metric: "300–500",
+    metric: "300 to 500",
     detail: "Qualified sales calls / month",
     tone: "yellow" as const,
   },

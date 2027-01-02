@@ -21,19 +21,19 @@ const rules = [
 const phases = [
   {
     step: "01",
-    window: "Days 1–30",
+    window: "Days 1 to 30",
     title: "Build",
     body: "Funnel, creatives and offer, live, tracked and validated.",
   },
   {
     step: "02",
-    window: "Days 31–60",
+    window: "Days 31 to 60",
     title: "Scale",
     body: "Ad spend ramps on data, not guesses. Calls book daily.",
   },
   {
     step: "03",
-    window: "Days 61–90",
+    window: "Days 61 to 90",
     title: "Double",
     body: "Optimize to the exact target written in your agreement.",
   },

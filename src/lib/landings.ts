@@ -521,7 +521,7 @@ export const agencyLeads: LandingDoc = {
       id: "segmentation",
       title: "Why segmentation lowers agency cost per lead",
       body: [
-        "In a [private done-with-you session](/case-studies/private-dwy-mastermind-segmentation-framework) with a roofing agency owner, we walked through the market segmentation framework we use to keep roofing cost per lead in the $15–$20 range, and why many agencies are stuck paying $150–$200 per lead.",
+        "In a [private done-with-you session](/case-studies/private-dwy-mastermind-segmentation-framework) with a roofing agency owner, we walked through the market segmentation framework we use to keep roofing cost per lead in the $15 to $20 range, and why many agencies are stuck paying $150 to $200 per lead.",
         "The same approach produced [664 verified leads at $4.51](/case-studies/roofing-agency-664-leads-4-51) for an agency selling to roofing business owners, an audience that has been burned before and doesn't click on just anything.",
       ],
     },
@@ -1322,7 +1322,7 @@ export const googleAds: LandingDoc = {
     title: "Google Ads vs Meta ads for roofers",
     intro: "Google wins for urgent repairs, because the homeowner is already searching. Meta wins for replacement and storm campaigns, because you reach homeowners before they search. Many roofers run both, with Google for high-intent searches and Meta for steady volume. See how we run [Facebook ads for roofers](/facebook-ads-for-roofers).",
     bad: { title: "Google Ads", points: ["Reaches people already searching", "High intent, high cost per click", "Limited by search volume", "Bids rise in storm season"] },
-    good: { title: "Meta ads (our system)", points: ["Reaches homeowners before they search", "Our roofing campaigns: $3.75–$24 per lead, median $13.40", "Scales beyond search demand", "Creative and offer drive the cost"] },
+    good: { title: "Meta ads (our system)", points: ["Reaches homeowners before they search", "Our roofing campaigns: $3.75 to $24 per lead, median $13.40", "Scales beyond search demand", "Creative and offer drive the cost"] },
   },
   guide: [
     {

@@ -351,7 +351,7 @@ export const roofingLeadGeneration: ContentDoc = {
     },
     {
       q: "How fast will I see leads?",
-      a: "Most clients see measurable lead growth within 30–45 days of launch, and every engagement includes growth milestones agreed in writing for the first 90 days.",
+      a: "Most clients see measurable lead growth within 30 to 45 days of launch, and every engagement includes growth milestones agreed in writing for the first 90 days.",
     },
     {
       q: "How much does roofing lead generation cost?",
@@ -739,9 +739,9 @@ export const costPerLeadStudy: ContentDoc = {
         [CS("roofing-154-leads-14-58-cpl", "Roofing client, 14 days"), "154", "$14.58", ""],
         [CS("261-otp-verified-leads-7-days-new-account", "Brand-new ad account, 7 days"), "261", "$14.80", "OTP-verified, no pixel history"],
         [CS("florida-365-otp-verified-leads-4-locations", "Florida, 4 locations, 16 days"), "365", "$19.50", "OTP-verified, CRM follow-up"],
-        [CS("1480-roofing-leads-4-77-cpl", "One roofing client, Oct–Feb"), "1,480", "$4.77", "$26.77 CPM"],
-        [CS("635-pre-qualified-roofing-leads-45-days", "Roofing client, 45 days"), "635", "$4–$6", "Pre-qualified"],
-        [CS("825-verified-roofing-leads-4-95-cpl", "US roofer, Oct 25–Nov 27"), "825", "$4.95", "$1.33 CPC, $24 CPM"],
+        [CS("1480-roofing-leads-4-77-cpl", "One roofing client, Oct to Feb"), "1,480", "$4.77", "$26.77 CPM"],
+        [CS("635-pre-qualified-roofing-leads-45-days", "Roofing client, 45 days"), "635", "$4 to $6", "Pre-qualified"],
+        [CS("825-verified-roofing-leads-4-95-cpl", "US roofer, Oct 25 to Nov 27"), "825", "$4.95", "$1.33 CPC, $24 CPM"],
         [CS("texas-roofer-686-leads-8-days-0-down-offer", "Texas roofer, 8 days"), "686", "$5.31", "$0-down financing offer, 2.17% CTR"],
         [CS("537-qualified-leads-13-days-andromeda-update", "New client, first 13 days"), "537", "$4.27", "TX, FL & GA jobs"],
         [CS("ppl-agency-1024-otp-verified-roofing-leads", "Pay-per-lead agency"), "1,024", "$24", "OTP-verified, 1.63% CTR"],
@@ -750,7 +750,7 @@ export const costPerLeadStudy: ContentDoc = {
     },
     {
       type: "p",
-      text: "*Calculated from the campaign's reported spend ($3,196) divided by leads (280). For the 45-day campaign reported as $4–$6, the median uses the $5 midpoint.",
+      text: "*Calculated from the campaign's reported spend ($3,196) divided by leads (280). For the 45-day campaign reported as $4 to $6, the median uses the $5 midpoint.",
     },
 
     { type: "h2", id: "by-region", text: "Roofing Facebook ads cost per lead by region" },
@@ -912,7 +912,7 @@ export const howToGetRoofingLeads: ContentDoc = {
       type: "ol",
       items: [
         "**Meta ads (Facebook and Instagram).** Reach homeowners before they search, with an offer and creative you control. Our roofing campaigns ranged from $3.75 to $24 per lead; see the [cost per lead study](/blog/roofing-facebook-ads-cost-per-lead).",
-        "**Google Ads and Local Services Ads.** Catch people already searching. Higher intent, higher cost: advertisers pay around $18–$22 per click for roofing lead keywords (Semrush, November 2026). More in [Google Ads for roofers](/google-ads-for-roofers).",
+        "**Google Ads and Local Services Ads.** Catch people already searching. Higher intent, higher cost: advertisers pay around $18 to $22 per click for roofing lead keywords (Semrush, November 2026). More in [Google Ads for roofers](/google-ads-for-roofers).",
         "**Buying leads.** Fast, but leads are often shared with other contractors and stop when you stop paying. Compare options in [shared vs exclusive roofing leads](/blog/shared-vs-exclusive-roofing-leads).",
         "**Your own lead generation system.** Ads, landing pages, CRM and follow-up you own, so the assets keep working. This is what we build: [roofing lead generation](/roofing-lead-generation).",
       ],
@@ -1130,15 +1130,15 @@ export const roofingLeadsCost: ContentDoc = {
   slug: "how-much-do-roofing-leads-cost",
   path: "/blog/how-much-do-roofing-leads-cost",
   kind: "article",
-  title: "How Much Do Roofing Leads Cost? 2026 Prices by Source",
+  title: "Roofing Leads Prices: What Roofing Leads Cost in 2027",
   description:
-    "What roofing leads cost in 2026: Facebook ads (median $13.40 across 18 campaigns), Google clicks ($18 to $42), pay-per-lead vendors (about $55).",
+    "Roofing leads prices by source: own Facebook ads $3.75 to $24 (median $13.40, 18 campaigns), Google clicks $18 to $42, vendors about $55. See all models.",
   eyebrow: "Roofing lead pricing",
-  h1: "How Much Do Roofing Leads Cost? 2026 Prices by Source",
+  h1: "How Much Do Roofing Leads Cost? Roofing Leads Prices by Source",
   intro:
     "Roofing lead prices vary more by source than by market. Here is what each source costs, using our own campaign data, Semrush click prices and published vendor prices, with links so you can check every number.",
   published: "2026-11-23",
-  updated: "2026-11-30",
+  updated: "2027-01-02",
   breadcrumbs: [
     { name: "Blog", path: "/blog" },
     { name: "How Much Do Roofing Leads Cost?", path: "/blog/how-much-do-roofing-leads-cost" },
@@ -1153,8 +1153,8 @@ export const roofingLeadsCost: ContentDoc = {
       caption: "Typical roofing lead costs by source. Sources linked in the text below.",
       head: ["Source", "Typical cost", "Exclusive?", "Notes"],
       rows: [
-        ["Your own Meta ads (Facebook and Instagram)", "$3.75–$24 per lead (median $13.40)", "Yes", "Our 18 published campaigns, 11,190 leads"],
-        ["Google Ads", "$18–$42 per click", "Yes", "Semrush CPC, Nov 2026; cost per lead is higher than per click"],
+        ["Your own Meta ads (Facebook and Instagram)", "$3.75 to $24 per lead (median $13.40)", "Yes", "Our 18 published campaigns, 11,190 leads"],
+        ["Google Ads", "$18 to $42 per click", "Yes", "Semrush CPC, Nov 2026; cost per lead is higher than per click"],
         ["Exclusive pay-per-lead vendors", "Around $55 per lead", "Yes", "Published Texas vendor price"],
         ["Shared lead sellers", "Varies", "No", "Same homeowner sold to several roofers"],
         ["Referrals, reviews, yard signs", "Free (time)", "Yes", "Slow but high trust"],
@@ -1175,6 +1175,31 @@ export const roofingLeadsCost: ContentDoc = {
       type: "p",
       text: "Exclusive pay-per-lead vendors publish prices around **$55 per lead** (for example, [99 Calls Texas roofing leads](https://99calls.com/locations/Texas/Roofing-Leads.htm)). Shared leads are cheaper per lead but go to several contractors at once. See [shared vs exclusive roofing leads](/blog/shared-vs-exclusive-roofing-leads).",
     },
+    { type: "h2", id: "pricing-models", text: "Roofing lead generation pricing models" },
+    {
+      type: "p",
+      text: "Roofing lead generation is sold in four ways. The model decides who carries the risk, so compare the cost per signed job, not the headline price.",
+    },
+    {
+      type: "table",
+      caption: "How roofing lead generation is priced",
+      head: ["Model", "What you pay for", "Who carries the risk", "Ask before you buy"],
+      rows: [
+        ["Pay per lead", "Each lead delivered (about $55 in published Texas vendor prices)", "You: bad leads still cost money", "Is the lead exclusive? What is the return policy for wrong numbers?"],
+        ["Pay per appointment", "Each inspection booked for you", "Shared: you pay only for booked time", "What counts as a valid appointment, and who confirms it?"],
+        ["Pay per close", "A share of the job value or a fixed fee per signed job", "Mostly the vendor, so the price per job is higher", "How is a close defined and tracked, and for how long does the fee apply?"],
+        ["Agency plus ad spend", "Ad spend paid to Meta or Google, plus a management fee", "You pay for spend; the agency earns its fee on results", "Who owns the ad account, pages and leads if you stop?"],
+      ],
+    },
+    {
+      type: "p",
+      text: "More on each model in [pay per lead roofing](/pay-per-lead-roofing) and [exclusive roofing leads](/exclusive-roofing-leads).",
+    },
+    { type: "h2", id: "agency-pricing", text: "Roofing marketing agency pricing" },
+    {
+      type: "p",
+      text: "Roofing marketing agencies usually charge a monthly management fee on top of the ad spend you pay to Meta or Google. Because the fee depends on the number of markets and locations, many agencies, including us, do not publish a price list. Ask for the terms in writing instead. Ours are a 90-day written agreement with growth milestones, and if the milestones are not hit we keep working with no management fee until they are (see [about Roofing Systems Co.](/about)).",
+    },
     { type: "h2", id: "per-job", text: "Cost per signed job matters more" },
     {
       type: "p",
@@ -1193,6 +1218,8 @@ export const roofingLeadsCost: ContentDoc = {
     { q: "Are roofing leads worth it?", a: "They are worth it when your cost per signed job stays well below the profit on a roof. Work it out as cost per lead divided by your close rate. For scale, a Dallas roofer in our case studies closed $127,500 from 34 installs, about $3,750 per job, so the cost to win each job has to stay well under that." },
     { q: "How much do shared vs exclusive roofing leads cost?", a: "Exclusive pay-per-lead vendors publish prices around $55 per lead. Shared leads cost less per lead but go to several roofers at once. Leads from your own Facebook and Instagram ads cost $3.75 to $24 in our 18 published campaigns, with a median of $13.40, and are exclusive to you." },
     { q: "What is the average cost of a roofing lead in 2026?", a: "Across 18 published roofing campaigns and 11,190 leads from Roofing Systems Co., the median cost per lead was $13.40, with a range of $3.75 to $24. Phone-verified campaigns had a median of $14.80 and standard campaigns $5.31. The full data is in the Roofing Lead Cost Report 2026." },
+    { q: "How is roofing lead generation priced?", a: "Four ways: pay per lead (about $55 each in published Texas vendor prices), pay per appointment, pay per close (a share of the job or a fixed fee per signed job) and agency management fee plus ad spend. Compare them by cost per signed job." },
+    { q: "What do roofing marketing agencies charge?", a: "Most charge a monthly management fee plus the ad spend you pay to Meta or Google. Fees depend on markets and locations, so many agencies quote after a call. Ask who owns the ad account and leads, and what happens if agreed results are not met." },
     { q: "What is a good cost per lead for roofing?", a: "One that produces booked inspections and signed jobs at a profit. As a benchmark, our 18 published roofing campaigns had a median of $13.40 per lead." },
   ],
   related: [

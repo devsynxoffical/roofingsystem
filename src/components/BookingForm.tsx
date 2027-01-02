@@ -124,8 +124,8 @@ export function BookingForm() {
               Select revenue range
             </option>
             <option value="under-1m">Under $1M, Do not apply</option>
-            <option value="1-3m">$1M – $3M</option>
-            <option value="3-5m">$3M – $5M</option>
+            <option value="1-3m">$1M to $3M</option>
+            <option value="3-5m">$3M to $5M</option>
             <option value="5m-plus">$5M+</option>
           </select>
         </div>

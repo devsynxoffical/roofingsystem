@@ -89,7 +89,7 @@ const instagramCases: CaseStudy[] = [
     title: "25 Qualified Roofing Leads in One Day at $3.75 Each",
     metaTitle: "Roofing Case Study: 25 Leads in One Day at $3.75",
     metaDescription:
-      "Day one of a roofing campaign in Florida and the Bay Area: 25 qualified leads at $3.75 each, $93 total, versus $80–$100 shared leads.",
+      "Day one of a roofing campaign in Florida and the Bay Area: 25 qualified leads at $3.75 each, $93 total, versus $80 to $100 shared leads.",
     metrics: [
       { value: "25", label: "Qualified leads" },
       { value: "$3.75", label: "Per lead" },
@@ -104,7 +104,7 @@ const instagramCases: CaseStudy[] = [
     highlights: [
       "Day one of a new campaign",
       "Florida and Bay Area markets",
-      "Exclusive leads instead of $80–$100 leads shared with other contractors",
+      "Exclusive leads instead of $80 to $100 leads shared with other contractors",
     ],
   },
   {
@@ -469,20 +469,20 @@ const facebookCases: CaseStudy[] = [
     title: "Inside a 1.5-Hour Private DWY Mastermind on Roofing Audience Segmentation",
     metaTitle: "Mastermind: Roofing Audience Segmentation Framework",
     metaDescription:
-      "A sneak peek from a 1.5-hour private done-with-you mastermind with a roofing agency owner: the segmentation framework behind $15–$20 roofing CPLs.",
+      "A sneak peek from a 1.5-hour private done-with-you mastermind with a roofing agency owner: the segmentation framework behind $15 to $20 roofing CPLs.",
     metrics: [
       { value: "1.5 hr", label: "Private session" },
-      { value: "$15–$20", label: "Typical CPL range" },
+      { value: "$15 to $20", label: "Typical CPL range" },
     ],
     summary: "A sneak peek from a 1.5-hour private 1:1 done-with-you mastermind with a roofing agency owner.",
     story: [
       "A sneak peek from our 1.5-hour private 1:1 done-with-you mastermind with a roofing agency owner.",
-      "We walked him through our hyper-targeted market segmentation framework, the same system we use to keep roofing cost per lead in the $15–$20 range and scale clients beyond $100K a month.",
-      "Mid-session, we broke down why most agencies in the industry are stuck paying $150–$200 per lead while we operate in a completely different cost bracket. Different segmentation, different buyer psychology, different results. We don't just test interests. We build predictable acquisition systems for every roofing client we work with.",
+      "We walked him through our hyper-targeted market segmentation framework, the same system we use to keep roofing cost per lead in the $15 to $20 range and scale clients beyond $100K a month.",
+      "Mid-session, we broke down why most agencies in the industry are stuck paying $150 to $200 per lead while we operate in a completely different cost bracket. Different segmentation, different buyer psychology, different results. We don't just test interests. We build predictable acquisition systems for every roofing client we work with.",
     ],
     highlights: [
       "Hyper-targeted market segmentation framework",
-      "Why many agencies pay $150–$200 per roofing lead",
+      "Why many agencies pay $150 to $200 per roofing lead",
       "Buyer psychology behind lower cost per lead",
     ],
   },
@@ -741,7 +741,7 @@ const facebookCases: CaseStudy[] = [
     ],
     summary: "215 validated roofing leads in 28 days at $12.79 each.",
     story: [
-      "Roofing leads commonly cost $40–$80 each. We generated them at $12.79.",
+      "Roofing leads commonly cost $40 to $80 each. We generated them at $12.79.",
       "215 validated leads, $2,749 spent, in 28 days. Not raw clicks or junk form fills: every lead passed our multi-step validation process before it reached the client. And a 2.33% click-through rate.",
       "The funnel does the work; the offer and the numbers speak for themselves.",
     ],
