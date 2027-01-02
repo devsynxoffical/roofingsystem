@@ -1,0 +1,27 @@
+# roofingsystems.co
+# Search engines and AI answer engines are welcome to read and cite this site.
+# Content Signals (https://contentsignals.org): search and AI answers may use this content;
+# it may not be used to train AI models.
+
+User-Agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+User-Agent: Googlebot
+User-Agent: Bingbot
+User-Agent: Google-Extended
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: ClaudeBot
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Applebot
+User-Agent: Applebot-Extended
+User-Agent: DuckAssistBot
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+Sitemap: https://www.roofingsystems.co/sitemap.xml
