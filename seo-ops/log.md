@@ -26,3 +26,4 @@
 | 2027-01-01 tracking | email_click, phone_click, book_call_click, footer whatsapp_click; newsletter sign_up only; live and checked | [daily/2027-01-01.md](daily/2027-01-01.md) |
 | 2027-01-01 evening | No changes: social guide left to settle, nothing else eligible | [daily/2027-01-01.md](daily/2027-01-01.md) |
 | 2027-01-02 morning | No changes: unlocked pages already cover their searches or have too few impressions | [daily/2027-01-02.md](daily/2027-01-02.md) |
+| 2027-01-02 day 0 | Recovery prompt v2: full audit, plan, pages.csv, keywords.csv; no site changes; waiting for approvals A to D | [audit-2027-01-02.md](audit-2027-01-02.md) |
